@@ -5,13 +5,11 @@
     "city": "corinto",
     "description": "Reconcilie os quatro grupos de Corinto: fique nas zonas, abençoe quem te ofende e não revide.",
     "hint": "Fique na zona para unir o grupo. Toque ABENÇOAR quando a palavra chegar.",
-    "lives": 3,
     "extraTrySeconds": 30,
     "_comment": "Números de equilíbrio. Tempos em segundos, unidade de 0 a 1 (1 = 100%). byBox = jornada (1..6); da 7ª em diante usa a 6 e escala com 'beyond'.",
     "step": 0.0166667,
-    "arenaHalf": 9,
     "timeLimit": 105,
-    "zoneRadius": 2.6,
+    "zoneRadius": 3.0,
     "startUnity": 0.45,
     "fillSeconds": 8,
     "drainOutside": 0.025,
@@ -19,7 +17,7 @@
     "schismSeconds": 5,
     "fireMul": 1,
     "speedMul": 1,
-    "love": { "start": 1, "max": 3, "zoneUnited": 0.75, "perfect": 0.1, "hit": 0.25, "retaliate": 0.5 },
+    "love": { "start": 1.5, "max": 3, "zoneUnited": 0.75, "perfect": 0.1, "hit": 0.25, "retaliate": 0.5 },
     "bless": { "perfect": 0.12, "good": 0.25, "whiffLock": 0.4, "perfectUnity": 0.05 },
     "retaliate": { "unity": 0.1, "cooldown": 0.6 },
     "words": {
@@ -27,7 +25,6 @@
       "rim": 0.3, "spread": 1.2, "maxActive": 6, "life": 4, "invuln": 0.6
     },
     "gifts": {
-      "spots": [[0, -7.5], [0, 7.5], [-7.5, 0], [7.5, 0]],
       "first": 6, "stagger": 4, "respawn": 9, "radius": 1.0, "max": 2
     },
     "prophecy": { "seconds": 2.5, "slow": 0.55 },
@@ -35,26 +32,89 @@
     "tongues": { "confusionSeconds": 4, "confusionDrain": 0.05, "interpretedFill": 0.1 },
     "enemies": [],
     "giftTypes": [],
-    "enemyEntries": [[0, -8.5], [0, 8.5], [-8.5, 0], [8.5, 0]],
-    "obstacles": [
-        { "x": 0, "z": -2.8, "w": 2.0, "d": 0.9, "kind": "wall" },
-        { "x": 0, "z": 2.8, "w": 2.0, "d": 0.9, "kind": "wall" },
-        { "x": -2.8, "z": 0, "w": 0.9, "d": 2.0, "kind": "wall" },
-        { "x": 2.8, "z": 0, "w": 0.9, "d": 2.0, "kind": "wall" },
-        { "x": -2.0, "z": -7.9, "w": 1.0, "d": 1.0, "kind": "crates" },
-        { "x": 2.0, "z": -7.9, "w": 1.0, "d": 1.0, "kind": "amphorae" },
-        { "x": -2.0, "z": 7.9, "w": 1.0, "d": 1.0, "kind": "amphorae" },
-        { "x": 2.0, "z": 7.9, "w": 1.0, "d": 1.0, "kind": "crates" },
-        { "x": -7.9, "z": -2.0, "w": 1.0, "d": 1.0, "kind": "amphorae" },
-        { "x": -7.9, "z": 2.0, "w": 1.0, "d": 1.0, "kind": "crates" },
-        { "x": 7.9, "z": -2.0, "w": 1.0, "d": 1.0, "kind": "crates" },
-        { "x": 7.9, "z": 2.0, "w": 1.0, "d": 1.0, "kind": "amphorae" }
-    ],
-    "decor": [
-        { "x": -8.1, "z": -8.1, "kind": "bush" }, { "x": 8.1, "z": -8.1, "kind": "bush" },
-        { "x": -8.1, "z": 8.1, "kind": "bush" }, { "x": 8.1, "z": 8.1, "kind": "bush" },
-        { "x": -4.0, "z": -8.4, "kind": "flowers" }, { "x": 4.0, "z": 8.4, "kind": "flowers" },
-        { "x": 8.4, "z": -4.0, "kind": "flowers" }, { "x": -8.4, "z": 4.0, "kind": "flowers" }
+    "arenaRadius": 14,
+    "_mapsComment": "Mapas redondos e SIMÉTRICOS (espelho nos dois eixos: o teste confere). A partida sorteia um (mesma semente = mesmo mapa, então os dois lados do duelo veem o mesmo). Ângulos: -z = norte (longe da câmera). zones = centro de cada grupo; enemyEntries = portões por onde entram os inimigos (o 1º é o início do Fofoqueiro no duelo); gifts = pontos dos dons; obstacles bloqueiam (kind = peça do CorinthProps.glb); decor é só enfeite.",
+    "maps": [
+      {
+        "id": "agora", "name": "Ágora",
+        "zones": { "paulo": [-5.94, -5.94], "apolo": [5.94, -5.94], "cristo": [5.94, 5.94], "cefas": [-5.94, 5.94] },
+        "enemyEntries": [[0.0, -13.1], [0.0, 13.1], [-13.1, 0.0], [13.1, 0.0]],
+        "gifts": [[0.0, -9.4], [0.0, 9.4], [-9.4, 0.0], [9.4, 0.0]],
+        "obstacles": [
+          { "x": -2.0, "z": -11.6, "w": 1.0, "d": 1.0, "kind": "amphorae" }, { "x": -2.0, "z": 11.6, "w": 1.0, "d": 1.0, "kind": "amphorae" },
+          { "x": 2.0, "z": -11.6, "w": 1.0, "d": 1.0, "kind": "amphorae" }, { "x": 2.0, "z": 11.6, "w": 1.0, "d": 1.0, "kind": "amphorae" },
+          { "x": -11.6, "z": -2.0, "w": 1.0, "d": 1.0, "kind": "amphorae" }, { "x": -11.6, "z": 2.0, "w": 1.0, "d": 1.0, "kind": "amphorae" },
+          { "x": 11.6, "z": -2.0, "w": 1.0, "d": 1.0, "kind": "amphorae" }, { "x": 11.6, "z": 2.0, "w": 1.0, "d": 1.0, "kind": "amphorae" },
+          { "x": 0.0, "z": -3.8, "w": 1.0, "d": 1.0, "kind": "crates" }, { "x": 0.0, "z": 3.8, "w": 1.0, "d": 1.0, "kind": "crates" },
+          { "x": -3.8, "z": 0.0, "w": 1.0, "d": 1.0, "kind": "crates" }, { "x": 3.8, "z": 0.0, "w": 1.0, "d": 1.0, "kind": "crates" }
+        ],
+        "decor": [
+          { "x": -9.4, "z": -9.4, "kind": "bush" }, { "x": -9.4, "z": 9.4, "kind": "bush" },
+          { "x": 9.4, "z": -9.4, "kind": "bush" }, { "x": 9.4, "z": 9.4, "kind": "bush" },
+          { "x": -4.6, "z": -12.6, "kind": "flowers" }, { "x": -4.6, "z": 12.6, "kind": "flowers" },
+          { "x": 4.6, "z": -12.6, "kind": "flowers" }, { "x": 4.6, "z": 12.6, "kind": "flowers" },
+          { "x": -12.6, "z": -4.6, "kind": "flowers" }, { "x": -12.6, "z": 4.6, "kind": "flowers" },
+          { "x": 12.6, "z": -4.6, "kind": "flowers" }, { "x": 12.6, "z": 4.6, "kind": "flowers" }
+        ]
+      },
+      {
+        "id": "mercado", "name": "Mercado",
+        "zones": { "paulo": [0.0, -8.4], "apolo": [8.4, 0.0], "cristo": [0.0, 8.4], "cefas": [-8.4, 0.0] },
+        "enemyEntries": [[-9.26, -9.26], [9.26, 9.26], [-9.26, 9.26], [9.26, -9.26]],
+        "gifts": [[-4.67, -4.67], [4.67, -4.67], [4.67, 4.67], [-4.67, 4.67]],
+        "obstacles": [
+          { "x": -2.6, "z": -2.6, "w": 1.0, "d": 1.0, "kind": "crates" }, { "x": -2.6, "z": 2.6, "w": 1.0, "d": 1.0, "kind": "crates" },
+          { "x": 2.6, "z": -2.6, "w": 1.0, "d": 1.0, "kind": "crates" }, { "x": 2.6, "z": 2.6, "w": 1.0, "d": 1.0, "kind": "crates" },
+          { "x": -4.3, "z": -10.6, "w": 1.0, "d": 1.0, "kind": "amphorae" }, { "x": -4.3, "z": 10.6, "w": 1.0, "d": 1.0, "kind": "amphorae" },
+          { "x": 4.3, "z": -10.6, "w": 1.0, "d": 1.0, "kind": "amphorae" }, { "x": 4.3, "z": 10.6, "w": 1.0, "d": 1.0, "kind": "amphorae" },
+          { "x": -10.6, "z": -4.3, "w": 1.0, "d": 1.0, "kind": "amphorae" }, { "x": -10.6, "z": 4.3, "w": 1.0, "d": 1.0, "kind": "amphorae" },
+          { "x": 10.6, "z": -4.3, "w": 1.0, "d": 1.0, "kind": "amphorae" }, { "x": 10.6, "z": 4.3, "w": 1.0, "d": 1.0, "kind": "amphorae" }
+        ],
+        "decor": [
+          { "x": 0.0, "z": -12.9, "kind": "flowers" }, { "x": 0.0, "z": 12.9, "kind": "flowers" },
+          { "x": -12.9, "z": 0.0, "kind": "flowers" }, { "x": 12.9, "z": 0.0, "kind": "flowers" },
+          { "x": -3.8, "z": -12.6, "kind": "bush" }, { "x": -3.8, "z": 12.6, "kind": "bush" },
+          { "x": 3.8, "z": -12.6, "kind": "bush" }, { "x": 3.8, "z": 12.6, "kind": "bush" },
+          { "x": -12.6, "z": -3.8, "kind": "bush" }, { "x": -12.6, "z": 3.8, "kind": "bush" },
+          { "x": 12.6, "z": -3.8, "kind": "bush" }, { "x": 12.6, "z": 3.8, "kind": "bush" }
+        ]
+      },
+      {
+        "id": "colunata", "name": "Colunata",
+        "zones": { "paulo": [-5.94, -5.94], "apolo": [5.94, -5.94], "cristo": [5.94, 5.94], "cefas": [-5.94, 5.94] },
+        "enemyEntries": [[0.0, -13.1], [0.0, 13.1], [-13.1, 0.0], [13.1, 0.0]],
+        "gifts": [[0.0, -7.8], [0.0, 7.8], [-7.8, 0.0], [7.8, 0.0]],
+        "obstacles": [
+          { "x": 0.0, "z": -4.0, "w": 0.9, "d": 0.9, "kind": "pillar" }, { "x": 0.0, "z": 4.0, "w": 0.9, "d": 0.9, "kind": "pillar" },
+          { "x": -4.0, "z": 0.0, "w": 0.9, "d": 0.9, "kind": "pillar" }, { "x": 4.0, "z": 0.0, "w": 0.9, "d": 0.9, "kind": "pillar" },
+          { "x": -2.6, "z": -11.0, "w": 0.9, "d": 0.9, "kind": "pillar" }, { "x": -2.6, "z": 11.0, "w": 0.9, "d": 0.9, "kind": "pillar" },
+          { "x": 2.6, "z": -11.0, "w": 0.9, "d": 0.9, "kind": "pillar" }, { "x": 2.6, "z": 11.0, "w": 0.9, "d": 0.9, "kind": "pillar" },
+          { "x": -11.0, "z": -2.6, "w": 0.9, "d": 0.9, "kind": "pillar" }, { "x": -11.0, "z": 2.6, "w": 0.9, "d": 0.9, "kind": "pillar" },
+          { "x": 11.0, "z": -2.6, "w": 0.9, "d": 0.9, "kind": "pillar" }, { "x": 11.0, "z": 2.6, "w": 0.9, "d": 0.9, "kind": "pillar" }
+        ],
+        "decor": [
+          { "x": -9.6, "z": -9.6, "kind": "flowers" }, { "x": -9.6, "z": 9.6, "kind": "flowers" },
+          { "x": 9.6, "z": -9.6, "kind": "flowers" }, { "x": 9.6, "z": 9.6, "kind": "flowers" }
+        ]
+      },
+      {
+        "id": "muralhas", "name": "Muralhas",
+        "zones": { "paulo": [-5.94, -5.94], "apolo": [5.94, -5.94], "cristo": [5.94, 5.94], "cefas": [-5.94, 5.94] },
+        "enemyEntries": [[0.0, -13.1], [0.0, 13.1], [-13.1, 0.0], [13.1, 0.0]],
+        "gifts": [[0.0, -7.6], [0.0, 7.6], [-7.6, 0.0], [7.6, 0.0]],
+        "obstacles": [
+          { "x": 0.0, "z": -4.2, "w": 2.0, "d": 1.0, "kind": "wall" }, { "x": 0.0, "z": 4.2, "w": 2.0, "d": 1.0, "kind": "wall" },
+          { "x": -4.2, "z": 0.0, "w": 1.0, "d": 2.0, "kind": "wall" }, { "x": 4.2, "z": 0.0, "w": 1.0, "d": 2.0, "kind": "wall" },
+          { "x": -2.9, "z": -10.9, "w": 1.0, "d": 2.0, "kind": "wall" }, { "x": -2.9, "z": 10.9, "w": 1.0, "d": 2.0, "kind": "wall" },
+          { "x": 2.9, "z": -10.9, "w": 1.0, "d": 2.0, "kind": "wall" }, { "x": 2.9, "z": 10.9, "w": 1.0, "d": 2.0, "kind": "wall" },
+          { "x": -10.9, "z": -2.9, "w": 2.0, "d": 1.0, "kind": "wall" }, { "x": -10.9, "z": 2.9, "w": 2.0, "d": 1.0, "kind": "wall" },
+          { "x": 10.9, "z": -2.9, "w": 2.0, "d": 1.0, "kind": "wall" }, { "x": 10.9, "z": 2.9, "w": 2.0, "d": 1.0, "kind": "wall" }
+        ],
+        "decor": [
+          { "x": -8.9, "z": -8.9, "kind": "bush" }, { "x": -8.9, "z": 8.9, "kind": "bush" },
+          { "x": 8.9, "z": -8.9, "kind": "bush" }, { "x": 8.9, "z": 8.9, "kind": "bush" }
+        ]
+      }
     ],
     "gossip": { "speed": 4.2, "spawnAfter": 6, "respawn": 7, "size": 1 },
     "puffed": { "speed": 1.6, "spawnAfter": 12, "respawn": 12, "size": 1, "maxSize": 2.4, "minSize": 0.35, "shrinkRate": 0.35, "shrinkLove": 2 },
@@ -72,11 +132,11 @@
       "_comment": "Multiplayer 1 contra 1: Reconciliador x Fofoqueiro (jogador). journey = jornada usada como base; round sobrescreve. Velocidades em u/s, tempos em s. moveSlack = folga de velocidade aceita do celular; maxRewind/netGrace = compensação do atraso da rede no ABENÇOAR.",
       "journey": 4,
       "round": { "zones": ["paulo", "apolo", "cefas", "cristo"], "enemies": [], "giftTypes": ["prophecy", "knowledge", "tongues", "interpretation"], "timeLimit": 90 },
-      "reconcilerSpeed": 5,
+      "reconcilerSpeed": 6,
       "moveSlack": 1.15,
       "maxRewind": 0.3,
       "netGrace": 0.15,
-      "gossip": { "speed": 5.5, "start": [0, -8.5] },
+      "gossip": { "speed": 5.5 },
       "hide": { "seconds": 5, "cooldown": 15, "firstCooldown": 5 },
       "rumor": { "seconds": 6, "cooldown": 12, "firstCooldown": 6, "drain": 0.05 },
       "bless": { "range": 1.5, "shameSeconds": 3, "shameSlow": 0.5, "love": 0.1 },
@@ -85,14 +145,14 @@
       "matchmaking": { "botAfterSeconds": 30, "reconnectSeconds": 20 },
       "lessons": {
         "reconciler": {
-          "order": ["schism", "won", "blessed", "retaliated", "time", "lives"],
+          "order": ["schism", "won", "blessed", "retaliated", "time", "love"],
           "text": {
             "schism": "Um boato bastou para um grupo ir embora. Paulo temia encontrar em Corinto contendas e mexericos (2 Co 12:20).",
             "won": "Você uniu a igreja mesmo com o mexerico correndo solto. Era isso que Paulo pedia: que não haja divisões entre vós (1 Co 1:10).",
             "blessed": "Você abençoou o Fofoqueiro {n}x em vez de revidar: “insultados, abençoamos” (1 Co 4:12).",
             "retaliated": "Revidar parou o Fofoqueiro por um segundo, mas ele voltou mais rápido e o seu Amor caiu. A caridade “não se irrita” (1 Co 13:5).",
             "time": "O tempo acabou com a igreja ainda dividida. Quando um membro sofre, todos sofrem com ele (1 Co 12:26).",
-            "lives": "Sem Amor, cada palavra dura feriu de verdade. “A caridade é paciente” (1 Co 13:4).",
+            "love": "Sem Amor, cada palavra dura feriu de verdade. “A caridade é paciente” (1 Co 13:4).",
             "fallback": "Paulo escreveu aos coríntios para que a igreja fosse um só corpo (1 Co 12:12)."
           }
         },
@@ -152,10 +212,10 @@
     },
     "lessons": {
       "perfectMin": 3,
-      "order": ["schism", "lives", "time", "retaliate", "gong", "tonguesAlone", "puffGrew", "perfect", "interpreted", "won"],
+      "order": ["schism", "love", "time", "retaliate", "gong", "tonguesAlone", "puffGrew", "perfect", "interpreted", "won"],
       "text": {
         "schism": "O grupo {zone} foi embora quando a unidade chegou a zero. Paulo pediu: “que não haja entre vós divisões” (1 Co 1:10).",
-        "lives": "Sem Amor, cada palavra dura feriu de verdade. “A caridade é paciente” (1 Co 13:4).",
+        "love": "Sem Amor, cada palavra dura feriu de verdade. “A caridade é paciente” (1 Co 13:4).",
         "time": "O tempo acabou com a igreja ainda dividida. Quando um membro sofre, todos sofrem com ele (1 Co 12:26).",
         "retaliate": "Revidar encheu a barra na hora, mas esvaziou o seu Amor. Por isso Paulo escreveu que a caridade “não se irrita” (1 Co 13:5).",
         "gong": "Seus dons sem Amor só fizeram barulho de gongo: sem caridade, “sou como o bronze que soa” (1 Co 13:1).",
@@ -166,6 +226,228 @@
         "won": "Os grupos divididos viraram uma só mesa: “há um único pão… formamos um só corpo” (1 Co 10:17).",
         "fallback": "Paulo escreveu aos coríntios para que a igreja fosse um só corpo (1 Co 12:12)."
       }
+    }
+  },
+  "roma-match": {
+    "name": "Roma: Enxertados",
+    "icon": "🫒",
+    "city": "roma",
+    "screen": "roma",
+    "description": "Junte judeus e gentios na mesma oliveira: combine peças dos dois povos e quebre as pedras de julgamento.",
+    "hint": "Arraste uma peça para a vizinha e forme 3 iguais. Dois povos na mesma jogada = enxerto.",
+    "_comment": "Combinar 3 (scripts/core/roma-match.js). byBox = jornada; defaults valem para todas; beyond escala da 7ª em diante (moves por jornada, need = +% nas metas). goals: collect {kind,need} | graft | stones | special | score. stones = pedras no início; stoneHp = golpes para quebrar; spread = jogada sem quebrar pedra espalha uma. mood = humor do herói (delta por evento, decay por jogada).",
+    "cols": 8,
+    "rows": 8,
+    "extraTryMoves": 5,
+    "extraTrySeconds": 30,
+    "pieces": {
+      "menorah": {
+        "name": "Menorá",
+        "family": "j",
+        "image": "roma-menorah.webp",
+        "color": "#f2c230"
+      },
+      "scroll": {
+        "name": "Rolo da Lei",
+        "family": "j",
+        "image": "roma-scroll.webp",
+        "color": "#e0464b"
+      },
+      "tablets": {
+        "name": "Tábuas da Lei",
+        "family": "j",
+        "image": "roma-tablets.webp",
+        "color": "#3f66d6"
+      },
+      "laurel": {
+        "name": "Coroa de louros",
+        "family": "g",
+        "image": "roma-laurel.webp",
+        "color": "#4fae3f"
+      },
+      "amphora": {
+        "name": "Ânfora",
+        "family": "g",
+        "image": "roma-amphora.webp",
+        "color": "#ea7a2c"
+      },
+      "grapes": {
+        "name": "Uvas",
+        "family": "g",
+        "image": "roma-grapes.webp",
+        "color": "#9b4dd6"
+      }
+    },
+    "specials": {
+      "h": {
+        "name": "Ramo enxertado",
+        "image": "roma-branch.webp"
+      },
+      "v": {
+        "name": "Ramo enxertado",
+        "image": "roma-branch.webp"
+      },
+      "bread": {
+        "name": "Pão partido",
+        "image": "roma-bread.webp"
+      },
+      "dove": {
+        "name": "Pomba",
+        "image": "roma-dove.webp"
+      },
+      "stone": {
+        "name": "Pedra de julgamento",
+        "image": "roma-stone.webp"
+      }
+    },
+    "defaults": {
+      "kinds": 4,
+      "moves": 20,
+      "stones": 0,
+      "stoneHp": 1,
+      "spread": false,
+      "oliveNeed": 3
+    },
+    "byBox": {
+      "1": { "kinds": 4, "moves": 12, "goals": [{ "type": "collect", "kind": "menorah", "need": 45 }, { "type": "collect", "kind": "laurel", "need": 45 }] },
+      "2": { "kinds": 4, "moves": 12, "goals": [{ "type": "graft", "need": 8 }] },
+      "3": { "kinds": 5, "moves": 16, "stones": 10, "goals": [{ "type": "stones", "need": 10 }, { "type": "graft", "need": 4 }] },
+      "4": { "kinds": 5, "moves": 19, "time": 120, "stones": 8, "spread": true, "goals": [{ "type": "stones", "need": 8 }, { "type": "collect", "kind": "scroll", "need": 35 }] },
+      "5": { "kinds": 5, "moves": 18, "time": 110, "stones": 6, "spread": true, "goals": [{ "type": "special", "need": 6 }, { "type": "graft", "need": 4 }] },
+      "6": { "kinds": 6, "moves": 24, "time": 140, "stones": 6, "stoneHp": 2, "spread": true, "goals": [{ "type": "stones", "need": 6 }, { "type": "collect", "kind": "tablets", "need": 22 }, { "type": "collect", "kind": "grapes", "need": 22 }] }
+    },
+    "beyond": { "moves": -0.5, "minMoves": 16, "need": 0.05, "time": -4, "minTime": 90 },
+    "score": {
+      "perPiece": 10,
+      "perSpecial": 60,
+      "perGraft": 150,
+      "perStone": 40,
+      "perMoveLeft": 120,
+      "noJudgeBonus": 400,
+      "perSecond": 8
+    },
+    "mood": {
+      "decay": 0.55,
+      "happy": 0.3,
+      "sad": -0.3,
+      "dangerMoves": 3,
+      "dangerSeconds": 15,
+      "dangerRatio": 0.8,
+      "danger": -0.45,
+      "delta": {
+        "graft": 0.45,
+        "special": 0.3,
+        "cascade": 0.3,
+        "stoneBroken": 0.08,
+        "dove": 0.4,
+        "olive": 0.3,
+        "stoneSpread": -0.55,
+        "invalid": -0.2
+      }
+    },
+    "_headerVerses": "versículos curtos da carta, um sorteado por partida, embaixo do título",
+    "headerVerses": [
+      { "ref": "Rm 5:1", "text": "Justificados, pois, pela fé temos a paz com Deus, por meio de nosso Senhor Jesus Cristo." },
+      { "ref": "Rm 5:8", "text": "Mas eis aqui uma prova brilhante de amor de Deus por nós: quando éramos ainda pecadores, Cristo morreu por nós." },
+      { "ref": "Rm 8:31", "text": "Que diremos depois disso? Se Deus é por nós, quem será contra nós?" },
+      { "ref": "Rm 12:10", "text": "Amai-vos mutuamente com afeição terna e fraternal. Adiantai-vos em honrar uns aos outros." },
+      { "ref": "Rm 12:12", "text": "Sede alegres na esperança, pacientes na tribulação e perseverantes na oração." },
+      { "ref": "Rm 12:21", "text": "Não te deixes vencer pelo mal, mas triunfa do mal com o bem." },
+      { "ref": "Rm 13:10", "text": "A caridade não pratica o mal contra o próximo. Portanto, a caridade é o pleno cumprimento da Lei." },
+      { "ref": "Rm 14:19", "text": "Portanto, apliquemo-nos ao que contribui para a paz e para a mútua edificação." },
+      { "ref": "Rm 15:7", "text": "Por isso, acolhei-vos uns aos outros, como Cristo nos acolheu para a glória de Deus." }
+    ],
+    "verses": {
+      "opening": {
+        "ref": "Rm 15:7",
+        "text": "Por isso, acolhei-vos uns aos outros, como Cristo nos acolheu para a glória de Deus."
+      },
+      "distinction": {
+        "ref": "Rm 10:12",
+        "text": "Não há distinção entre judeu e grego, porque todos têm um mesmo Senhor."
+      },
+      "graft": {
+        "ref": "Rm 11:17",
+        "text": "Tu, oliveira selvagem, foste enxertada em seu lugar e agora recebes seiva da raiz da oliveira."
+      },
+      "judge": {
+        "ref": "Rm 14:13",
+        "text": "Deixemos, pois, de nos julgar uns aos outros."
+      },
+      "spread": {
+        "ref": "Rm 2:1",
+        "text": "Naquilo que julgas a outrem, a ti mesmo te condenas."
+      },
+      "dove": {
+        "ref": "Rm 5:5",
+        "text": "O amor de Deus foi derramado em nossos corações pelo Espírito Santo que nos foi dado."
+      },
+      "time": {
+        "ref": "Rm 13:11",
+        "text": "Já é hora de despertardes do sono."
+      },
+      "won": {
+        "ref": "Rm 12:5",
+        "text": "Embora sejamos muitos, formamos um só corpo em Cristo."
+      }
+    },
+    "lessons": {
+      "graftsMin": 3,
+      "order": [
+        "moves",
+        "time",
+        "spread",
+        "noGraft",
+        "grafts",
+        "dove",
+        "stones",
+        "won"
+      ],
+      "text": {
+        "time": "O tempo acabou antes das metas. Paulo avisa: “já é hora de despertardes do sono” (Rm 13:11).",
+        "moves": "As jogadas acabaram antes das metas. Ninguém se salva sozinho: “não há distinção entre judeu e grego” (Rm 10:12).",
+        "spread": "Cada jogada sem quebrar uma pedra deixou o julgamento se espalhar: “naquilo que julgas a outrem, a ti mesmo te condenas” (Rm 2:1).",
+        "noGraft": "Você jogou com cada povo separado. O enxerto acontece quando os dois se juntam: “acolhei-vos uns aos outros” (Rm 15:7).",
+        "grafts": "{n} enxertos: os ramos selvagens recebem a seiva da mesma raiz (Rm 11:17).",
+        "dove": "A pomba levou um tipo inteiro: “o amor de Deus foi derramado em nossos corações” (Rm 5:5).",
+        "stones": "Quebrar as pedras de julgamento abriu espaço: “deixemos, pois, de nos julgar uns aos outros” (Rm 14:13).",
+        "won": "Judeus e gentios na mesma oliveira: “embora sejamos muitos, formamos um só corpo em Cristo” (Rm 12:5).",
+        "fallback": "Judeus e gentios na mesma oliveira: “embora sejamos muitos, formamos um só corpo em Cristo” (Rm 12:5)."
+      }
+    },
+    "journeys": {
+      "1": {
+        "title": "Dois povos",
+        "goal": "Junte menorás e coroas de louros."
+      },
+      "2": {
+        "title": "O enxerto",
+        "goal": "Combine peças dos dois povos na mesma jogada."
+      },
+      "3": {
+        "title": "Pedras de julgamento",
+        "goal": "Combine ao lado das pedras para quebrá-las."
+      },
+      "4": {
+        "title": "Não julgueis",
+        "goal": "Jogada sem quebrar pedra: o julgamento se espalha."
+      },
+      "5": {
+        "title": "A pomba",
+        "goal": "Faça especiais: 4 em linha, cruz e 5 em linha."
+      },
+      "6": {
+        "title": "Uma só oliveira",
+        "goal": "Tudo junto: pedras duras, metas e enxertos."
+      }
+    },
+    "texts": {
+      "wonTitle": "🫒 Uma só oliveira!",
+      "lostTitle": "💪 Quase lá!",
+      "lostHint": "Cumpra as metas para passar para a próxima jornada.",
+      "wonBanner": "Uma só oliveira!",
+      "lostBanner": "Acabaram as jogadas!",
+      "timeBanner": "Tempo esgotado!"
     }
   }
 }

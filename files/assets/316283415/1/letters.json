@@ -11,10 +11,10 @@
     },
     {
       "id": "roma", "name": "Roma", "letter": "Romanos", "icon": "🏛️", "color": "#e07a5f",
-      "lon": 12.5, "lat": 41.9, "map": [24.2, 24.5], "status": "soon",
+      "lon": 12.5, "lat": 41.9, "map": [24.2, 24.5], "status": "open", "game": "roma-match",
       "bible": { "pt": "romanos", "pl": "romanos" },
       "problem": "Judeus e gentios disputando quem é mais justo diante de Deus.",
-      "mechanic": "Em breve."
+      "mechanic": "Una os dois povos na mesma oliveira: combine peças de judeus e gentios na mesma jogada e quebre as pedras de julgamento."
     },
     {
       "id": "galacia", "name": "Galácia", "letter": "Gálatas", "icon": "⛓️", "color": "#f4a261",

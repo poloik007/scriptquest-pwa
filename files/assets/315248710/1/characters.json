@@ -102,6 +102,32 @@
         "duration": 4
       },
       "tintSkip": []
+    },
+    {
+      "id": "luke",
+      "name": "São Lucas",
+      "description": "O médico amado, autor do Evangelho e dos Atos. Cuida de cada um com atenção.",
+      "model": "Luke.glb",
+      "material": "luke_material",
+      "animPrefix": [
+        "Luke_"
+      ],
+      "scale": 1.08,
+      "hideNodes": [],
+      "icon": "⚕️",
+      "avatar": "avatar-luke.webp",
+      "color": "#2e7d4f",
+      "unlock": {
+        "type": "free"
+      },
+      "special": {
+        "type": "shield",
+        "name": "Médico Amado",
+        "description": "Por alguns segundos, palavras duras não tiram Amor.",
+        "cooldown": 20,
+        "duration": 5
+      },
+      "tintSkip": []
     }
   ]
 }

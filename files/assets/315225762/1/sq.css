@@ -1077,7 +1077,7 @@ button.sq-pill { pointer-events: auto; color: inherit; font: inherit; }
 .sq-score-total td { font-size: 18px; font-weight: 900; color: var(--sq-primary); border-bottom: 0; }
 /* ---------- Carrossel (tutorial e tela final) ---------- */
 .sq-carousel { width: min(560px, 92vw); max-width: none; display: flex; flex-direction: column; }
-.sq-car-view { display: grid; overflow: hidden; padding: 16px 24px 0; touch-action: pan-y; }
+.sq-car-view { display: grid; grid-template-columns: minmax(0, 1fr); overflow-x: hidden; overflow-y: auto; min-height: 0; padding: 16px 24px 0; touch-action: pan-y; } /* rola se o slide não couber (em pé) */
 .sq-car-slide { grid-area: 1 / 1; display: flex; flex-direction: column; gap: 8px; text-align: center;
   transition: transform .32s cubic-bezier(.3, 1, .4, 1), opacity .25s; }
 .sq-car-slide:not(.sq-on) { opacity: 0; visibility: hidden; pointer-events: none; transition: transform .32s, opacity .25s, visibility 0s .3s; }
@@ -1395,7 +1395,7 @@ button.sq-pill { pointer-events: auto; color: inherit; font: inherit; }
 .sq-map3d .sq-letters-pin.sq-sel b { color: #3b2300; background: linear-gradient(180deg, #ffe680, #f2a81d); }
 
 
-/* ---------- Celular deitado: faixa preta no lado da câmera frontal ----------
+/* ---------- Celular: faixa preta no lado da câmera frontal (deitado: esq./dir.; em pé: cima/baixo) ----------
    screen-manager.js (cameraBand) põe html.sq-band-l / sq-band-r e --sq-band. A interface encolhe desse lado;
    as margens de safe-area das HUDs zeram do lado da faixa (a faixa já cobre o recorte). */
 .sq-cam-band { display: none; position: fixed; top: 0; bottom: 0; width: var(--sq-band, 50px); background: #000;
@@ -1404,6 +1404,12 @@ html.sq-band-l .sq-cam-band-l { display: block; left: 0; }
 html.sq-band-r .sq-cam-band-r { display: block; right: 0; }
 html.sq-band-l #sq-ui { left: var(--sq-band, 50px); }
 html.sq-band-r #sq-ui { right: var(--sq-band, 50px); }
+html.sq-band-t .sq-cam-band-t, html.sq-band-b .sq-cam-band-b { display: block; left: 0; right: 0; width: auto; height: var(--sq-band, 50px); }
+html.sq-band-t .sq-cam-band-t { top: 0; bottom: auto; }
+html.sq-band-b .sq-cam-band-b { bottom: 0; top: auto; }
+html.sq-band-t #sq-ui { top: var(--sq-band, 50px); }
+html.sq-band-b #sq-ui { bottom: var(--sq-band, 50px); }
+html.sq-band-b .sq-screen-minigame { --hz-b: 8px; }
 html.sq-band-l .sq-screen-minigame { --hz-l: 10px; }
 html.sq-band-r .sq-screen-minigame { --hz-r: 10px; }
 html.sq-band-l .sq-screen-roma { --rm-l: 10px; }

@@ -10,6 +10,8 @@
     "step": 0.0166667,
     "timeLimit": 105,
     "zoneRadius": 3.0,
+    "_zoneLayoutComment": "Os grupos mudam de lugar a cada partida (sorteio pela semente: os dois lados do duelo veem igual). Ordem em volta do centro = ordem dos vizinhos. minCenter/edge = distância do centro e folga da borda; minArc/maxArc = abertura entre grupos vizinhos (rad); zoneGap = folga entre círculos; obstacleGap/gateGap = folga até blocos/portões. Blocos/enfeites do mapa que caem em cima de um grupo (ou no caminho dele) saem da partida, no máximo maxDrop blocos (senão fica a tentativa que tirou menos). Se nenhuma tentativa serve, fica o zones fixo do mapa (plan.fixedZones também força o fixo).",
+    "zoneLayout": { "random": true, "order": ["paulo", "apolo", "cristo", "cefas"], "minCenter": 5.0, "edge": 0.8, "minArc": 0.9, "maxArc": 2.4, "zoneGap": 1.0, "obstacleGap": 0.5, "gateGap": 1.0, "maxDrop": 3, "tries": 800 },
     "startUnity": 0.45,
     "fillSeconds": 8,
     "drainOutside": 0.025,
@@ -119,6 +121,16 @@
     "gossip": { "speed": 4.2, "spawnAfter": 6, "respawn": 7, "size": 1 },
     "puffed": { "speed": 1.6, "spawnAfter": 12, "respawn": 12, "size": 1, "maxSize": 2.4, "minSize": 0.35, "shrinkRate": 0.35, "shrinkLove": 2 },
     "score": { "perSecond": 10, "perLove": 100, "perPerfect": 50, "noRetaliationBonus": 300 },
+    "heroBonus": {
+      "revive": 1, "timeMul": 1.1, "timingWindowMul": 1.15, "lives": 1, "firstMistakeShield": 1,
+      "texts": {
+        "revive": "Uma vez por partida, ao perder, continua de graça.",
+        "firstMistakeShield": "A primeira palavra dura que te acertar não tira Amor.",
+        "timeMul": "+10% de tempo na partida.",
+        "timingWindowMul": "Janela para abençoar 15% maior.",
+        "lives": "Uma vida a mais: quando o Amor acabar, volta ao inicial uma vez."
+      }
+    },
     "byBox": {
       "1": { "zones": ["cefas"], "timeLimit": 90 },
       "2": { "zones": ["cefas", "paulo"], "timeLimit": 90 },
@@ -127,7 +139,7 @@
       "5": { "zones": ["paulo", "apolo", "cefas", "cristo"], "enemies": ["gossip", "puffed"], "giftTypes": ["prophecy", "knowledge", "tongues", "interpretation"], "timeLimit": 115 },
       "6": { "zones": ["paulo", "apolo", "cefas", "cristo"], "enemies": ["gossip", "puffed"], "giftTypes": ["prophecy", "knowledge", "tongues", "interpretation"], "timeLimit": 110, "fireMul": 1.15, "speedMul": 1.1 }
     },
-    "beyond": { "speedMul": 0.05, "fireMul": 0.06, "timeLimit": -3, "minTime": 80 },
+    "beyond": { "speedMul": 0.05, "fireMul": 0.06, "timeLimit": -3, "minTime": 80, "maxExtra": 24 },
     "versus": {
       "_comment": "Multiplayer 1 contra 1: Reconciliador x Fofoqueiro (jogador). journey = jornada usada como base; round sobrescreve. Velocidades em u/s, tempos em s. moveSlack = folga de velocidade aceita do celular; maxRewind/netGrace = compensação do atraso da rede no ABENÇOAR.",
       "journey": 4,
@@ -308,6 +320,16 @@
       "spread": false,
       "oliveNeed": 3
     },
+    "heroBonus": {
+      "revive": 1, "timeMul": 1.1, "oliveMul": 1.15, "livesMoves": 3, "firstMistakeShield": 1,
+      "texts": {
+        "revive": "Uma vez por partida, ao perder, continua de graça.",
+        "firstMistakeShield": "A primeira jogada que não ajuda as metas não gasta jogada nem espalha pedra.",
+        "timeMul": "+10% de tempo (sem relógio, +10% de jogadas).",
+        "timingWindowMul": "A Oliveira enche 15% mais rápido.",
+        "lives": "+3 jogadas."
+      }
+    },
     "byBox": {
       "1": { "kinds": 4, "moves": 12, "goals": [{ "type": "collect", "kind": "menorah", "need": 45 }, { "type": "collect", "kind": "laurel", "need": 45 }] },
       "2": { "kinds": 4, "moves": 12, "goals": [{ "type": "graft", "need": 8 }] },
@@ -316,7 +338,7 @@
       "5": { "kinds": 5, "moves": 18, "time": 110, "stones": 6, "spread": true, "goals": [{ "type": "special", "need": 6 }, { "type": "graft", "need": 4 }] },
       "6": { "kinds": 6, "moves": 24, "time": 140, "stones": 6, "stoneHp": 2, "spread": true, "goals": [{ "type": "stones", "need": 6 }, { "type": "collect", "kind": "tablets", "need": 22 }, { "type": "collect", "kind": "grapes", "need": 22 }] }
     },
-    "beyond": { "moves": -0.5, "minMoves": 16, "need": 0.05, "time": -4, "minTime": 90 },
+    "beyond": { "moves": -0.5, "minMoves": 20, "need": 0.05, "maxNeed": 0.5, "time": -4, "minTime": 90 },
     "score": {
       "perPiece": 10,
       "perSpecial": 60,

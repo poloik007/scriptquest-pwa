@@ -1,9 +1,20 @@
 {
   "_comment": "Personagens jogáveis (modelos Meshy com esqueleto Mixamo; clipes com prefixo próprio, ver tools/build-meshy-hero.py). unlock: { type: 'free' | 'level' | 'trophies' | 'coins', value }. special.type: dash | shield | reveal | magnet.",
   "default": "saintpaul",
+  "_bonusComment": "bonus = bônus do herói, SÓ no modo sozinho (nunca no duelo). Cada modo aplica o mesmo id do seu jeito (minigames.json → heroBonus, com o texto do efeito naquele modo).",
+  "_tiersComment": "Classe do herói pelos troféus DELE (só do modo sozinho) = moldura do avatar. Cada classe a partir da Prata libera um avatar especial do herói (cosmetics.json, unlock heroTier).",
+  "tiers": [
+    { "id": "bronze",   "name": "Bronze",   "min": 0,    "color": "#c98a4b", "icon": "🥉" },
+    { "id": "prata",    "name": "Prata",    "min": 250,  "color": "#c0c7d1", "icon": "🥈" },
+    { "id": "ouro",     "name": "Ouro",     "min": 500,  "color": "#f2c230", "icon": "🥇" },
+    { "id": "platina",  "name": "Platina",  "min": 750,  "color": "#7fd3c7", "icon": "💠" },
+    { "id": "diamante", "name": "Diamante", "min": 1000, "color": "#7ab8ff", "icon": "💎" },
+    { "id": "lendario", "name": "Lendário", "min": 2000, "color": "#ff7ad9", "icon": "👑", "animated": true }
+  ],
   "items": [
     {
       "id": "saintpaul",
+      "bonus": { "id": "revive", "name": "Perseverança", "description": "Uma segunda chance por partida." },
       "name": "São Paulo",
       "description": "O apóstolo dos gentios. Caminha firme anunciando o Evangelho por onde passa.",
       "model": "SaintPaul.glb",
@@ -30,6 +41,7 @@
     },
     {
       "id": "barnabas",
+      "bonus": { "id": "firstMistakeShield", "name": "Consolação", "description": "O primeiro erro não conta." },
       "name": "Barnabé",
       "description": "Filho da consolação. Anima quem desanima e acolhe quem chega.",
       "model": "Barnabas.glb",
@@ -55,6 +67,7 @@
     },
     {
       "id": "timothy",
+      "bonus": { "id": "timeMul", "name": "Juventude", "description": "+10% de tempo." },
       "name": "Timóteo",
       "description": "Jovem e fiel discípulo de Paulo. Ninguém despreza a sua juventude.",
       "model": "Timothy.glb",
@@ -80,6 +93,7 @@
     },
     {
       "id": "priscilla",
+      "bonus": { "id": "timingWindowMul", "name": "Hospitalidade", "description": "Janela de acerto 15% maior." },
       "name": "Priscila",
       "description": "Fazedora de tendas com Áquila, abre a casa para a igreja se reunir.",
       "model": "Priscilla.glb",
@@ -105,6 +119,7 @@
     },
     {
       "id": "luke",
+      "bonus": { "id": "lives", "name": "O médico", "description": "+1 vida." },
       "name": "São Lucas",
       "description": "O médico amado, autor do Evangelho e dos Atos. Cuida de cada um com atenção.",
       "model": "Luke.glb",

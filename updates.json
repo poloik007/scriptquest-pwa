@@ -1,0 +1,60 @@
+{
+  "feed": {
+    "site": "https://poloik007.github.io/scriptquest-site/#/atualizacoes",
+    "rss": {
+      "pt": "https://poloik007.github.io/scriptquest-pwa/updates.xml",
+      "pl": "https://poloik007.github.io/scriptquest-pwa/updates-pl.xml"
+    }
+  },
+  "updated": "2026-11-24T17:15:20Z",
+  "releases": [
+    {
+      "version": "0.3.0",
+      "build": "3a67b1dd18",
+      "date": "2026-11-24T17:15:20Z",
+      "source": "https://playcanv.as/apps/8674a4e2",
+      "title": {
+        "pt": "Heróis com troféus próprios e Desafios",
+        "pl": "Bohaterowie z własnymi trofeami i Wyzwania"
+      },
+      "items": [
+        {
+          "pt": "Os troféus agora são de cada herói (os que você já tinha foram para o herói que você usava)",
+          "pl": "Trofea należą teraz do każdego bohatera (dotychczasowe trafiły do bohatera, którym grałeś)"
+        },
+        {
+          "pt": "A classe do herói (Bronze, Prata, Ouro, Platina, Diamante e Lendário) vira a moldura do avatar",
+          "pl": "Klasa bohatera (Brąz, Srebro, Złoto, Platyna, Diament i Legenda) staje się ramką awatara"
+        },
+        {
+          "pt": "Novos avatares de cada herói e de Corinto e Roma, liberados pelos troféus e pelas jornadas vencidas",
+          "pl": "Nowe awatary każdego bohatera oraz Koryntu i Rzymu, odblokowywane trofeami i wygranymi wyprawami"
+        },
+        {
+          "pt": "Cada herói tem um bônus no modo sozinho: Paulo ganha uma segunda chance, Barnabé ignora o primeiro erro, Timóteo tem mais tempo, Priscila tem mais folga e Lucas, uma vida a mais",
+          "pl": "Każdy bohater ma bonus w trybie solo: Paweł dostaje drugą szansę, Barnaba pomija pierwszy błąd, Tymoteusz ma więcej czasu, Pryscylla więcej luzu, a Łukasz dodatkowe życie"
+        },
+        {
+          "pt": "Home com JOGAR e MULTIPLAYER: no multiplayer a cidade e o papel são sorteados",
+          "pl": "Ekran główny z GRAJ i MULTIPLAYER: w multiplayerze miasto i rola są losowane"
+        },
+        {
+          "pt": "Desafios: 3 missões por dia (com uma troca grátis), missões da semana e o Desafio do Dia, igual para todos",
+          "pl": "Wyzwania: 3 misje dziennie (z jedną darmową zmianą), misje tygodnia i Wyzwanie dnia, takie samo dla wszystkich"
+        },
+        {
+          "pt": "O XP agora vem só do multiplayer",
+          "pl": "Doświadczenie (XP) zdobywa się teraz tylko w multiplayerze"
+        },
+        {
+          "pt": "Corinto e Roma podem ir até a jornada 100",
+          "pl": "Korynt i Rzym można przejść aż do wyprawy 100"
+        },
+        {
+          "pt": "Roma traduzida para o polonês",
+          "pl": "Rzym przetłumaczony na polski"
+        }
+      ]
+    }
+  ]
+}

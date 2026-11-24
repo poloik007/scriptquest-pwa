@@ -1,17 +1,17 @@
 {
-  "_comment": "As 7 cidades que receberam cartas de Paulo. Cada cidade é um modo de jogo: a mecânica é o problema que a carta resolve. status: 'open' (jogável) | 'soon'. lon/lat: posição real. map: [x, y] em % da imagem do mapa (art/mapa-cartas.webp), ajustado à mão porque o desenho é estilizado. bible: id do livro em cada Bíblia (pt = Ave-Maria, pl = Gdańska). image (opcional): nome do asset de textura com a ilustração da cidade; sem ele o painel usa um recorte do mapa.",
+  "_comment": "As 7 cidades que receberam cartas de Paulo. Cada cidade é um modo de jogo: a mecânica é o problema que a carta resolve. status: 'open' (jogável) | 'soon'. lon/lat: posição real. map: [x, y] em % da imagem do mapa (art/mapa-cartas.webp), ajustado à mão porque o desenho é estilizado. bible: id do livro em cada Bíblia (pt = Ave-Maria, pl = Gdańska). image (opcional): nome do asset de textura com a ilustração da cidade; sem ele o painel usa um recorte do mapa. tiers (opcional): jornadas vencidas que liberam os avatares da cidade (Bronze, Prata, Ouro, Platina, Diamante, Lendário; mesmas molduras dos heróis). clip (opcional): nome do asset com o WebP animado do jogo sendo jogado, mostrado no pop-up da cidade (gravado com o piloto automático no Launch; tools/city-clips/).",
   "start": "corinto",
   "order": [
     {
       "id": "corinto", "name": "Corinto", "letter": "1 Coríntios", "icon": "🕊️", "color": "#62a8ff",
-      "lon": 22.9, "lat": 37.9, "map": [46.6, 45.6], "status": "open", "game": "corinth-capture",
+      "lon": 22.9, "lat": 37.9, "map": [46.6, 45.6], "status": "open", "game": "corinth-capture", "clip": "clip-corinto.webp", "tiers": [1, 10, 25, 50, 75, 100],
       "bible": { "pt": "i-corintios", "pl": "1-corintios" },
       "problem": "Uma igreja dividida em grupos: “eu sou de Paulo, eu de Apolo…”",
       "mechanic": "Reconcilie os quatro grupos. Abençoe quem te ofende; revidar derruba o Amor."
     },
     {
       "id": "roma", "name": "Roma", "letter": "Romanos", "icon": "🏛️", "color": "#e07a5f",
-      "lon": 12.5, "lat": 41.9, "map": [24.2, 24.5], "status": "open", "game": "roma-match",
+      "lon": 12.5, "lat": 41.9, "map": [24.2, 24.5], "status": "open", "game": "roma-match", "clip": "clip-roma.webp", "tiers": [1, 10, 25, 50, 75, 100],
       "bible": { "pt": "romanos", "pl": "romanos" },
       "problem": "Judeus e gentios disputando quem é mais justo diante de Deus.",
       "mechanic": "Una os dois povos na mesma oliveira: combine peças de judeus e gentios na mesma jogada e quebre as pedras de julgamento."

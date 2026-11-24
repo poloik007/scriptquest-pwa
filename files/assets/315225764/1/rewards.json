@@ -1,7 +1,11 @@
 {
+  "_comment": "match = modo sozinho (troféus para o herói, sem XP). versus = multiplayer (XP do jogador, sem troféus; contra bot vale botXpMul do XP).",
   "match": {
     "trophiesBase": 6, "trophiesBonus": 6,
-    "xpBase": 30, "xpBonus": 30, "xpOnLoss": 10,
+    "coinsBase": 5, "coinsBonus": 10
+  },
+  "versus": {
+    "xpBase": 30, "xpBonus": 30, "xpOnLoss": 10, "botXpMul": 0.2,
     "coinsBase": 5, "coinsBonus": 10
   },
   "streak": {
@@ -16,7 +20,7 @@
     "common": [
       { "weight": 50, "reward": { "type": "coins", "amount": 30 } },
       { "weight": 25, "reward": { "type": "extraTry", "amount": 1 } },
-      { "weight": 15, "reward": { "type": "xp", "amount": 50 } },
+      { "weight": 15, "reward": { "type": "coins", "amount": 50 } },
       { "weight": 10, "reward": { "type": "cosmetic", "rarity": "common" } }
     ],
     "rare": [

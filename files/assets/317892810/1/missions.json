@@ -1,0 +1,32 @@
+{
+  "_comment": "Desafios (scripts/core/missions.js). Por dia: 'daily.count' missões sorteadas do 'daily.pool' (1 troca grátis por dia). Por semana (segunda a domingo): 'weekly.count' do 'weekly.pool'. type: play | win | playCity | winCity (city) | journey (avançar jornada) | versusPlay | versusWin | challenge (jogar o Desafio do Dia). Só entram missões de cidades abertas e de duelo se houver cidade com duelo. reward = recompensa (coins | gems); points = pontos para o futuro Passe de temporada. O dia vira pelo relógio do aparelho (fase 2: relógio do servidor).",
+  "daily": {
+    "count": 3,
+    "freeRerolls": 1,
+    "pool": [
+      { "id": "d_play3", "type": "play", "need": 3, "text": "Jogue 3 partidas", "reward": { "type": "coins", "amount": 20 }, "points": 10 },
+      { "id": "d_win2", "type": "win", "need": 2, "text": "Vença 2 partidas", "reward": { "type": "coins", "amount": 30 }, "points": 15 },
+      { "id": "d_corinto", "type": "winCity", "city": "corinto", "need": 1, "text": "Vença uma partida em Corinto", "reward": { "type": "coins", "amount": 25 }, "points": 10 },
+      { "id": "d_roma", "type": "winCity", "city": "roma", "need": 1, "text": "Vença uma partida em Roma", "reward": { "type": "coins", "amount": 25 }, "points": 10 },
+      { "id": "d_journey", "type": "journey", "need": 1, "text": "Avance uma jornada", "reward": { "type": "coins", "amount": 30 }, "points": 15 },
+      { "id": "d_versus", "type": "versusPlay", "need": 1, "text": "Jogue um duelo no multiplayer", "reward": { "type": "coins", "amount": 30 }, "points": 15 },
+      { "id": "d_challenge", "type": "challenge", "need": 1, "text": "Jogue o Desafio do Dia", "reward": { "type": "coins", "amount": 20 }, "points": 10 }
+    ]
+  },
+  "weekly": {
+    "count": 3,
+    "pool": [
+      { "id": "w_win15", "type": "win", "need": 15, "text": "Vença 15 partidas", "reward": { "type": "gems", "amount": 5 }, "points": 50 },
+      { "id": "w_play25", "type": "play", "need": 25, "text": "Jogue 25 partidas", "reward": { "type": "coins", "amount": 150 }, "points": 50 },
+      { "id": "w_journey5", "type": "journey", "need": 5, "text": "Avance 5 jornadas", "reward": { "type": "gems", "amount": 5 }, "points": 60 },
+      { "id": "w_versus5", "type": "versusWin", "need": 5, "text": "Vença 5 duelos no multiplayer", "reward": { "type": "gems", "amount": 8 }, "points": 60 },
+      { "id": "w_challenge5", "type": "challenge", "need": 5, "text": "Jogue o Desafio do Dia em 5 dias", "reward": { "type": "coins", "amount": 200 }, "points": 60 }
+    ]
+  },
+  "challenge": {
+    "_comment": "Desafio do Dia: mesma cidade, jornada e semente para todos no dia (cidade gira entre as abertas). Não avança a jornada. Prêmio só na primeira vitória do dia.",
+    "journey": 5,
+    "reward": { "type": "coins", "amount": 50 },
+    "points": 20
+  }
+}

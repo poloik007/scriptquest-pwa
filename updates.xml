@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ScriptQuest — Notas de atualização</title>
+    <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+    <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates.xml" rel="self" type="application/rss+xml"/>
+    <description>O que mudou em cada versão do ScriptQuest.</description>
+    <language>pt-BR</language>
+    <lastBuildDate>Tue, 24 Nov 2026 17:15:20 GMT</lastBuildDate>
+    <item>
+      <title>v0.3.0 — Heróis com troféus próprios e Desafios</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.3.0</guid>
+      <pubDate>Tue, 24 Nov 2026 17:15:20 GMT</pubDate>
+      <description><![CDATA[<ul><li>Os troféus agora são de cada herói (os que você já tinha foram para o herói que você usava)</li><li>A classe do herói (Bronze, Prata, Ouro, Platina, Diamante e Lendário) vira a moldura do avatar</li><li>Novos avatares de cada herói e de Corinto e Roma, liberados pelos troféus e pelas jornadas vencidas</li><li>Cada herói tem um bônus no modo sozinho: Paulo ganha uma segunda chance, Barnabé ignora o primeiro erro, Timóteo tem mais tempo, Priscila tem mais folga e Lucas, uma vida a mais</li><li>Home com JOGAR e MULTIPLAYER: no multiplayer a cidade e o papel são sorteados</li><li>Desafios: 3 missões por dia (com uma troca grátis), missões da semana e o Desafio do Dia, igual para todos</li><li>O XP agora vem só do multiplayer</li><li>Corinto e Roma podem ir até a jornada 100</li><li>Roma traduzida para o polonês</li></ul><p>Versão 3a67b1dd18</p>]]></description>
+    </item>
+  </channel>
+</rss>

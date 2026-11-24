@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ScriptQuest — Informacje o aktualizacjach</title>
+    <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+    <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates-pl.xml" rel="self" type="application/rss+xml"/>
+    <description>Co się zmieniło w każdej wersji ScriptQuest.</description>
+    <language>pl</language>
+    <lastBuildDate>Tue, 24 Nov 2026 17:15:20 GMT</lastBuildDate>
+    <item>
+      <title>v0.3.0 — Bohaterowie z własnymi trofeami i Wyzwania</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.3.0</guid>
+      <pubDate>Tue, 24 Nov 2026 17:15:20 GMT</pubDate>
+      <description><![CDATA[<ul><li>Trofea należą teraz do każdego bohatera (dotychczasowe trafiły do bohatera, którym grałeś)</li><li>Klasa bohatera (Brąz, Srebro, Złoto, Platyna, Diament i Legenda) staje się ramką awatara</li><li>Nowe awatary każdego bohatera oraz Koryntu i Rzymu, odblokowywane trofeami i wygranymi wyprawami</li><li>Każdy bohater ma bonus w trybie solo: Paweł dostaje drugą szansę, Barnaba pomija pierwszy błąd, Tymoteusz ma więcej czasu, Pryscylla więcej luzu, a Łukasz dodatkowe życie</li><li>Ekran główny z GRAJ i MULTIPLAYER: w multiplayerze miasto i rola są losowane</li><li>Wyzwania: 3 misje dziennie (z jedną darmową zmianą), misje tygodnia i Wyzwanie dnia, takie samo dla wszystkich</li><li>Doświadczenie (XP) zdobywa się teraz tylko w multiplayerze</li><li>Korynt i Rzym można przejść aż do wyprawy 100</li><li>Rzym przetłumaczony na polski</li></ul><p>Wersja 3a67b1dd18</p>]]></description>
+    </item>
+  </channel>
+</rss>

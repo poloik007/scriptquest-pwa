@@ -6,7 +6,14 @@
     <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates.xml" rel="self" type="application/rss+xml"/>
     <description>O que mudou em cada versão do ScriptQuest.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 24 Nov 2026 17:15:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 09:38:55 GMT</lastBuildDate>
+    <item>
+      <title>v0.4.0 — Filipos, Natal e as 7 virtudes</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.4.0</guid>
+      <pubDate>Thu, 26 Nov 2026 09:38:55 GMT</pubDate>
+      <description><![CDATA[<ul><li>Filipos: Cântico da meia-noite, um jogo de ritmo com Paulo e Silas na prisão, até o terremoto abrir as portas.</li><li>Músicas de salmos, da Missa gregoriana e de Vivaldi; no Natal, Adeste Fideles e Noite Feliz.</li><li>Skins de Natal dos heróis na Loja, com o avatar do perfil de presente.</li><li>Os níveis viram as 7 virtudes, da Temperança à Caridade.</li><li>Loja nova, com categorias, cards grandes e um item em destaque.</li><li>Heróis com moldura pela classe, avatares desenhados para todos e São Lucas renovado.</li><li>O mapa das cartas agora fica sobre uma mesa da época, com lamparinas acesas.</li><li>Multiplayer entra direto com o herói que você está usando.</li><li>Bíblia em português do Pe. Matos Soares e mais folga no tempo do toque.</li></ul><p>Versão 24e31fd945</p>]]></description>
+    </item>
     <item>
       <title>v0.3.0 — Heróis com troféus próprios e Desafios</title>
       <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>

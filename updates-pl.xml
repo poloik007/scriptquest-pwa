@@ -6,7 +6,14 @@
     <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates-pl.xml" rel="self" type="application/rss+xml"/>
     <description>Co się zmieniło w każdej wersji ScriptQuest.</description>
     <language>pl</language>
-    <lastBuildDate>Tue, 24 Nov 2026 17:15:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 09:38:55 GMT</lastBuildDate>
+    <item>
+      <title>v0.4.0 — Filippi, Boże Narodzenie i 7 cnót</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.4.0</guid>
+      <pubDate>Thu, 26 Nov 2026 09:38:55 GMT</pubDate>
+      <description><![CDATA[<ul><li>Filippi: Pieśń o północy, gra rytmiczna z Pawłem i Sylasem w więzieniu, aż trzęsienie ziemi otworzy drzwi.</li><li>Psalmy, chorałowa Msza i Vivaldi; na Boże Narodzenie Adeste Fideles i Cicha noc.</li><li>Świąteczne skórki bohaterów w Sklepie, z awatarem profilu w prezencie.</li><li>Poziomy stają się 7 cnotami, od Umiarkowania do Miłości.</li><li>Nowy sklep z kategoriami, dużymi kartami i wyróżnionym przedmiotem.</li><li>Bohaterowie z ramką według klasy, rysowane awatary dla wszystkich i odnowiony święty Łukasz.</li><li>Mapa listów leży teraz na stole z epoki, z zapalonymi lampkami.</li><li>Multiplayer startuje od razu z bohaterem, którym grasz.</li><li>Portugalska Biblia w przekładzie ks. Matosa Soaresa i więcej luzu w czasie dotknięcia.</li></ul><p>Wersja 24e31fd945</p>]]></description>
+    </item>
     <item>
       <title>v0.3.0 — Bohaterowie z własnymi trofeami i Wyzwania</title>
       <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>

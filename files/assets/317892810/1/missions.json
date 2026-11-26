@@ -8,6 +8,7 @@
       { "id": "d_win2", "type": "win", "need": 2, "text": "Vença 2 partidas", "reward": { "type": "coins", "amount": 30 }, "points": 15 },
       { "id": "d_corinto", "type": "winCity", "city": "corinto", "need": 1, "text": "Vença uma partida em Corinto", "reward": { "type": "coins", "amount": 25 }, "points": 10 },
       { "id": "d_roma", "type": "winCity", "city": "roma", "need": 1, "text": "Vença uma partida em Roma", "reward": { "type": "coins", "amount": 25 }, "points": 10 },
+      { "id": "d_filipos", "type": "winCity", "city": "filipos", "need": 1, "text": "Vença uma partida em Filipos", "reward": { "type": "coins", "amount": 25 }, "points": 10 },
       { "id": "d_journey", "type": "journey", "need": 1, "text": "Avance uma jornada", "reward": { "type": "coins", "amount": 30 }, "points": 15 },
       { "id": "d_versus", "type": "versusPlay", "need": 1, "text": "Jogue um duelo no multiplayer", "reward": { "type": "coins", "amount": 30 }, "points": 15 },
       { "id": "d_challenge", "type": "challenge", "need": 1, "text": "Jogue o Desafio do Dia", "reward": { "type": "coins", "amount": 20 }, "points": 10 }

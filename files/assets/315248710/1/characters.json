@@ -41,6 +41,7 @@
     },
     {
       "id": "barnabas",
+      "avatar": "avatar-barnabas.webp",
       "bonus": { "id": "firstMistakeShield", "name": "Consolação", "description": "O primeiro erro não conta." },
       "name": "Barnabé",
       "description": "Filho da consolação. Anima quem desanima e acolhe quem chega.",
@@ -67,6 +68,7 @@
     },
     {
       "id": "timothy",
+      "avatar": "avatar-timothy.webp",
       "bonus": { "id": "timeMul", "name": "Juventude", "description": "+10% de tempo." },
       "name": "Timóteo",
       "description": "Jovem e fiel discípulo de Paulo. Ninguém despreza a sua juventude.",
@@ -93,6 +95,7 @@
     },
     {
       "id": "priscilla",
+      "avatar": "avatar-priscilla.webp",
       "bonus": { "id": "timingWindowMul", "name": "Hospitalidade", "description": "Janela de acerto 15% maior." },
       "name": "Priscila",
       "description": "Fazedora de tendas com Áquila, abre a casa para a igreja se reunir.",

@@ -6,8 +6,56 @@
       "pl": "https://poloik007.github.io/scriptquest-pwa/updates-pl.xml"
     }
   },
-  "updated": "2026-11-24T17:15:20Z",
+  "updated": "2026-11-26T09:38:55Z",
   "releases": [
+    {
+      "version": "0.4.0",
+      "build": "24e31fd945",
+      "date": "2026-11-26T09:38:55Z",
+      "source": "https://playcanv.as/apps/e70fc316",
+      "title": {
+        "pt": "Filipos, Natal e as 7 virtudes",
+        "pl": "Filippi, Boże Narodzenie i 7 cnót"
+      },
+      "items": [
+        {
+          "pt": "Filipos: Cântico da meia-noite, um jogo de ritmo com Paulo e Silas na prisão, até o terremoto abrir as portas.",
+          "pl": "Filippi: Pieśń o północy, gra rytmiczna z Pawłem i Sylasem w więzieniu, aż trzęsienie ziemi otworzy drzwi."
+        },
+        {
+          "pt": "Músicas de salmos, da Missa gregoriana e de Vivaldi; no Natal, Adeste Fideles e Noite Feliz.",
+          "pl": "Psalmy, chorałowa Msza i Vivaldi; na Boże Narodzenie Adeste Fideles i Cicha noc."
+        },
+        {
+          "pt": "Skins de Natal dos heróis na Loja, com o avatar do perfil de presente.",
+          "pl": "Świąteczne skórki bohaterów w Sklepie, z awatarem profilu w prezencie."
+        },
+        {
+          "pt": "Os níveis viram as 7 virtudes, da Temperança à Caridade.",
+          "pl": "Poziomy stają się 7 cnotami, od Umiarkowania do Miłości."
+        },
+        {
+          "pt": "Loja nova, com categorias, cards grandes e um item em destaque.",
+          "pl": "Nowy sklep z kategoriami, dużymi kartami i wyróżnionym przedmiotem."
+        },
+        {
+          "pt": "Heróis com moldura pela classe, avatares desenhados para todos e São Lucas renovado.",
+          "pl": "Bohaterowie z ramką według klasy, rysowane awatary dla wszystkich i odnowiony święty Łukasz."
+        },
+        {
+          "pt": "O mapa das cartas agora fica sobre uma mesa da época, com lamparinas acesas.",
+          "pl": "Mapa listów leży teraz na stole z epoki, z zapalonymi lampkami."
+        },
+        {
+          "pt": "Multiplayer entra direto com o herói que você está usando.",
+          "pl": "Multiplayer startuje od razu z bohaterem, którym grasz."
+        },
+        {
+          "pt": "Bíblia em português do Pe. Matos Soares e mais folga no tempo do toque.",
+          "pl": "Portugalska Biblia w przekładzie ks. Matosa Soaresa i więcej luzu w czasie dotknięcia."
+        }
+      ]
+    },
     {
       "version": "0.3.0",
       "build": "3a67b1dd18",

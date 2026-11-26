@@ -20,7 +20,7 @@
     "fireMul": 1,
     "speedMul": 1,
     "love": { "start": 1.5, "max": 3, "zoneUnited": 0.75, "perfect": 0.1, "hit": 0.25, "retaliate": 0.5 },
-    "bless": { "perfect": 0.12, "good": 0.25, "whiffLock": 0.4, "perfectUnity": 0.05 },
+    "bless": { "perfect": 0.16, "good": 0.32, "whiffLock": 0.4, "perfectUnity": 0.05 },
     "retaliate": { "unity": 0.1, "cooldown": 0.6 },
     "words": {
       "interval": 0.75, "calm": 1.5, "firstDelay": 0.9, "speed": 4.2, "hitRadius": 0.6,
@@ -116,6 +116,52 @@
           { "x": -8.9, "z": -8.9, "kind": "bush" }, { "x": -8.9, "z": 8.9, "kind": "bush" },
           { "x": 8.9, "z": -8.9, "kind": "bush" }, { "x": 8.9, "z": 8.9, "kind": "bush" }
         ]
+      },
+      {
+        "id": "praca",
+        "name": "Praça quadrada",
+        "shape": "rect",
+        "half": 9,
+        "zoneRadius": 2.6,
+        "zoneLayout": {"random": false},
+        "zones": {"paulo": [-5, -5], "apolo": [5, -5], "cristo": [5, 5], "cefas": [-5, 5]},
+        "enemyEntries": [[0, -8.5], [0, 8.5], [-8.5, 0], [8.5, 0]],
+        "gifts": [[0, -7.5], [0, 7.5], [-7.5, 0], [7.5, 0]],
+        "obstacles": [
+          {"x": -2.0, "z": -7.9, "w": 1.0, "d": 1.0, "kind": "crates"}, {"x": -2.0, "z": 7.9, "w": 1.0, "d": 1.0, "kind": "crates"},
+          {"x": 2.0, "z": -7.9, "w": 1.0, "d": 1.0, "kind": "crates"}, {"x": 2.0, "z": 7.9, "w": 1.0, "d": 1.0, "kind": "crates"},
+          {"x": -7.9, "z": -2.0, "w": 1.0, "d": 1.0, "kind": "amphorae"}, {"x": -7.9, "z": 2.0, "w": 1.0, "d": 1.0, "kind": "amphorae"},
+          {"x": 7.9, "z": -2.0, "w": 1.0, "d": 1.0, "kind": "amphorae"}, {"x": 7.9, "z": 2.0, "w": 1.0, "d": 1.0, "kind": "amphorae"}
+        ],
+        "decor": [
+          {"x": -8.1, "z": -8.1, "kind": "bush"}, {"x": -8.1, "z": 8.1, "kind": "bush"},
+          {"x": 8.1, "z": -8.1, "kind": "bush"}, {"x": 8.1, "z": 8.1, "kind": "bush"},
+          {"x": -4.0, "z": -8.4, "kind": "flowers"}, {"x": -4.0, "z": 8.4, "kind": "flowers"},
+          {"x": 4.0, "z": -8.4, "kind": "flowers"}, {"x": 4.0, "z": 8.4, "kind": "flowers"},
+          {"x": -8.4, "z": -4.0, "kind": "flowers"}, {"x": -8.4, "z": 4.0, "kind": "flowers"},
+          {"x": 8.4, "z": -4.0, "kind": "flowers"}, {"x": 8.4, "z": 4.0, "kind": "flowers"}
+        ]
+      },
+      {
+        "id": "patio",
+        "name": "Pátio",
+        "shape": "rect",
+        "half": 9,
+        "zoneRadius": 2.6,
+        "zoneLayout": {"minCenter": 4.0, "edge": 0.6},
+        "zones": {"paulo": [-5, -5], "apolo": [5, -5], "cristo": [5, 5], "cefas": [-5, 5]},
+        "enemyEntries": [[0, -8.5], [0, 8.5], [-8.5, 0], [8.5, 0]],
+        "gifts": [[0, -6.8], [0, 6.8], [-6.8, 0], [6.8, 0]],
+        "obstacles": [
+          {"x": -2.3, "z": -8.0, "w": 0.9, "d": 0.9, "kind": "pillar"}, {"x": -2.3, "z": 8.0, "w": 0.9, "d": 0.9, "kind": "pillar"},
+          {"x": 2.3, "z": -8.0, "w": 0.9, "d": 0.9, "kind": "pillar"}, {"x": 2.3, "z": 8.0, "w": 0.9, "d": 0.9, "kind": "pillar"},
+          {"x": -8.0, "z": -2.3, "w": 0.9, "d": 0.9, "kind": "pillar"}, {"x": -8.0, "z": 2.3, "w": 0.9, "d": 0.9, "kind": "pillar"},
+          {"x": 8.0, "z": -2.3, "w": 0.9, "d": 0.9, "kind": "pillar"}, {"x": 8.0, "z": 2.3, "w": 0.9, "d": 0.9, "kind": "pillar"}
+        ],
+        "decor": [
+          {"x": -8.1, "z": -8.1, "kind": "flowers"}, {"x": -8.1, "z": 8.1, "kind": "flowers"},
+          {"x": 8.1, "z": -8.1, "kind": "flowers"}, {"x": 8.1, "z": 8.1, "kind": "flowers"}
+        ]
       }
     ],
     "gossip": { "speed": 4.2, "spawnAfter": 6, "respawn": 7, "size": 1 },
@@ -131,6 +177,21 @@
         "lives": "Uma vida a mais: quando o Amor acabar, volta ao inicial uma vez."
       }
     },
+    "_resultVersesComment": "Versículo da tela final: sorteado desta lista a cada partida (sem repetir o último). Texto do Pe. Matos Soares (domínio público); polonês (Gdańska) em locale-pl.json.",
+    "resultVerses": [
+      {"ref": "1 Co 1:9", "text": "Fiel é Deus, pelo qual fostes chamados à sociedade de seu Filho Jesus Cristo Nosso Senhor."},
+      {"ref": "1 Co 3:6", "text": "Eu plantei. Apolo regou, mas Deus é que deu o crescimento."},
+      {"ref": "1 Co 3:9", "text": "Efetivamente, somos cooperadores de Deus. Vós sois cultura de Deus, sois edifício de Deus."},
+      {"ref": "1 Co 10:17", "text": "Visto que há um só pão, nós, embora muitos, formamos um só corpo, nós todos que participamos do mesmo pão."},
+      {"ref": "1 Co 12:12", "text": "Do mesmo modo que o corpo é um e tem muitos membros, mas todos os membros do corpo, embora sejam muitos, são contudo um só corpo, assim é também Cristo."},
+      {"ref": "1 Co 12:26", "text": "Se um membro sofre, todos os membros sofrem com ele; se um membro recebe glória, todos os membros se regozijam com ele."},
+      {"ref": "1 Co 12:27", "text": "Ora vós sois corpo de Cristo, e cada um, por sua parte, um dos seus membros."},
+      {"ref": "1 Co 13:4", "text": "A caridade é paciente, é benéfica; a caridade não é invejosa, não é temerária; não se ensoberbece."},
+      {"ref": "1 Co 13:7", "text": "Tudo desculpa, tudo crê, tudo espera, tudo sofre."},
+      {"ref": "1 Co 13:13", "text": "Agora permanecem (como necessárias para todos) estas três coisas: a fé, a esperança, a caridade; porém, a maior delas é a caridade."},
+      {"ref": "1 Co 15:58", "text": "Portanto, meus amados Irmãos, sede firmes e constantes, trabalhando sempre cada vez mais na obra do Senhor, sabendo que o vosso trabalho não é vão no Senhor."},
+      {"ref": "1 Co 16:14", "text": "Todas as vossas obras sejam feitas em caridade."}
+    ],
     "byBox": {
       "1": { "zones": ["cefas"], "timeLimit": 90 },
       "2": { "zones": ["cefas", "paulo"], "timeLimit": 90 },
@@ -161,7 +222,7 @@
           "text": {
             "schism": "Um boato bastou para um grupo ir embora. Paulo temia encontrar em Corinto contendas e mexericos (2 Co 12:20).",
             "won": "Você uniu a igreja mesmo com o mexerico correndo solto. Era isso que Paulo pedia: que não haja divisões entre vós (1 Co 1:10).",
-            "blessed": "Você abençoou o Fofoqueiro {n}x em vez de revidar: “insultados, abençoamos” (1 Co 4:12).",
+            "blessed": "Você abençoou o Fofoqueiro {n}x em vez de revidar: “amaldiçoam-nos, e bendizemos” (1 Co 4:12).",
             "retaliated": "Revidar parou o Fofoqueiro por um segundo, mas ele voltou mais rápido e o seu Amor caiu. A caridade “não se irrita” (1 Co 13:5).",
             "time": "O tempo acabou com a igreja ainda dividida. Quando um membro sofre, todos sofrem com ele (1 Co 12:26).",
             "love": "Sem Amor, cada palavra dura feriu de verdade. “A caridade é paciente” (1 Co 13:4).",
@@ -209,33 +270,33 @@
       "interpretation": { "name": "Interpretação", "icon": "👂", "color": "#b8f2a1" }
     },
     "verses": {
-      "opening": { "ref": "1 Co 1:10", "text": "Que todos estejais em pleno acordo e que não haja entre vós divisões." },
-      "factions": { "ref": "1 Co 1:12", "text": "“Eu sou de Paulo; eu, de Apolo; eu, de Cefas; eu, de Cristo”." },
-      "pauloZone": { "ref": "1 Co 1:13", "text": "Estaria Cristo dividido? É Paulo quem foi crucificado por vós?" },
-      "perfect": { "ref": "1 Co 4:12", "text": "Insultados, abençoamos." },
-      "retaliate": { "ref": "1 Co 13:5", "text": "A caridade não se irrita, não guarda rancor." },
-      "gong": { "ref": "1 Co 13:1", "text": "Se não tiver caridade, sou como o bronze que soa, ou como o címbalo que retine." },
-      "puffGrow": { "ref": "1 Co 8:1", "text": "A ciência incha, a caridade constrói." },
-      "puffedContest": { "ref": "1 Co 13:4", "text": "A caridade não é orgulhosa. Não é arrogante." },
-      "tonguesAlone": { "ref": "1 Co 14:28", "text": "Se não houver intérprete, fiquem calados na reunião." },
-      "interpretation": { "ref": "1 Co 14:27", "text": "…e haja alguém que interprete." },
-      "united": { "ref": "1 Co 12:26", "text": "Se um membro é tratado com carinho, todos os outros se congratulam por ele." },
-      "won": { "ref": "1 Co 10:17", "text": "Há um único pão; nós, embora sendo muitos, formamos um só corpo." }
+      "opening": { "ref": "1 Co 1:10", "text": "Que digais todos o mesmo e que entre vós não haja discórdias, mas vivei em perfeita harmonia no mesmo espírito e no mesmo parecer." },
+      "factions": { "ref": "1 Co 1:12", "text": "“Eu sou de Paulo! Eu de Apolo! Eu de Cefas! Eu de Cristo.”" },
+      "pauloZone": { "ref": "1 Co 1:13", "text": "Está dividido Cristo? Porventura Paulo foi crucificado por vós?" },
+      "perfect": { "ref": "1 Co 4:12", "text": "Amaldiçoam-nos, e bendizemos." },
+      "retaliate": { "ref": "1 Co 13:5", "text": "Não se irrita, não guarda ressentimento pelo mal sofrido." },
+      "gong": { "ref": "1 Co 13:1", "text": "Se não tiver caridade, sou como um bronze que soa, ou como um címbalo que tine." },
+      "puffGrow": { "ref": "1 Co 8:1", "text": "A ciência incha, mas a caridade edifica." },
+      "puffedContest": { "ref": "1 Co 13:4", "text": "A caridade não é invejosa, não é temerária; não se ensoberbece." },
+      "tonguesAlone": { "ref": "1 Co 14:28", "text": "Se não houver intérprete, estejam calados na Igreja." },
+      "interpretation": { "ref": "1 Co 14:27", "text": "…e haja um que interprete." },
+      "united": { "ref": "1 Co 12:26", "text": "Se um membro recebe glória, todos os membros se regozijam com ele." },
+      "won": { "ref": "1 Co 10:17", "text": "Há um só pão, nós, embora muitos, formamos um só corpo." }
     },
     "lessons": {
       "perfectMin": 3,
       "order": ["schism", "love", "time", "retaliate", "gong", "tonguesAlone", "puffGrew", "perfect", "interpreted", "won"],
       "text": {
-        "schism": "O grupo {zone} foi embora quando a unidade chegou a zero. Paulo pediu: “que não haja entre vós divisões” (1 Co 1:10).",
+        "schism": "O grupo {zone} foi embora quando a unidade chegou a zero. Paulo pediu: “que entre vós não haja discórdias” (1 Co 1:10).",
         "love": "Sem Amor, cada palavra dura feriu de verdade. “A caridade é paciente” (1 Co 13:4).",
         "time": "O tempo acabou com a igreja ainda dividida. Quando um membro sofre, todos sofrem com ele (1 Co 12:26).",
         "retaliate": "Revidar encheu a barra na hora, mas esvaziou o seu Amor. Por isso Paulo escreveu que a caridade “não se irrita” (1 Co 13:5).",
-        "gong": "Seus dons sem Amor só fizeram barulho de gongo: sem caridade, “sou como o bronze que soa” (1 Co 13:1).",
-        "tonguesAlone": "Línguas sem intérprete confundiram a igreja. Por isso: “haja alguém que interprete” (1 Co 14:27).",
-        "puffGrew": "O Conhecimento afastou os inimigos, mas fez o Inchado crescer: “a ciência incha, a caridade constrói” (1 Co 8:1).",
-        "perfect": "Você abençoou quem te ofendeu {n} vezes. Era assim que Paulo vivia: “insultados, abençoamos” (1 Co 4:12).",
+        "gong": "Seus dons sem Amor só fizeram barulho de gongo: sem caridade, “sou como um bronze que soa” (1 Co 13:1).",
+        "tonguesAlone": "Línguas sem intérprete confundiram a igreja. Por isso: “haja um que interprete” (1 Co 14:27).",
+        "puffGrew": "O Conhecimento afastou os inimigos, mas fez o Inchado crescer: “a ciência incha, mas a caridade edifica” (1 Co 8:1).",
+        "perfect": "Você abençoou quem te ofendeu {n} vezes. Era assim que Paulo vivia: “amaldiçoam-nos, e bendizemos” (1 Co 4:12).",
         "interpreted": "Línguas com Interpretação edificaram todos os grupos de uma vez (1 Co 14:27).",
-        "won": "Os grupos divididos viraram uma só mesa: “há um único pão… formamos um só corpo” (1 Co 10:17).",
+        "won": "Os grupos divididos viraram uma só mesa: “há um só pão… formamos um só corpo” (1 Co 10:17).",
         "fallback": "Paulo escreveu aos coríntios para que a igreja fosse um só corpo (1 Co 12:12)."
       }
     }
@@ -330,15 +391,41 @@
         "lives": "+3 jogadas."
       }
     },
+    "_resultVersesComment": "Versículo da tela final: sorteado desta lista a cada partida (sem repetir o último). Texto do Pe. Matos Soares (domínio público); polonês (Gdańska) em locale-pl.json.",
+    "resultVerses": [
+      {"ref": "Rm 5:1", "text": "Justificados, pois, pela fé, tenhamos paz com Deus, por meio de Nosso Senhor Jesus Cristo."},
+      {"ref": "Rm 5:8", "text": "Mas Deus manifesta a sua caridade para connosco, porque, quando ainda éramos pecadores, então morreu Cristo por nós."},
+      {"ref": "Rm 8:28", "text": "Ora nós sabemos que todas as coisas concorrem para o bem daqueles que amam a Deus, para o bem daqueles que, segundo o seu desígnio, foram chamados."},
+      {"ref": "Rm 8:31", "text": "Que diremos, pois, à vista destas coisas? Se Deus é por nós, quem será contra nós?"},
+      {"ref": "Rm 12:5", "text": "Assim, ainda que muitos, somos um só corpo em Cristo, e todos, membros uns dos outros."},
+      {"ref": "Rm 12:10", "text": "Amai-vos reciprocamente com caridade fraternal, adiantando-vos em honrar uns aos outros."},
+      {"ref": "Rm 12:12", "text": "Alegres na esperança; pacientes na tribulação; perseverantes na oração."},
+      {"ref": "Rm 12:21", "text": "Não te deixes vencer do mal, mas vence o mal com o bem."},
+      {"ref": "Rm 13:10", "text": "A caridade não faz mal ao próximo. Logo, o amor é o complemento da lei."},
+      {"ref": "Rm 14:19", "text": "Sigamos, pois, as coisas que contribuem para a paz e para a edificação mútua."},
+      {"ref": "Rm 15:5", "text": "O Deus da paciência e da consolação vos conceda ter uns para com os outros os mesmos sentimentos segundo Jesus Cristo."},
+      {"ref": "Rm 15:7", "text": "Por isso, acolhei-vos uns aos outros, como também Cristo vos acolheu para glória de Deus."},
+      {"ref": "Rm 15:13", "text": "O Deus, pois, da esperança vos encha de todo o gozo e de paz na (vossa) fé, para que abundeis na esperança pela virtude do Espírito Santo."}
+    ],
     "byBox": {
-      "1": { "kinds": 4, "moves": 12, "goals": [{ "type": "collect", "kind": "menorah", "need": 45 }, { "type": "collect", "kind": "laurel", "need": 45 }] },
-      "2": { "kinds": 4, "moves": 12, "goals": [{ "type": "graft", "need": 8 }] },
-      "3": { "kinds": 5, "moves": 16, "stones": 10, "goals": [{ "type": "stones", "need": 10 }, { "type": "graft", "need": 4 }] },
-      "4": { "kinds": 5, "moves": 19, "time": 120, "stones": 8, "spread": true, "goals": [{ "type": "stones", "need": 8 }, { "type": "collect", "kind": "scroll", "need": 35 }] },
-      "5": { "kinds": 5, "moves": 18, "time": 110, "stones": 6, "spread": true, "goals": [{ "type": "special", "need": 6 }, { "type": "graft", "need": 4 }] },
-      "6": { "kinds": 6, "moves": 24, "time": 140, "stones": 6, "stoneHp": 2, "spread": true, "goals": [{ "type": "stones", "need": 6 }, { "type": "collect", "kind": "tablets", "need": 22 }, { "type": "collect", "kind": "grapes", "need": 22 }] }
+      "1": { "kinds": 4, "moves": 12, "goals": [{ "type": "collect", "kind": "menorah", "need": 45 }, { "type": "collect", "kind": "laurel", "need": 45 }], "stars": [9500, 11000] },
+      "2": { "kinds": 4, "moves": 12, "goals": [{ "type": "graft", "need": 8 }], "stars": [8500, 12000] },
+      "3": { "kinds": 5, "moves": 16, "stones": 10, "goals": [{ "type": "stones", "need": 10 }, { "type": "graft", "need": 4 }], "stars": [5000, 6000] },
+      "4": { "kinds": 5, "moves": 19, "time": 120, "stones": 8, "spread": true, "goals": [{ "type": "stones", "need": 8 }, { "type": "collect", "kind": "scroll", "need": 35 }], "stars": [7500, 9000] },
+      "5": { "kinds": 5, "moves": 18, "time": 110, "stones": 6, "spread": true, "goals": [{ "type": "special", "need": 6 }, { "type": "graft", "need": 4 }], "stars": [6000, 7500] },
+      "6": { "kinds": 6, "moves": 24, "time": 140, "stones": 6, "stoneHp": 2, "spread": true, "goals": [{ "type": "stones", "need": 6 }, { "type": "collect", "kind": "tablets", "need": 22 }, { "type": "collect", "kind": "grapes", "need": 22 }], "stars": [5500, 8500] }
     },
-    "beyond": { "moves": -0.5, "minMoves": 20, "need": 0.05, "maxNeed": 0.5, "time": -4, "minTime": 90 },
+    "beyond": { "moves": -0.5, "minMoves": 20, "need": 0.05, "maxNeed": 0.5, "time": -4, "minTime": 90,
+      "_templatesComment": "Da 7ª jornada em diante, cada jornada usa um destes modelos (sorteados pela semente da volta, sem repetir em seguida). kind \"j\"/\"g\" = um tipo daquele povo, sorteado pela jornada. A dificuldade sobe com need/moves/time acima até o teto.",
+      "templates": [
+        {"id": "pedras-enxertos", "title": "Pedras e enxertos", "goal": "Quebre as pedras e faça enxertos.", "kinds": 6, "moves": 24, "time": 140, "stones": 7, "stoneHp": 1, "spread": true, "goals": [{"type": "stones", "need": 7}, {"type": "graft", "need": 4}], "stars": [5500, 6500]},
+        {"id": "dois-povos", "title": "Dois povos, muitas peças", "goal": "Junte muitas peças de judeus e de gentios.", "kinds": 5, "moves": 24, "time": 0, "stones": 0, "goals": [{"type": "collect", "kind": "j", "need": 28}, {"type": "collect", "kind": "g", "need": 28}], "stars": [5800, 6800]},
+        {"id": "pomba-ramo", "title": "A pomba e o ramo", "goal": "Faça especiais e enxertos.", "kinds": 6, "moves": 24, "time": 140, "stones": 0, "stoneHp": 1, "spread": false, "goals": [{"type": "special", "need": 5}, {"type": "graft", "need": 3}], "stars": [5500, 6200]},
+        {"id": "uma-oliveira", "title": "Uma só oliveira", "goal": "Pedras duras, peças dos dois povos e enxertos.", "kinds": 6, "moves": 24, "time": 140, "stones": 6, "stoneHp": 2, "spread": true, "goals": [{"type": "stones", "need": 6}, {"type": "collect", "kind": "j", "need": 20}, {"type": "collect", "kind": "g", "need": 20}], "stars": [5000, 8000]},
+        {"id": "muitos-enxertos", "title": "Enxertados", "goal": "Muitos enxertos: os dois povos na mesma jogada.", "kinds": 5, "moves": 22, "time": 0, "stones": 0, "goals": [{"type": "graft", "need": 8}], "stars": [7800, 9300]},
+        {"id": "pedras-duras", "title": "Não julgueis", "goal": "Pedras duras que se espalham: quebre todas.", "kinds": 5, "moves": 22, "time": 140, "stones": 14, "stoneHp": 2, "spread": true, "goals": [{"type": "stones", "need": 14}, {"type": "graft", "need": 4}], "stars": [6500, 8000]},
+        {"id": "pontos", "title": "Fruto abundante", "goal": "Faça muitos pontos e alguns enxertos.", "kinds": 6, "moves": 24, "time": 0, "stones": 0, "goals": [{"type": "score", "need": 2400}, {"type": "graft", "need": 2}], "stars": [4000, 4600]}
+      ] },
     "score": {
       "perPiece": 10,
       "perSpecial": 60,
@@ -369,48 +456,48 @@
     },
     "_headerVerses": "versículos curtos da carta, um sorteado por partida, embaixo do título",
     "headerVerses": [
-      { "ref": "Rm 5:1", "text": "Justificados, pois, pela fé temos a paz com Deus, por meio de nosso Senhor Jesus Cristo." },
-      { "ref": "Rm 5:8", "text": "Mas eis aqui uma prova brilhante de amor de Deus por nós: quando éramos ainda pecadores, Cristo morreu por nós." },
-      { "ref": "Rm 8:31", "text": "Que diremos depois disso? Se Deus é por nós, quem será contra nós?" },
-      { "ref": "Rm 12:10", "text": "Amai-vos mutuamente com afeição terna e fraternal. Adiantai-vos em honrar uns aos outros." },
-      { "ref": "Rm 12:12", "text": "Sede alegres na esperança, pacientes na tribulação e perseverantes na oração." },
-      { "ref": "Rm 12:21", "text": "Não te deixes vencer pelo mal, mas triunfa do mal com o bem." },
-      { "ref": "Rm 13:10", "text": "A caridade não pratica o mal contra o próximo. Portanto, a caridade é o pleno cumprimento da Lei." },
-      { "ref": "Rm 14:19", "text": "Portanto, apliquemo-nos ao que contribui para a paz e para a mútua edificação." },
-      { "ref": "Rm 15:7", "text": "Por isso, acolhei-vos uns aos outros, como Cristo nos acolheu para a glória de Deus." }
+      { "ref": "Rm 5:1", "text": "Justificados, pois, pela fé, tenhamos paz com Deus, por meio de Nosso Senhor Jesus Cristo." },
+      { "ref": "Rm 5:8", "text": "Mas Deus manifesta a sua caridade para connosco, porque, quando ainda éramos pecadores, então morreu Cristo por nós." },
+      { "ref": "Rm 8:31", "text": "Que diremos, pois, à vista destas coisas? Se Deus é por nós, quem será contra nós?" },
+      { "ref": "Rm 12:10", "text": "Amai-vos reciprocamente com caridade fraternal, adiantando-vos em honrar uns aos outros." },
+      { "ref": "Rm 12:12", "text": "Alegres na esperança; pacientes na tribulação; perseverantes na oração." },
+      { "ref": "Rm 12:21", "text": "Não te deixes vencer do mal, mas vence o mal com o bem." },
+      { "ref": "Rm 13:10", "text": "A caridade não faz mal ao próximo. Logo, o amor é o complemento da lei." },
+      { "ref": "Rm 14:19", "text": "Sigamos, pois, as coisas que contribuem para a paz e para a edificação mútua." },
+      { "ref": "Rm 15:7", "text": "Por isso, acolhei-vos uns aos outros, como também Cristo vos acolheu para glória de Deus." }
     ],
     "verses": {
       "opening": {
         "ref": "Rm 15:7",
-        "text": "Por isso, acolhei-vos uns aos outros, como Cristo nos acolheu para a glória de Deus."
+        "text": "Por isso, acolhei-vos uns aos outros, como também Cristo vos acolheu para glória de Deus."
       },
       "distinction": {
         "ref": "Rm 10:12",
-        "text": "Não há distinção entre judeu e grego, porque todos têm um mesmo Senhor."
+        "text": "Não há distinção entre judeu e grego, pois o mesmo (Cristo) é o Senhor de todos."
       },
       "graft": {
         "ref": "Rm 11:17",
-        "text": "Tu, oliveira selvagem, foste enxertada em seu lugar e agora recebes seiva da raiz da oliveira."
+        "text": "Tu, sendo um zambujeiro, foste enxertado em seu lugar, e foste (em seu lugar) participante da seiva da raiz da oliveira."
       },
       "judge": {
         "ref": "Rm 14:13",
-        "text": "Deixemos, pois, de nos julgar uns aos outros."
+        "text": "Não nos julguemos, pois, mais uns aos outros."
       },
       "spread": {
         "ref": "Rm 2:1",
-        "text": "Naquilo que julgas a outrem, a ti mesmo te condenas."
+        "text": "Naquilo mesmo em que julgas a outro, a ti mesmo te condenas."
       },
       "dove": {
         "ref": "Rm 5:5",
-        "text": "O amor de Deus foi derramado em nossos corações pelo Espírito Santo que nos foi dado."
+        "text": "A caridade de Deus está derramada em nossos corações pelo Espírito Santo, que nos foi dado."
       },
       "time": {
         "ref": "Rm 13:11",
-        "text": "Já é hora de despertardes do sono."
+        "text": "É já hora de sair do sono."
       },
       "won": {
         "ref": "Rm 12:5",
-        "text": "Embora sejamos muitos, formamos um só corpo em Cristo."
+        "text": "Ainda que muitos, somos um só corpo em Cristo."
       }
     },
     "lessons": {
@@ -426,15 +513,15 @@
         "won"
       ],
       "text": {
-        "time": "O tempo acabou antes das metas. Paulo avisa: “já é hora de despertardes do sono” (Rm 13:11).",
+        "time": "O tempo acabou antes das metas. Paulo avisa: “é já hora de sair do sono” (Rm 13:11).",
         "moves": "As jogadas acabaram antes das metas. Ninguém se salva sozinho: “não há distinção entre judeu e grego” (Rm 10:12).",
-        "spread": "Cada jogada sem quebrar uma pedra deixou o julgamento se espalhar: “naquilo que julgas a outrem, a ti mesmo te condenas” (Rm 2:1).",
+        "spread": "Cada jogada sem quebrar uma pedra deixou o julgamento se espalhar: “naquilo mesmo em que julgas a outro, a ti mesmo te condenas” (Rm 2:1).",
         "noGraft": "Você jogou com cada povo separado. O enxerto acontece quando os dois se juntam: “acolhei-vos uns aos outros” (Rm 15:7).",
         "grafts": "{n} enxertos: os ramos selvagens recebem a seiva da mesma raiz (Rm 11:17).",
-        "dove": "A pomba levou um tipo inteiro: “o amor de Deus foi derramado em nossos corações” (Rm 5:5).",
-        "stones": "Quebrar as pedras de julgamento abriu espaço: “deixemos, pois, de nos julgar uns aos outros” (Rm 14:13).",
-        "won": "Judeus e gentios na mesma oliveira: “embora sejamos muitos, formamos um só corpo em Cristo” (Rm 12:5).",
-        "fallback": "Judeus e gentios na mesma oliveira: “embora sejamos muitos, formamos um só corpo em Cristo” (Rm 12:5)."
+        "dove": "A pomba levou um tipo inteiro: “a caridade de Deus está derramada em nossos corações” (Rm 5:5).",
+        "stones": "Quebrar as pedras de julgamento abriu espaço: “não nos julguemos, pois, mais uns aos outros” (Rm 14:13).",
+        "won": "Judeus e gentios na mesma oliveira: “ainda que muitos, somos um só corpo em Cristo” (Rm 12:5).",
+        "fallback": "Judeus e gentios na mesma oliveira: “ainda que muitos, somos um só corpo em Cristo” (Rm 12:5)."
       }
     },
     "journeys": {
@@ -471,5 +558,6145 @@
       "lostBanner": "Acabaram as jogadas!",
       "timeBanner": "Tempo esgotado!"
     }
+  },
+  "filipos-rhythm": {
+    "name": "Filipos: Cântico da meia-noite",
+    "icon": "🎶",
+    "city": "filipos",
+    "screen": "filipos",
+    "description": "Cante no ritmo com Paulo e Silas na prisão de Filipos: encha o Louvor até o terremoto abrir as portas.",
+    "hint": "Toque a nota quando ela chegar à linha dourada.",
+    "_comment": "Jogo de ritmo (scripts/core/filipos-rhythm.js + scripts/ui/filipos.js). windows = janelas de acerto em segundos (perfeita/boa). joy = Alegria (0-100): ganhos e perdas; zerada = derrota ('silence'). Louvor: cada nota vale 1 (no terremoto, 2); need = fração do total para vencer no fim da música. score: pontos por nota (x combo: +1 a cada comboStep, até maxMult), hold = nota longa sustentada, duet = dueto completo, perJoy = por ponto de Alegria no fim, fullCombo = sem erro. byBox (jornadas): song, lanes (pistas), travel (segundos que a nota leva para descer), tempo (x bpm), density (fração das notas da melodia), minGap (s entre notas), holds (notas longas), duet/murmur (chance), quake (fração final com terremoto), repeat (vezes que a música toca), stars ([2★, 3★] em fração da pontuação perfeita). beyond: músicas sorteadas pela semente da volta; grow = [por jornada, teto].",
+    "windows": {
+      "perfect": 0.1,
+      "good": 0.19
+    },
+    "joy": {
+      "perfect": 3,
+      "good": 2,
+      "hold": 2,
+      "miss": 12,
+      "murmur": 15,
+      "stray": 3,
+      "holdBroken": 6,
+      "continueAt": 50
+    },
+    "score": {
+      "perfect": 100,
+      "good": 60,
+      "hold": 50,
+      "duet": 80,
+      "perJoy": 10,
+      "fullCombo": 1000,
+      "comboStep": 10,
+      "maxMult": 4
+    },
+    "mood": {
+      "happy": 75,
+      "sad": 30
+    },
+    "heroBonus": {
+      "revive": 1,
+      "travelMul": 1.1,
+      "timingWindowMul": 1.15,
+      "lossMul": 0.75,
+      "firstMistakeShield": 1,
+      "texts": {
+        "revive": "Uma vez por partida, quando o canto se cala, a Alegria volta e a música continua.",
+        "firstMistakeShield": "O primeiro erro não tira Alegria nem quebra a sequência.",
+        "timeMul": "As notas descem 10% mais devagar.",
+        "timingWindowMul": "Janela de acerto 15% maior.",
+        "lives": "Os erros tiram 25% menos Alegria."
+      }
+    },
+    "defaults": {
+      "lanes": 3,
+      "travel": 2.0,
+      "tempo": 1,
+      "density": 1,
+      "minGap": 0.2,
+      "holds": false,
+      "holdBeats": 2,
+      "duet": 0,
+      "murmur": 0,
+      "quake": 0,
+      "need": 0.6,
+      "joyStart": 60,
+      "repeat": 1,
+      "stars": [
+        0.45,
+        0.68
+      ]
+    },
+    "byBox": {
+      "1": {
+        "song": "kyrie8",
+        "lanes": 2,
+        "travel": 2.4,
+        "tempo": 0.9,
+        "density": 0.75,
+        "minGap": 0.35,
+        "need": 0.5,
+        "joyStart": 70,
+        "stars": [
+          0.42,
+          0.65
+        ]
+      },
+      "2": {
+        "song": "salmo100",
+        "lanes": 3,
+        "travel": 2.2,
+        "holds": true,
+        "need": 0.55,
+        "repeat": 2
+      },
+      "3": {
+        "song": "sanctus8",
+        "lanes": 3,
+        "travel": 2.2,
+        "holds": true,
+        "duet": 0.4,
+        "need": 0.58,
+        "repeat": 2
+      },
+      "4": {
+        "song": "agnus8",
+        "lanes": 3,
+        "travel": 2.0,
+        "tempo": 0.9,
+        "holds": true,
+        "duet": 0.15,
+        "murmur": 0.45,
+        "need": 0.6,
+        "repeat": 2
+      },
+      "5": {
+        "song": "gaudete",
+        "lanes": 4,
+        "travel": 1.9,
+        "holds": true,
+        "duet": 0.15,
+        "murmur": 0.2,
+        "need": 0.62
+      },
+      "6": {
+        "song": "vgloria",
+        "lanes": 4,
+        "travel": 1.8,
+        "tempo": 1,
+        "holds": true,
+        "duet": 0.25,
+        "murmur": 0.25,
+        "quake": 0.3,
+        "need": 0.64,
+        "repeat": 1
+      }
+    },
+    "beyond": {
+      "goal": "Cante até o fim e encha o Louvor para o terremoto abrir as portas.",
+      "songs": [
+        "kyrie8",
+        "vlaudate",
+        "salmo100",
+        "vdixit",
+        "sanctus8",
+        "vbeatus",
+        "agnus8",
+        "vlaetatus",
+        "gaudete",
+        "vexitu",
+        "jubilate",
+        "vgloria",
+        "cantate",
+        "gloria8"
+      ],
+      "base": {
+        "lanes": 4,
+        "holds": true,
+        "quake": 0.25,
+        "repeat": 2
+      },
+      "grow": {
+        "tempo": [
+          0.01,
+          0.25
+        ],
+        "travel": [
+          0.012,
+          0.5
+        ],
+        "need": [
+          0.004,
+          0.14
+        ],
+        "duet": [
+          0.005,
+          0.15
+        ],
+        "murmur": [
+          0.005,
+          0.15
+        ],
+        "stars": [
+          0.002,
+          0.06
+        ]
+      },
+      "minTravel": 1.25,
+      "maxNeed": 0.78
+    },
+    "_songsComment": "Salmos e Missa, domínio público. Canto gregoriano convertido do GABC do GregoBase (edições de Solesmes) por tools/gabc-to-song.cjs (cada nota = colcheia; ponto dobra; barras = respiração); Salmo 100 escrito da partitura do Saltério de Genebra (Mutopia). melody: nota+oitava[/tempos] (r = pausa). chords: acorde[/tempos]; drone: bordão (nota final do modo + quinta) no lugar dos acordes; drums: false = sem tambor. holdBeats: a partir de quantos tempos a nota vira nota longa. repeatMax: limite de repetições. Vivaldi: partituras MusicXML do CPDL (Choral Public Domain Library), licença CC0, convertidas por tools/mxl-to-song.py (soprano + violino I nas pausas; harmony = acordes da partitura por tempo).",
+    "songs": {
+      "kyrie8": {
+        "title": "Kyrie (Missa de Angelis)",
+        "author": "Canto gregoriano, séc. XV–XVI",
+        "bpm": 100,
+        "beats": 4,
+        "drone": "F",
+        "drums": false,
+        "holdBeats": 1,
+        "repeatMax": 1,
+        "source": "GregoBase #1184 (Solesmes)",
+        "melody": "F4/0.5 A4/0.5 Bb4/0.5 C5/0.5 C5 D5/0.5 C5/0.5 Bb4/0.5 C5 F5/0.5 D5/0.5 C5/0.5 Bb4/0.5 C5/0.5 D5/0.5 C5 r/0.5 C5/0.5 A4/0.5 G4/0.5 F4/0.5 Bb4/0.5 A4/0.5 G4/0.5 G4/0.5 F4 r/1.5 A4/0.5 A4/0.5 G4/0.5 F4/0.5 E4/0.5 F4 F4/0.5 A4/0.5 Bb4/0.5 C5 D5/0.5 C5/0.5 Bb4/0.5 C5 r/0.5 C5/0.5 A4/0.5 G4/0.5 F4/0.5 Bb4/0.5 A4/0.5 G4/0.5 G4/0.5 F4 r/1.5 F5/0.5 E5/0.5 F5/0.5 E5/0.5 D5/0.5 E5/0.5 F5/0.5 C5 F5/0.5 C5/0.5 D5 A4/0.5 Bb4/0.5 C5 r/0.5 C5/0.5 A4/0.5 G4/0.5 F4/0.5 Bb4/0.5 A4/0.5 G4/0.5 G4/0.5 F4 r/1.5 F5/0.5 E5/0.5 F5/0.5 E5/0.5 D5/0.5 E5/0.5 F5/0.5 C5 r/0.5 F5/0.5 E5/0.5 F5/0.5 E5/0.5 D5/0.5 E5/0.5 F5/0.5 C5 F5/0.5 C5/0.5 D5 A4/0.5 Bb4/0.5 C5 r/0.5 C5/0.5 A4/0.5 G4/0.5 F4/0.5 Bb4/0.5 A4/0.5 G4/0.5 G4/0.5 F4/2"
+      },
+      "gloria8": {
+        "title": "Gloria (Missa de Angelis)",
+        "author": "Canto gregoriano, séc. XVI",
+        "bpm": 104,
+        "beats": 4,
+        "drone": "F",
+        "drums": false,
+        "holdBeats": 1,
+        "repeatMax": 1,
+        "source": "GregoBase #961 (Solesmes)",
+        "melody": "C5/0.5 C5/0.5 A4/0.5 G4/0.5 F4/0.5 G4/0.5 A4/0.5 G4 F4 r/1.5 C5/0.5 C5/0.5 A4/0.5 G4/0.5 F4/0.5 G4/0.5 A4/0.5 G4/0.5 F4 r/1 F4/0.5 G4/0.5 A4/0.5 C5/0.5 D5 C5 r/1.5 F5/0.5 E5/0.5 D5/0.5 C5/0.5 D5 C5 r/1.5 F5/0.5 E5/0.5 D5/0.5 C5/0.5 D5/0.5 E5/0.5 D5/0.5 C5/1.5 r/1.5 C5/0.5 C5/0.5 A4/0.5 G4/0.5 F4/0.5 G4/0.5 A4/0.5 F4 r/1.5 F4/0.5 G4/0.5 A4/0.5 C5/0.5 D5/0.5 C5 r/1.5 C5/0.5 D5/0.5 E5/0.5 F5/0.5 E5/0.5 D5/0.5 E5/0.5 D5 C5 r/1 C5/0.5 C5/0.5 A4/0.5 G4/0.5 F4/0.5 G4/0.5 A4/0.5 G4 F4 r/1.5 C5/0.5 C5/0.5 A4/0.5 G4/0.5 F4 G4/0.5 A4/0.5 G4 F4 r/1 F4/0.5 G4/0.5 A4/0.5 C5/0.5 D5/0.5 C5/0.5 D5/0.5 E5/0.5 F5/0.5 E5/0.5 D5/0.5 C5/0.5 C5 r/1.5 C5/0.5 C5/0.5 A4/0.5 G4/0.5 F4/0.5 G4/0.5 A4/0.5 C5/0.5 D5/0.5 C5 r/0.5 D5/0.5 E5/0.5 F5/0.5 E5/0.5 D5 C5 r/1.5 F5/0.5 E5/0.5 D5/0.5 E5/0.5 D5/0.5 C5/0.5 D5/0.5 E5/0.5 D5 C5 r/1 C5/0.5 C5/0.5 A4/0.5 G4/0.5 F4/0.5 G4/0.5 A4/0.5 G4/0.5 F4 r/1.5 F4/0.5 G4/0.5 A4/0.5 C5/0.5 D5/0.5 C5/0.5 D5/0.5 E5/0.5 F5/0.5 E5/0.5 D5/0.5 C5/1.5 r/1 C5/0.5 C5/0.5 A4/0.5 G4/0.5 F4/0.5 G4/0.5 A4/0.5 G4 F4 r/1.5 F5/0.5 E5/0.5 D5/0.5 C5/0.5 D5/0.5 E5/0.5 D5 C5 r/1 C5/0.5 C5/0.5 A4 G4/0.5 F4/0.5 G4/0.5 A4/0.5 C5/0.5 D5/0.5 C5/0.5 D5/0.5 E5/0.5 F5/0.5 E5/0.5 D5/0.5 C5/1.5 r/1.5 C5/0.5 C5/0.5 A4/0.5 G4/0.5 F4/0.5 G4/0.5 A4/0.5 G4 F4 r/1 F4/0.5 G4/0.5 A4/0.5 C5/0.5 D5 C5 r/1.5 F5/0.5 E5/0.5 D5/0.5 C5/0.5 D5/0.5 E5/0.5 D5 C5 r/1.5 F5/0.5 E5/0.5 D5/0.5 C5/0.5 D5/0.5 E5/0.5 D5/0.5 C5/0.5 C5 r/1.5 C5/0.5 C5/0.5 A4/0.5 G4/0.5 F4/0.5 G4/0.5 A4/0.5 C5/0.5 D5/0.5 C5/1.5 r/0.5 D5/0.5 E5/0.5 F5/0.5 E5/0.5 D5 C5 r/1.5 C5/0.5 C5/0.5 A4/0.5 G4/0.5 F4/0.5 G4/0.5 A4/0.5 G4/0.5 F4 r/1 F4/0.5 G4/0.5 A4/0.5 C5/0.5 D5/0.5 C5/0.5 D5/0.5 E5/0.5 F5/0.5 E5/0.5 D5/0.5 C5/1.5 r/1.5 C5/0.5 A4/0.5 G4/0.5 F4/0.5 Bb4/0.5 A4/0.5 G4/0.5 G4/0.5 F4/2"
+      },
+      "sanctus8": {
+        "title": "Sanctus (Missa de Angelis)",
+        "author": "Canto gregoriano, séc. XII",
+        "bpm": 100,
+        "beats": 4,
+        "drone": "F",
+        "drums": false,
+        "holdBeats": 1,
+        "repeatMax": 1,
+        "source": "GregoBase #1384 (Solesmes)",
+        "melody": "F4/0.5 G4/0.5 A4/0.5 F4/0.5 G4/0.5 G4/0.5 F4/0.5 F4 r/0.5 F4/0.5 E4/0.5 D4/0.5 C4/1.5 r/0.5 F4/0.5 G4/0.5 A4/0.5 C5/0.5 A4/0.5 A4/0.5 G4/0.5 F4/0.5 G4/0.5 F4/1.5 r/1 F4/0.5 A4/0.5 C5/0.5 Bb4/0.5 C5/0.5 Bb4/0.5 A4/0.5 A4 C5/0.5 Bb4/0.5 A4/0.5 G4/0.5 F4/0.5 G4/0.5 A4/0.5 F4/0.5 F4/0.5 D4/0.5 C4/0.5 F4/0.5 G4/0.5 A4/0.5 C5/0.5 A4/0.5 A4/0.5 G4/0.5 F4/0.5 G4/0.5 F4/0.5 F4 r/1 F4/0.5 A4/0.5 C5/0.5 C5 A4/0.5 G4/0.5 C5/0.5 C5 C5/0.5 D5/0.5 D5/0.5 C5/0.5 Bb4/0.5 C5/0.5 Bb4/0.5 A4/1.5 r/0.5 C5/0.5 Bb4/0.5 A4/0.5 G4/0.5 A4/0.5 A4/0.5 G4/0.5 F4/0.5 F4 r/1 F4/0.5 F4/0.5 E4/0.5 D4/0.5 C4/0.5 F4/0.5 G4/0.5 A4/0.5 A4/0.5 C5/0.5 A4/0.5 A4/0.5 G4/0.5 F4/0.5 G4/0.5 F4/1.5 r/1 F4/0.5 A4/0.5 C5/0.5 C5/0.5 A4/0.5 G4/0.5 C5/0.5 C5 C5/0.5 D5/0.5 D5/0.5 C5/0.5 Bb4/0.5 C5/0.5 Bb4/0.5 A4/1.5 r/0.5 A4/0.5 A4/0.5 F4/0.5 A4/0.5 C5/0.5 C5/0.5 D5/0.5 C5/0.5 C5 r/1 C5/0.5 C5/0.5 D5/0.5 D5/0.5 C5/0.5 A4/0.5 Bb4/0.5 G4/0.5 F4/0.5 r/0.5 G4/0.5 A4/0.5 F4/0.5 E4/0.5 D4/0.75 C4/0.5 F4/0.5 G4/0.5 A4/0.5 C5/0.5 A4/0.5 A4/0.5 G4/0.5 F4/0.5 G4/0.5 F4/2"
+      },
+      "agnus8": {
+        "title": "Agnus Dei (Missa de Angelis)",
+        "author": "Canto gregoriano, séc. XV",
+        "bpm": 96,
+        "beats": 4,
+        "drone": "F",
+        "drums": false,
+        "holdBeats": 1,
+        "repeatMax": 1,
+        "source": "GregoBase #2760 (Solesmes)",
+        "melody": "F4/0.5 G4/0.5 G4/0.5 F4/0.5 G4/0.5 A4/0.5 F4/0.75 G4/0.75 F4/0.75 F4 r/0.5 F4/0.5 F4/0.5 D4/0.5 D4/0.5 C4/0.5 D4/0.5 C4/0.5 D4/0.5 F4/0.5 F4/0.75 G4/0.75 F4/0.75 F4 r/1 F4/0.5 G4/0.5 A4/0.5 A4/0.5 G4/0.5 Bb4/0.5 A4/0.5 G4/0.5 A4/0.5 F4/0.75 G4/0.75 F4/0.75 F4 r/1.5 F4/0.5 A4/0.5 C5/0.5 C5/0.5 A4/0.5 G4/0.5 C5/0.5 C5 r/0.5 C5/0.5 A4/0.5 G4/0.5 A4/0.5 F4/0.5 G4/0.5 F4/0.5 G4/0.5 A4/0.5 F4/0.75 G4/0.75 F4/0.75 F4 r/1 F4/0.5 G4/0.5 A4/0.5 A4/0.5 G4/0.5 Bb4/0.5 A4/0.5 G4/0.5 A4/0.5 F4/0.75 G4/0.75 F4/0.75 F4 r/1.5 F4/0.5 G4/0.5 G4/0.5 F4/0.5 G4/0.5 A4/0.5 F4/0.75 G4/0.75 F4/0.75 F4 r/0.5 F4/0.5 F4/0.5 D4/0.5 D4/0.5 C4/0.5 D4/0.5 C4/0.5 D4/0.5 F4/0.5 F4/0.75 G4/0.75 F4/0.75 F4 r/1 F4/0.5 G4/0.5 A4/0.5 A4/0.5 G4/0.5 Bb4/0.5 A4/0.5 G4/0.5 A4/0.5 F4/0.75 G4/0.75 F4/0.75 F4/2"
+      },
+      "gaudete": {
+        "title": "Gaudete in Domino (Fl 4:4; Sl 84)",
+        "author": "Intróito gregoriano",
+        "bpm": 100,
+        "beats": 4,
+        "drone": "Dm",
+        "drums": false,
+        "holdBeats": 1,
+        "repeatMax": 1,
+        "source": "GregoBase #10416 (Solesmes)",
+        "melody": "D4/0.75 C4/0.5 E4/0.5 C4/0.5 E4/0.5 D4/0.5 D4/0.5 E4/0.5 F4 r/0.5 F4/0.5 F4/0.5 G4/0.5 A4/0.5 A4/0.5 G4/0.5 A4/0.5 G4/0.5 Bb4/0.5 A4/0.5 G4/0.5 A4/0.5 Bb4/0.5 A4 r/1 F4/0.5 D4/0.5 F4/0.5 F4/0.5 F4/0.5 F4 r/0.5 F4/0.5 G4/0.5 F4/0.5 E4/0.5 F4/0.5 D4/0.5 E4/0.5 D4/1.25 D4 r/1 D4/0.5 D4/0.5 F4/0.5 G4/0.5 G4/0.5 F4/0.5 F4/0.5 F4/0.5 G4/0.5 A4/0.5 Bb4/0.5 A4 r/0.5 A4/0.5 F4/0.5 G4/0.5 F4/0.5 G4/0.5 A4/0.5 G4/0.5 A4/0.5 A4/0.5 A4/0.5 A4/0.5 A4/0.5 Bb4/0.5 A4/0.5 G4/0.5 A4/0.5 G4/0.5 G4/0.5 F4/0.5 G4/0.5 G4/0.5 F4/1.5 r/1 A4/0.5 G4/0.5 F4/0.5 G4/0.5 G4/0.5 A4/0.5 G4/0.5 A4/0.5 A4 G4/0.5 A4/0.5 Bb4/0.5 A4/0.5 Bb4/0.5 Bb4/0.5 A4/1.5 r/1 C5/0.5 C5/0.5 A4/0.5 Bb4/0.5 A4/0.5 G4/0.5 F4/0.5 F4/0.5 G4/0.5 A4/0.5 A4/0.5 A4/0.5 Bb4/0.5 A4/0.5 G4/0.5 A4/0.5 G4/0.5 G4/0.5 F4/0.5 G4/0.5 F4/0.5 G4/1.5 r/1 C4/0.5 D4/0.5 D4/0.5 F4/0.5 F4/0.5 D4/0.5 E4/0.5 C4/0.5 C4/0.5 C4/0.5 E4/0.5 G4/0.5 E4/0.5 G4/0.5 A4/0.5 Bb4/0.5 G4/0.5 G4 r/0.5 F4/0.5 F4/0.5 F4/0.5 F4/0.5 G4/0.5 F4/0.5 E4/0.75 D4/0.5 D4/0.5 E4/0.5 D4/0.5 D4/0.5 C4/1.5 r/0.5 C4/0.5 D4/0.5 F4/0.5 F4/0.5 D4 D4/0.5 E4/0.5 C4/0.5 D4/0.5 D4/0.5 D4/0.5 E4/0.5 D4/1.25 D4 r/1.5 F4/0.5 G4/0.5 A4/0.5 A4/0.5 A4/0.5 A4/0.5 A4/0.5 A4/0.5 A4/0.5 A4/0.5 C5/0.5 A4/0.5 A4/0.5 G4/0.5 G4/0.5 A4/1.5 r/1 G4/0.5 F4/0.5 G4/0.5 A4/0.5 A4/0.5 A4/0.5 A4/0.5 A4/0.5 A4/0.5 C5/0.5 A4/0.5 G4/0.5 F4/0.5 F4/0.5 F4/0.5 F4/0.5 D4/2"
+      },
+      "jubilate": {
+        "title": "Jubilate Deo (Sl 65)",
+        "author": "Intróito gregoriano",
+        "bpm": 100,
+        "beats": 4,
+        "drone": "G",
+        "drums": false,
+        "holdBeats": 1,
+        "repeatMax": 1,
+        "source": "GregoBase #536 (Solesmes)",
+        "melody": "G4/0.5 G4/0.5 A4/0.5 C5/0.5 G4/0.5 F4/0.5 G4/0.5 A4/0.5 A4 r/0.5 C5/0.5 C5/0.5 G4/0.5 A4/0.5 G4 r/0.5 A4/0.5 G4/0.5 G4/0.5 A4/0.5 G4/1.25 G4 r/1 G4/0.5 C5/0.5 C5 C5/0.5 C5/0.5 C5/0.75 A4/0.5 A4/0.5 B4/0.5 C5/0.5 A4/0.75 G4/0.5 G4/0.75 F4/0.5 A4/0.5 B4/0.5 C5/0.5 A4/0.5 G4/0.5 F4/0.5 A4/0.5 A4/0.5 B4/0.5 G4 r/1 G4/0.5 C5/0.5 C5 C5/0.5 C5/0.5 C5/0.75 A4/0.5 A4/0.5 C5/0.5 B4/0.5 A4/0.5 A4 r/1 B4/0.5 B4/0.5 C5/0.5 G4/0.5 A4/0.5 G4/0.5 F4/0.5 A4/0.5 B4/0.5 C5/0.5 A4/0.5 F4/0.5 G4/0.5 G4/0.75 F4/0.5 A4/0.5 F4/0.5 A4/0.5 G4/0.5 G4/0.5 A4/0.5 G4/1.25 G4 r/1 G4/0.5 G4/0.5 F4/0.5 E4/0.5 F4/0.5 D4/0.5 F4/0.5 F4/0.5 D4/0.5 F4 r/0.5 C4/0.5 D4/0.5 F4/0.5 G4/0.5 G4/0.5 A4/0.5 A4/0.5 G4/0.5 A4 r/0.5 A4/0.5 B4/0.5 C5/0.5 C5 B4/0.5 C5/0.5 A4/0.5 G4/0.5 G4/0.5 A4/0.5 G4/1.25 G4 r/1.5 G4/0.5 A4/0.5 G4/0.5 G4/0.5 C5/0.5 C5/0.5 C5 r/0.5 C5/0.5 C5/0.5 C5/0.5 C5/0.5 C5/0.5 C5/0.5 C5/0.5 C5/0.5 C5/0.5 C5/0.5 B4/0.5 C5/0.5 D5/0.5 D5/0.5 C5/0.5 D5/0.5 C5/0.5 C5 r/1 C5/0.5 A4/0.5 A4/0.5 C5/0.5 C5/0.5 C5/0.5 C5/0.5 C5/0.5 C5/0.5 C5/0.5 C5/0.5 C5/0.5 C5 r/0.5 C5/0.5 C5/0.5 C5/0.5 C5/0.5 C5/0.5 C5/0.5 C5/0.5 C5/0.5 C5/0.5 B4/0.5 G4/0.5 A4/0.5 C5/0.5 B4/0.5 A4/0.5 G4 r/1.5 G4/0.5 A4/0.5 G4/0.5 G4/0.5 C5/0.5 C5/0.5 C5/0.5 r/1.5 C5/0.5 C5/0.5 C5/0.5 B4/0.5 G4/0.5 A4/0.5 C5/0.5 B4/0.5 A4/0.5 G4/2"
+      },
+      "cantate": {
+        "title": "Cantate Domino (Sl 97)",
+        "author": "Intróito gregoriano",
+        "bpm": 100,
+        "beats": 4,
+        "drone": "F",
+        "drums": false,
+        "holdBeats": 1,
+        "repeatMax": 1,
+        "source": "GregoBase #42 (Solesmes)",
+        "melody": "D4/0.5 F4/0.5 F4/0.5 E4/0.5 F4/0.5 G4/0.5 G4/0.75 F4/0.5 F4/0.75 G4/0.75 F4/0.75 F4 r/0.5 A4/0.5 G4/0.5 F4/0.5 G4/0.5 F4/0.5 A4/0.5 G4/0.5 F4/0.5 G4/0.5 F4/0.5 D4 r/0.5 F4/0.5 G4/0.5 E4/0.5 F4/0.5 F4/0.5 A4/0.5 G4/0.5 F4/0.5 F4 r/1 F4/0.5 F4/0.5 D4/0.5 F4/0.5 G4/0.5 G4/0.5 Bb4/0.5 A4/0.5 G4/0.5 F4/0.5 F4 r/0.5 F4/0.5 E4/0.5 F4/0.5 G4/0.5 G4/0.75 F4/0.5 F4/0.75 G4/0.75 F4/0.75 F4 r/0.5 F4/0.5 G4/0.5 E4/0.5 F4/0.5 G4/0.5 G4/0.5 F4/0.5 F4/0.5 G4/0.5 F4/0.5 F4/0.5 C4/0.5 D4/0.5 C4/1.75 r/1 C4/0.5 C4/0.5 F4/0.5 E4/0.5 F4/0.5 G4/0.5 G4/0.5 F4/0.5 F4/0.5 A4/0.5 G4/0.5 F4/0.5 F4/0.5 F4/0.5 F4/0.5 r/0.5 F4/0.5 D4/0.5 D4/0.5 F4/0.5 F4/0.5 F4/0.5 D4/0.5 D4/0.5 C4/0.5 D4/0.5 D4/0.75 C4/0.5 D4/0.5 F4/0.5 F4/0.5 G4/0.5 F4/0.5 F4/0.5 E4/0.5 G4/0.5 Bb4/0.5 A4/0.5 A4 r/1 F4/0.5 F4/0.5 A4/0.5 G4/0.5 A4/0.5 Bb4/0.5 F4/0.5 D4 r/0.5 F4/0.5 F4/0.5 F4/0.5 F4/0.5 F4/0.5 A4/0.5 G4/0.5 F4/0.5 F4 r/1.5 F4/0.5 G4/0.5 G4/0.5 F4/0.5 G4/0.5 A4/0.5 A4/0.5 G4/0.5 Bb4/0.5 A4/0.5 A4/0.5 G4/0.5 F4 r/1 A4/0.5 A4/0.5 C5/0.5 G4/0.5 F4/0.5 F4/0.5 D4/0.5 F4/0.5 G4/0.5 F4 r/1.5 F4/0.5 G4/0.5 G4/0.5 F4/0.5 G4/0.5 A4/0.5 A4/0.5 A4/0.5 r/1.5 F4/0.5 G4/0.5 F4/0.5 D4/0.5 F4/0.5 G4/0.5 F4/2"
+      },
+      "salmo100": {
+        "title": "Salmo 100 (Old Hundredth)",
+        "author": "Saltério de Genebra, 1551",
+        "bpm": 100,
+        "beats": 4,
+        "melody": "G4/2 G4 F#4 E4 D4 G4/2 A4/2 B4/2 | B4/2 B4 B4 A4 G4 C5/2 B4/2 A4/2 | G4/2 A4 B4 A4 G4 E4/2 F#4/2 G4/2 | D5/2 B4 G4 A4 C5 B4/2 A4/2 G4/4",
+        "chords": "G/3 D/1 C/1 G/1 G/2 D/2 G/2 | G/2 Em/2 D/1 Em/1 C/2 G/2 D/2 | G/2 D/1 G/1 D/1 G/1 C/2 D/2 G/2 | G/2 G/1 Em/1 D/1 Am/1 G/2 D/2 G/4"
+      },
+      "vgloria": {
+        "title": "Gloria in excelsis Deo (RV 589)",
+        "author": "Antonio Vivaldi",
+        "bpm": 135.0,
+        "beats": 4,
+        "drums": false,
+        "repeatMax": 1,
+        "source": "VivaldiGloriaGloria.mxl (compassos 1-40; melodia: S. + MusicXML Part nas pausas)",
+        "melody": "D4/0.5 D5/0.5 D4/0.5 D4/0.5 D4/0.5 D5/0.5 D4/0.5 D4/0.5 D4/0.5 F#4/0.25 G4/0.25 A4/0.5 G4/0.5 F#4/0.5 F#4/0.25 G4/0.25 A4/0.5 G4/0.5 D4/0.5 D5/0.5 D4/0.5 D4/0.5 D4/0.5 D5/0.5 D4/0.5 D4/0.5 D4/0.5 F#5/0.25 G5/0.25 A5/0.25 G5/0.25 A5/0.25 G5/0.25 F#5/0.5 F#5/0.25 G5/0.25 A5/0.25 G5/0.25 A5/0.25 G5/0.25 F#5/0.5 D5/0.5 D4/0.5 D4/0.5 D4/0.5 D5/0.5 D4/0.5 D4/0.5 D4/0.5 F#5/0.25 G5/0.25 A5/0.25 G5/0.25 A5/0.25 G5/0.25 F#5/0.5 F#5/0.25 G5/0.25 A5/0.25 G5/0.25 A5/0.25 G5/0.25 F#5/0.5 D5/0.5 D4/0.5 D4/0.5 D4/0.5 D5/0.5 D4/0.5 D4/0.5 D4/0.5 F#5/0.25 G5/0.25 A5/0.25 G5/0.25 A5/0.25 F#5/0.25 B5/0.25 D5/0.25 B5/0.25 D5/0.25 B5/0.25 D5/0.25 B5/0.25 D5/0.25 B5/0.25 E5/0.25 B5/0.25 E5/0.25 B5/0.25 E5/0.25 B5/0.25 E5/0.25 A5/0.25 C#5/0.25 A5/0.25 C#5/0.25 A5/0.25 C#5/0.25 A5/0.25 C#5/0.25 A5/0.25 D5/0.25 A5/0.25 D5/0.25 A5/0.25 D5/0.25 A5/0.25 D5/0.25 G5/0.25 B4/0.25 G5/0.25 B4/0.25 G5/0.25 B4/0.25 G5/0.25 B4/0.25 G5/0.25 C#5/0.25 G5/0.25 C#5/0.25 G5/0.25 C#5/0.25 G5/0.25 C#5/0.25 F#5/0.25 A4/0.25 F#5/0.25 A4/0.25 F#5/0.25 A4/0.25 F#5/0.25 A4/0.25 F#5/0.25 B4/0.25 F#5/0.25 B4/0.25 F#5/0.25 B4/0.25 F#5/0.25 B4/0.25 E5/0.25 G4/0.25 E5/0.25 G4/0.25 E5/0.25 G4/0.25 E5/0.25 G4/0.25 G5/0.25 C#5/0.25 G5/0.25 C#5/0.25 G5/0.25 C#5/0.25 G5/0.25 C#5/0.25 G5/0.25 C#5/0.25 G5/0.25 C#5/0.25 G5/0.25 C#5/0.25 G5/0.25 C#5/0.25 C#5/0.25 E4/0.25 C#5/0.25 E4/0.25 C#5/0.25 E4/0.25 C#5/0.25 E4/0.25 E4/0.25 A3/0.25 E4/0.25 A3/0.25 E4/0.25 A3/0.25 E4/0.25 A3/0.25 C#4 r/3 A5/0.25 D5/0.25 A5/0.25 D5/0.25 A5/0.25 D5/0.25 A5/0.25 D5/0.25 A5/0.25 D5/0.25 A5/0.25 D5/0.25 A5/0.25 D5/0.25 A5/0.25 D5/0.25 A5/0.25 C#5/0.25 A5/0.25 C#5/0.25 A5/0.25 C#5/0.25 A5/0.25 C#5/0.25 D5/0.75 D5/0.25 D5 D5/0.75 D5/0.25 D5 D4/0.5 F#5/0.25 G5/0.25 A5/0.25 G5/0.25 A5/0.25 G5/0.25 F#5/0.5 F#5/0.25 G5/0.25 A5/0.25 G5/0.25 A5/0.25 F#5/0.25 C#5/0.75 C#5/0.25 C#5 C#5/0.75 C#5/0.25 C#5 A3/0.5 E5/0.25 F#5/0.25 G5/0.25 F#5/0.25 G5/0.25 F#5/0.25 E5/0.5 E5/0.25 F#5/0.25 G5/0.25 F#5/0.25 G5/0.25 F#5/0.25 C#5/2 D5/2 E5/2 D5/2 D5/2 C#5/2 r/2 C#5/2 D5/2 E5/2 D5/2 D5/2 C#5/2 r/2 A4/1.5 A4/0.5 A4/2 B4/1.5 B4/0.5 B4/2 B4/1.5 B4/0.5 B4/2 C#5/1.5 C#5/0.5 C#5/2 C#5/2 C#5/2 D5/2 B4/2 B4/2 Bb4/2 B4/2 B4/0.5 D5/0.25 E5/0.25 F#5/0.25 E5/0.25 F#5/0.25 E5/0.25 D5/0.5 D5/0.25 E5/0.25 F#5/0.25 E5/0.25 F#5/0.25 E5/0.25 D5/0.5 D5/0.25 E5/0.25 F#5/0.25 E5/0.25 F#5/0.25 E5/0.25 D5/0.5 D5/0.25 E5/0.25 F#5/0.25 E5/0.25 F#5/0.25 E5/0.25 B4/1.5 B4/0.5 B4/2 B4/1.5 B4/0.5 B4/2 B4/2 B4/2 B4/4 Bb4/4 A4/4",
+        "harmony": [
+          [
+            0.0,
+            5,
+            2,
+            [
+              2
+            ]
+          ],
+          [
+            5.0,
+            1,
+            9,
+            [
+              9
+            ]
+          ],
+          [
+            6.0,
+            1,
+            6,
+            [
+              6
+            ]
+          ],
+          [
+            7.0,
+            1,
+            9,
+            [
+              9
+            ]
+          ],
+          [
+            8.0,
+            5,
+            2,
+            [
+              2
+            ]
+          ],
+          [
+            13.0,
+            1,
+            6,
+            [
+              6,
+              9
+            ]
+          ],
+          [
+            14.0,
+            1,
+            2,
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            15.0,
+            1,
+            6,
+            [
+              6,
+              9
+            ]
+          ],
+          [
+            16.0,
+            1,
+            2,
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            17.0,
+            4,
+            2,
+            [
+              2
+            ]
+          ],
+          [
+            21.0,
+            1,
+            6,
+            [
+              6,
+              9
+            ]
+          ],
+          [
+            22.0,
+            1,
+            2,
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            23.0,
+            1,
+            6,
+            [
+              6,
+              9
+            ]
+          ],
+          [
+            24.0,
+            1,
+            2,
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            25.0,
+            4,
+            2,
+            [
+              2
+            ]
+          ],
+          [
+            29.0,
+            1,
+            2,
+            [
+              2,
+              6,
+              9
+            ]
+          ],
+          [
+            30.0,
+            2,
+            2,
+            [
+              2,
+              6,
+              11
+            ]
+          ],
+          [
+            32.0,
+            2,
+            1,
+            [
+              1,
+              7,
+              11
+            ]
+          ],
+          [
+            34.0,
+            2,
+            1,
+            [
+              1,
+              4,
+              9
+            ]
+          ],
+          [
+            36.0,
+            2,
+            11,
+            [
+              11,
+              6,
+              9
+            ]
+          ],
+          [
+            38.0,
+            2,
+            11,
+            [
+              11,
+              2,
+              7
+            ]
+          ],
+          [
+            40.0,
+            2,
+            9,
+            [
+              9,
+              4,
+              7
+            ]
+          ],
+          [
+            42.0,
+            2,
+            9,
+            [
+              9,
+              1,
+              6
+            ]
+          ],
+          [
+            44.0,
+            2,
+            7,
+            [
+              7,
+              2,
+              6
+            ]
+          ],
+          [
+            46.0,
+            2,
+            7,
+            [
+              7,
+              11,
+              4
+            ]
+          ],
+          [
+            48.0,
+            4,
+            9,
+            [
+              9,
+              4,
+              7
+            ]
+          ],
+          [
+            52.0,
+            2,
+            9,
+            [
+              9,
+              7,
+              1
+            ]
+          ],
+          [
+            54.0,
+            3,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            60.0,
+            2,
+            2,
+            [
+              2,
+              6,
+              9
+            ]
+          ],
+          [
+            62.0,
+            4,
+            9,
+            [
+              9,
+              4
+            ]
+          ],
+          [
+            66.0,
+            4,
+            2,
+            [
+              2,
+              6,
+              9
+            ]
+          ],
+          [
+            70.0,
+            1,
+            2,
+            [
+              2
+            ]
+          ],
+          [
+            71.0,
+            1,
+            6,
+            [
+              6,
+              9
+            ]
+          ],
+          [
+            72.0,
+            1,
+            2,
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            73.0,
+            1,
+            6,
+            [
+              6,
+              9
+            ]
+          ],
+          [
+            74.0,
+            4,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            78.0,
+            1,
+            9,
+            [
+              9
+            ]
+          ],
+          [
+            79.0,
+            1,
+            4,
+            [
+              4,
+              7
+            ]
+          ],
+          [
+            80.0,
+            1,
+            1,
+            [
+              1,
+              4
+            ]
+          ],
+          [
+            81.0,
+            1,
+            4,
+            [
+              4,
+              7
+            ]
+          ],
+          [
+            82.0,
+            2,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            84.0,
+            2,
+            9,
+            [
+              9,
+              2,
+              6
+            ]
+          ],
+          [
+            86.0,
+            2,
+            9,
+            [
+              9,
+              4,
+              7,
+              1
+            ]
+          ],
+          [
+            88.0,
+            2,
+            9,
+            [
+              9,
+              2,
+              6
+            ]
+          ],
+          [
+            90.0,
+            2,
+            9,
+            [
+              9,
+              2,
+              4
+            ]
+          ],
+          [
+            92.0,
+            2,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            94.0,
+            1,
+            9,
+            [
+              9
+            ]
+          ],
+          [
+            96.0,
+            2,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            98.0,
+            2,
+            9,
+            [
+              9,
+              2,
+              6
+            ]
+          ],
+          [
+            100.0,
+            2,
+            9,
+            [
+              9,
+              4,
+              7,
+              1
+            ]
+          ],
+          [
+            102.0,
+            2,
+            9,
+            [
+              9,
+              2,
+              6
+            ]
+          ],
+          [
+            104.0,
+            2,
+            9,
+            [
+              9,
+              2,
+              4
+            ]
+          ],
+          [
+            106.0,
+            2,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            108.0,
+            1,
+            9,
+            [
+              9
+            ]
+          ],
+          [
+            110.0,
+            4,
+            2,
+            [
+              2,
+              9,
+              6
+            ]
+          ],
+          [
+            114.0,
+            4,
+            7,
+            [
+              7,
+              11,
+              2
+            ]
+          ],
+          [
+            118.0,
+            4,
+            4,
+            [
+              4,
+              11,
+              8
+            ]
+          ],
+          [
+            122.0,
+            4,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            126.0,
+            4,
+            6,
+            [
+              6,
+              1,
+              10
+            ]
+          ],
+          [
+            130.0,
+            4,
+            6,
+            [
+              6,
+              2,
+              11
+            ]
+          ],
+          [
+            134.0,
+            2,
+            6,
+            [
+              6,
+              11,
+              1
+            ]
+          ],
+          [
+            136.0,
+            2,
+            6,
+            [
+              6,
+              10,
+              1
+            ]
+          ],
+          [
+            138.0,
+            2,
+            11,
+            [
+              11,
+              2,
+              6
+            ]
+          ],
+          [
+            140.0,
+            1,
+            11,
+            [
+              11
+            ]
+          ],
+          [
+            141.0,
+            1,
+            2,
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            142.0,
+            1,
+            11,
+            [
+              11,
+              2
+            ]
+          ],
+          [
+            143.0,
+            1,
+            2,
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            144.0,
+            1,
+            11,
+            [
+              11,
+              2
+            ]
+          ],
+          [
+            145.0,
+            1,
+            2,
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            146.0,
+            1,
+            11,
+            [
+              11,
+              2
+            ]
+          ],
+          [
+            147.0,
+            1,
+            2,
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            148.0,
+            4,
+            11,
+            [
+              11,
+              6,
+              2
+            ]
+          ],
+          [
+            152.0,
+            4,
+            9,
+            [
+              9,
+              11,
+              6,
+              3
+            ]
+          ],
+          [
+            156.0,
+            4,
+            7,
+            [
+              7,
+              11,
+              4
+            ]
+          ],
+          [
+            160.0,
+            4,
+            1,
+            [
+              1,
+              11,
+              8,
+              5
+            ]
+          ],
+          [
+            164.0,
+            2,
+            6,
+            [
+              6,
+              10,
+              1
+            ]
+          ],
+          [
+            166.0,
+            2,
+            6,
+            [
+              6,
+              10,
+              4,
+              1
+            ]
+          ],
+          [
+            168.0,
+            4,
+            6,
+            [
+              6,
+              9,
+              3,
+              11
+            ]
+          ]
+        ]
+      },
+      "vlaudate": {
+        "title": "Laudate Dominum (Sl 116(117), RV 606)",
+        "author": "Antonio Vivaldi",
+        "bpm": 120.0,
+        "beats": 4,
+        "drums": false,
+        "repeatMax": 1,
+        "source": "Ws-viv-laud.mxl (compassos 1-43; melodia: Soprano + Violini nas pausas)",
+        "melody": "D5/0.25 F5/0.25 A5/0.75 F5/0.25 E5/0.25 D5/0.25 C#5/0.25 E5/0.25 A5/0.75 G5/0.25 F5/0.25 E5/0.25 D5/0.25 F5/0.25 A5/0.75 F5/0.25 E5/0.25 D5/0.25 C#5/0.5 D5/0.5 D5/0.5 C#5/0.5 D5/0.25 F5/0.25 A5/0.75 F5/0.25 E5/0.25 D5/0.25 C5/0.25 E5/0.25 A5/0.75 C5/0.25 B4/0.25 A4/0.25 Ab4/0.25 B4/0.25 E5/0.75 D5/0.25 C5/0.25 B4/0.25 C5/0.25 E5/0.25 A5/0.75 C5/0.25 B4/0.25 Ab4/0.25 Ab4/0.25 B4/0.25 E5/0.75 D5/0.25 C5/0.25 B4/0.25 C5/0.5 A4/0.5 A4/0.5 Ab4/0.5 A4 r/1 D5/0.25 F5/0.25 A5/0.75 G5/0.25 F5/0.25 D5/0.25 D5 D5 C#5/0.75 B4/0.25 A4/0.75 C#5/0.25 D5 D5 C#5/0.75 B4/0.25 A4 F5/0.5 D5/0.5 D5/0.5 C#5/0.5 D5 r/0.75 D5/0.25 D5 D5 C5 C5 B4 B4 A4 A4 Ab4/0.5 A4/0.5 A4/0.5 Ab4/0.5 A4 r/0.25 G5/0.25 F#5/0.25 E5/0.25 D5/0.75 D5/0.25 D5 D5/0.5 D5/0.5 D5/0.5 D5/0.5 D5 D5/0.5 D5/0.5 D5 r/0.25 F5/0.25 E5/0.25 D5/0.25 C5/0.75 C5/0.25 C5 C5/0.5 C5/0.5 C5/0.5 C5/0.5 C5 C5/0.5 C5/0.5 C5 r/0.5 C5/0.5 Bb4 Bb4 A4/2 Bb4/2 C5/2 Bb4/2 A4/2 Bb4 Bb4 A4/2 Bb4 r/0.5 Bb4/0.5 B4 B4/0.5 B4/0.5 C5/0.75 C5/0.25 C5/0.5 C5/0.5 C#5 C#5/0.5 C#5/0.5 D5/0.75 D5/0.25 D5 D5 D5 C5/0.5 C5/0.5 B4 C5 r/0.25 C5/0.25 B4/0.25 A4/0.25 Ab4/0.25 B4/0.25 E5/0.75 D5/0.25 C5/0.25 B4/0.25 A4/0.25 C#5/0.25 E5/0.75 G5/0.25 F5/0.25 E5/0.25 D5 D5/0.5 D5/0.5 C#5 C#5 D5 D5/0.5 D5/0.5 C#5 C#5 r/0.5 D5/0.5 D5/0.5 C#5/0.5 D5 r/0.25 F5/0.25 E5/0.25 D5/0.25 C5 C5 C5/0.75 Bb4/0.25 A4 C5 C5 C5 Bb4/0.5 Bb4/0.5 A4/0.5 F4 E4/0.5 F4 r/0.25 Bb4/0.25 A4/0.25 G4/0.25 C5 C5 C5/0.75 Bb4/0.25 A4 D5 D5 D5/0.75 C5/0.25 B4/0.5 B4/0.5 C5/0.5 A4/0.5 A4/0.5 Ab4/0.5 A4 r/0.25 C5/0.25 B4/0.25 A4/0.25 B4 B4 C5/0.75 C5/0.25 C5 B4 B4 C5 C5 C#5 C#5 D5/0.75 D5/0.25 D5 C#5 C#5 D5 D5 C#5/0.5 D5/0.5 D5/0.5 C#5/0.5 D5 r/0.25 F5/0.25 E5/0.25 D5/0.25 C#5 A4 D5/0.25 F5/0.25 A5/0.75 F5/0.25 E5/0.25 D5/0.25 C#5/0.5 D5/0.5 D5/0.5 C#5/0.5 D5 r/0.25 F5/0.25 E5/0.25 D5/0.25 C#5 A4 D5/0.25 F5/0.25 A5/0.75 F5/0.25 E5/0.25 D5/0.25 C#5/0.5 D5/0.5 D5/0.5 C#5/0.5 D5/2",
+        "harmony": [
+          [
+            0.0,
+            1,
+            2,
+            [
+              2
+            ]
+          ],
+          [
+            1.0,
+            1,
+            5,
+            [
+              5,
+              9,
+              2
+            ]
+          ],
+          [
+            2.0,
+            1,
+            1,
+            [
+              1
+            ]
+          ],
+          [
+            3.0,
+            1,
+            1,
+            [
+              1,
+              9,
+              4
+            ]
+          ],
+          [
+            4.0,
+            1,
+            2,
+            [
+              2
+            ]
+          ],
+          [
+            5.0,
+            1,
+            5,
+            [
+              5,
+              9,
+              2
+            ]
+          ],
+          [
+            6.0,
+            1,
+            4,
+            [
+              4,
+              1,
+              9
+            ]
+          ],
+          [
+            7.0,
+            1,
+            4,
+            [
+              4,
+              2,
+              9
+            ]
+          ],
+          [
+            8.0,
+            1,
+            5,
+            [
+              5,
+              2,
+              9
+            ]
+          ],
+          [
+            9.0,
+            1,
+            2,
+            [
+              2,
+              9,
+              5
+            ]
+          ],
+          [
+            10.0,
+            1,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            11.0,
+            1,
+            0,
+            [
+              0,
+              9,
+              4
+            ]
+          ],
+          [
+            12.0,
+            1,
+            8,
+            [
+              8
+            ]
+          ],
+          [
+            13.0,
+            1,
+            11,
+            [
+              11,
+              4
+            ]
+          ],
+          [
+            14.0,
+            1,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            15.0,
+            1,
+            0,
+            [
+              0,
+              9,
+              4
+            ]
+          ],
+          [
+            16.0,
+            1,
+            8,
+            [
+              8
+            ]
+          ],
+          [
+            17.0,
+            1,
+            11,
+            [
+              11,
+              4
+            ]
+          ],
+          [
+            18.0,
+            1,
+            0,
+            [
+              0,
+              4,
+              9
+            ]
+          ],
+          [
+            19.0,
+            1,
+            11,
+            [
+              11,
+              9,
+              4
+            ]
+          ],
+          [
+            20.0,
+            1,
+            0,
+            [
+              0,
+              9,
+              4
+            ]
+          ],
+          [
+            22.0,
+            1,
+            2,
+            [
+              2
+            ]
+          ],
+          [
+            23.0,
+            3,
+            2,
+            [
+              2,
+              9,
+              5
+            ]
+          ],
+          [
+            26.0,
+            2,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            28.0,
+            2,
+            2,
+            [
+              2,
+              5,
+              9
+            ]
+          ],
+          [
+            30.0,
+            2,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            32.0,
+            1,
+            2,
+            [
+              2,
+              5,
+              9
+            ]
+          ],
+          [
+            33.0,
+            1,
+            9,
+            [
+              9,
+              2,
+              4
+            ]
+          ],
+          [
+            34.0,
+            4,
+            2,
+            [
+              2,
+              9,
+              5
+            ]
+          ],
+          [
+            38.0,
+            2,
+            9,
+            [
+              9,
+              0,
+              4
+            ]
+          ],
+          [
+            40.0,
+            2,
+            4,
+            [
+              4,
+              11,
+              8
+            ]
+          ],
+          [
+            42.0,
+            2,
+            9,
+            [
+              9,
+              4,
+              0
+            ]
+          ],
+          [
+            44.0,
+            1,
+            4,
+            [
+              4,
+              8,
+              11
+            ]
+          ],
+          [
+            45.0,
+            1,
+            4,
+            [
+              4,
+              9,
+              11
+            ]
+          ],
+          [
+            46.0,
+            1,
+            9,
+            [
+              9,
+              4,
+              1,
+              0
+            ]
+          ],
+          [
+            47.0,
+            1,
+            9,
+            [
+              9,
+              4
+            ]
+          ],
+          [
+            48.0,
+            2,
+            2,
+            [
+              2,
+              6,
+              9
+            ]
+          ],
+          [
+            50.0,
+            4,
+            2,
+            [
+              2,
+              6,
+              9,
+              0
+            ]
+          ],
+          [
+            54.0,
+            1,
+            7,
+            [
+              7,
+              10,
+              2
+            ]
+          ],
+          [
+            55.0,
+            1,
+            10,
+            [
+              10,
+              7,
+              2
+            ]
+          ],
+          [
+            56.0,
+            2,
+            0,
+            [
+              0,
+              4,
+              7
+            ]
+          ],
+          [
+            58.0,
+            4,
+            0,
+            [
+              0,
+              4,
+              7,
+              10
+            ]
+          ],
+          [
+            62.0,
+            1,
+            5,
+            [
+              5,
+              9,
+              0
+            ]
+          ],
+          [
+            63.0,
+            1,
+            9,
+            [
+              9,
+              5,
+              0
+            ]
+          ],
+          [
+            64.0,
+            2,
+            10,
+            [
+              10,
+              2,
+              5
+            ]
+          ],
+          [
+            66.0,
+            2,
+            5,
+            [
+              5,
+              9,
+              0
+            ]
+          ],
+          [
+            68.0,
+            2,
+            10,
+            [
+              10,
+              1,
+              5
+            ]
+          ],
+          [
+            70.0,
+            2,
+            5,
+            [
+              5,
+              0,
+              3,
+              9
+            ]
+          ],
+          [
+            72.0,
+            2,
+            10,
+            [
+              10,
+              1,
+              5
+            ]
+          ],
+          [
+            74.0,
+            2,
+            5,
+            [
+              5,
+              9,
+              0
+            ]
+          ],
+          [
+            76.0,
+            2,
+            10,
+            [
+              10,
+              1,
+              5
+            ]
+          ],
+          [
+            78.0,
+            2,
+            5,
+            [
+              5,
+              9,
+              0
+            ]
+          ],
+          [
+            80.0,
+            1,
+            10,
+            [
+              10,
+              2,
+              5
+            ]
+          ],
+          [
+            81.0,
+            1,
+            2,
+            [
+              2,
+              5,
+              10
+            ]
+          ],
+          [
+            82.0,
+            2,
+            7,
+            [
+              7,
+              11,
+              5,
+              2
+            ]
+          ],
+          [
+            84.0,
+            2,
+            0,
+            [
+              0,
+              4,
+              7
+            ]
+          ],
+          [
+            86.0,
+            2,
+            9,
+            [
+              9,
+              1,
+              7,
+              4
+            ]
+          ],
+          [
+            88.0,
+            2,
+            2,
+            [
+              2,
+              5,
+              9
+            ]
+          ],
+          [
+            90.0,
+            2,
+            4,
+            [
+              4,
+              2,
+              8,
+              11
+            ]
+          ],
+          [
+            92.0,
+            1,
+            9,
+            [
+              9,
+              0,
+              4
+            ]
+          ],
+          [
+            93.0,
+            1,
+            4,
+            [
+              4,
+              11,
+              9
+            ]
+          ],
+          [
+            94.0,
+            1,
+            9,
+            [
+              9,
+              4,
+              0
+            ]
+          ],
+          [
+            95.0,
+            1,
+            0,
+            [
+              0,
+              4,
+              9
+            ]
+          ],
+          [
+            96.0,
+            1,
+            8,
+            [
+              8
+            ]
+          ],
+          [
+            97.0,
+            1,
+            11,
+            [
+              11,
+              4
+            ]
+          ],
+          [
+            98.0,
+            1,
+            9,
+            [
+              9
+            ]
+          ],
+          [
+            99.0,
+            1,
+            1,
+            [
+              1,
+              4,
+              9
+            ]
+          ],
+          [
+            100.0,
+            2,
+            2,
+            [
+              2,
+              5,
+              9
+            ]
+          ],
+          [
+            102.0,
+            2,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            104.0,
+            2,
+            2,
+            [
+              2,
+              5,
+              9
+            ]
+          ],
+          [
+            106.0,
+            2,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            108.0,
+            1,
+            2,
+            [
+              2,
+              5,
+              9
+            ]
+          ],
+          [
+            109.0,
+            1,
+            9,
+            [
+              9,
+              2,
+              4
+            ]
+          ],
+          [
+            110.0,
+            1,
+            2,
+            [
+              2,
+              5,
+              9
+            ]
+          ],
+          [
+            111.0,
+            1,
+            5,
+            [
+              5,
+              9
+            ]
+          ],
+          [
+            112.0,
+            2,
+            4,
+            [
+              4,
+              0,
+              7
+            ]
+          ],
+          [
+            114.0,
+            2,
+            5,
+            [
+              5,
+              0,
+              9
+            ]
+          ],
+          [
+            116.0,
+            1,
+            0,
+            [
+              0,
+              4,
+              7
+            ]
+          ],
+          [
+            117.0,
+            1,
+            0,
+            [
+              0,
+              4,
+              10,
+              7
+            ]
+          ],
+          [
+            118.0,
+            1,
+            0,
+            [
+              0,
+              4,
+              7
+            ]
+          ],
+          [
+            119.0,
+            1,
+            0,
+            [
+              0,
+              10,
+              4,
+              7
+            ]
+          ],
+          [
+            120.0,
+            1,
+            5,
+            [
+              5,
+              9,
+              0
+            ]
+          ],
+          [
+            121.0,
+            1,
+            0,
+            [
+              0,
+              5,
+              7
+            ]
+          ],
+          [
+            122.0,
+            1,
+            5,
+            [
+              5,
+              0,
+              9
+            ]
+          ],
+          [
+            123.0,
+            1,
+            0,
+            [
+              0,
+              9,
+              5
+            ]
+          ],
+          [
+            124.0,
+            2,
+            5,
+            [
+              5,
+              0,
+              9
+            ]
+          ],
+          [
+            126.0,
+            2,
+            2,
+            [
+              2,
+              6,
+              0,
+              9
+            ]
+          ],
+          [
+            128.0,
+            2,
+            10,
+            [
+              10,
+              2,
+              7
+            ]
+          ],
+          [
+            130.0,
+            2,
+            4,
+            [
+              4,
+              8,
+              2,
+              11
+            ]
+          ],
+          [
+            132.0,
+            1,
+            9,
+            [
+              9,
+              0,
+              4
+            ]
+          ],
+          [
+            133.0,
+            1,
+            4,
+            [
+              4,
+              9,
+              11
+            ]
+          ],
+          [
+            134.0,
+            1,
+            9,
+            [
+              9,
+              4,
+              0
+            ]
+          ],
+          [
+            135.0,
+            1,
+            0,
+            [
+              0,
+              4,
+              9
+            ]
+          ],
+          [
+            136.0,
+            2,
+            4,
+            [
+              4,
+              8,
+              11
+            ]
+          ],
+          [
+            138.0,
+            2,
+            9,
+            [
+              9,
+              0,
+              4
+            ]
+          ],
+          [
+            140.0,
+            2,
+            4,
+            [
+              4,
+              8,
+              11
+            ]
+          ],
+          [
+            142.0,
+            2,
+            9,
+            [
+              9,
+              0,
+              4
+            ]
+          ],
+          [
+            144.0,
+            2,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            146.0,
+            2,
+            2,
+            [
+              2,
+              9,
+              5
+            ]
+          ],
+          [
+            148.0,
+            2,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            150.0,
+            2,
+            2,
+            [
+              2,
+              9,
+              5
+            ]
+          ],
+          [
+            152.0,
+            1,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            153.0,
+            1,
+            9,
+            [
+              9,
+              4,
+              2
+            ]
+          ],
+          [
+            154.0,
+            1,
+            2,
+            [
+              2,
+              5,
+              9
+            ]
+          ],
+          [
+            155.0,
+            1,
+            9,
+            [
+              9
+            ]
+          ],
+          [
+            156.0,
+            2,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            158.0,
+            1,
+            5,
+            [
+              5,
+              2,
+              9
+            ]
+          ],
+          [
+            159.0,
+            1,
+            9,
+            [
+              9
+            ]
+          ],
+          [
+            160.0,
+            1,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            161.0,
+            1,
+            9,
+            [
+              9,
+              4,
+              2
+            ]
+          ],
+          [
+            162.0,
+            1,
+            2,
+            [
+              2,
+              5,
+              9
+            ]
+          ],
+          [
+            163.0,
+            1,
+            9,
+            [
+              9
+            ]
+          ],
+          [
+            164.0,
+            2,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            166.0,
+            1,
+            5,
+            [
+              5,
+              2,
+              9
+            ]
+          ],
+          [
+            167.0,
+            1,
+            9,
+            [
+              9
+            ]
+          ],
+          [
+            168.0,
+            1,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            169.0,
+            1,
+            9,
+            [
+              9,
+              4,
+              2
+            ]
+          ],
+          [
+            170.0,
+            2,
+            2,
+            [
+              2,
+              6,
+              9
+            ]
+          ]
+        ]
+      },
+      "vdixit": {
+        "title": "Dixit Dominus (Sl 109(110), RV 595)",
+        "author": "Antonio Vivaldi",
+        "bpm": 100.0,
+        "beats": 4,
+        "drums": false,
+        "repeatMax": 1,
+        "source": "1.DixitDominus-RV595.mxl (compassos 1-28; melodia: Soprano I + Violin I nas pausas)",
+        "melody": "D4/0.25 D5/0.25 C#5/0.25 D5/0.25 D4/0.25 D5/0.25 D4/0.25 D5/0.25 D4/0.25 D5/0.25 C#5/0.25 D5/0.25 D4/0.25 D5/0.25 D4/0.25 D5/0.25 D4/0.25 D5/0.25 C#5/0.25 D5/0.25 D4/0.25 D5/0.25 C#5/0.25 B4/0.25 A4/0.25 A5/0.25 G5/0.25 A5/0.25 A4/0.25 A5/0.25 A4/0.25 A5/0.25 A4/0.25 G5/0.25 F#5/0.25 G5/0.25 A4/0.25 G5/0.25 A4/0.25 G5/0.25 A4/0.25 G5/0.25 F#5/0.25 G5/0.25 A4/0.25 G5/0.25 F#5/0.25 E5/0.25 F#5/0.25 D5/0.25 C#5/0.25 D5/0.25 D4/0.25 D5/0.25 D4/0.25 D5/0.25 D4/0.25 C5/0.25 B4/0.25 C5/0.25 D4/0.25 C5/0.25 D4/0.25 C5/0.25 D4/0.25 C5/0.25 B4/0.25 C5/0.25 D4/0.25 C5/0.25 B4/0.25 A4/0.25 B4/0.25 G4/0.25 F#4/0.25 G4/0.25 G3/0.25 G4/0.25 G3/0.25 G4/0.25 G3/0.25 F4/0.25 E4/0.25 F4/0.25 G3/0.25 F4/0.25 G3/0.25 F4/0.25 G3/0.25 F4/0.25 E4/0.25 F4/0.25 G3/0.25 F4/0.25 E4/0.25 D4/0.25 E4/0.25 E5/0.25 D5/0.25 E5/0.25 E4/0.25 E5/0.25 E4/0.25 E5/0.25 E4/0.25 D5/0.25 C#5/0.25 D5/0.25 E4/0.25 D5/0.25 E4/0.25 D5/0.25 E4/0.25 D5/0.25 C#5/0.25 D5/0.25 E4/0.25 D5/0.25 C#5/0.25 B4/0.25 C#5/0.25 A5/0.25 Ab5/0.25 A5/0.25 A4/0.25 A5/0.25 A4/0.25 A5/0.25 A4/0.25 G5/0.25 F#5/0.25 G5/0.25 A4/0.25 G5/0.25 A4/0.25 G5/0.25 A4/0.25 G5/0.25 F#5/0.25 G5/0.25 A4/0.25 G5/0.25 F#5/0.25 E5/0.25 F#5 r/3 A4/0.5 G4/0.25 A4/0.25 B4/0.5 B4/0.5 A4/0.5 G4/0.25 A4/0.25 B4/0.5 B4/0.5 A4 r/7 D4/0.25 D5/0.25 C#5/0.25 D5/0.25 D4/0.25 D5/0.25 D4/0.25 D5/0.25 D4/0.25 D5/0.25 C#5/0.25 D5/0.25 D4/0.25 D5/0.25 D4/0.25 D5/0.25 D4/0.25 E4/0.25 F#4/0.25 G4/0.25 A4/0.5 A3/0.5 D5 D5 D4/0.25 D5/0.25 C#5/0.25 D5/0.25 D4/0.25 D5/0.25 D4/0.25 D5/0.25 D5 D5 C#5/0.75 C#5/0.25 C#5 A4/0.25 G5/0.25 F#5/0.25 G5/0.25 A4/0.25 G5/0.25 A4/0.25 G5/0.25 E5 E5 D5/0.75 D5/0.25 D5 D5 D5/0.5 D5/0.5 D5/2 D5 G3/0.25 G4/0.25 G3/0.25 G4/0.25 B4 B4/0.5 B4/0.5 B4/2 C5 E4/0.25 E5/0.25 E4/0.25 E5/0.25 E5 E5/0.5 E5/0.5 E5/2 E5 A4/0.25 A5/0.25 A4/0.25 A5/0.25 A4/0.25 G5/0.25 F#5/0.25 G5/0.25 A4/0.25 G5/0.25 A4/0.25 G5/0.25 A4/0.25 G5/0.25 F#5/0.25 G5/0.25 A4/0.25 G5/0.25 F#5/0.25 E5/0.25 D5 C#5 r/2 D5 C#5 r/2 F#5 F#5/0.5 F#5/0.5 E5 E5 E5/2 C#5 A4/0.25 A5/0.25 A4/0.25 A5/0.25 A4/0.25 A5/0.25 Ab5/0.25 A5/0.25 A4/0.25 A5/0.25 A4/0.25 A5/0.25",
+        "harmony": [
+          [
+            0.0,
+            1,
+            2,
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            1.0,
+            1,
+            6,
+            [
+              6,
+              2,
+              9
+            ]
+          ],
+          [
+            2.0,
+            1,
+            2,
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            3.0,
+            1,
+            6,
+            [
+              6,
+              2,
+              9
+            ]
+          ],
+          [
+            4.0,
+            1,
+            2,
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            5.0,
+            1,
+            6,
+            [
+              6,
+              2,
+              9
+            ]
+          ],
+          [
+            6.0,
+            1,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            7.0,
+            1,
+            1,
+            [
+              1,
+              4,
+              9
+            ]
+          ],
+          [
+            8.0,
+            1,
+            9,
+            [
+              9,
+              1,
+              7
+            ]
+          ],
+          [
+            9.0,
+            1,
+            1,
+            [
+              1,
+              4,
+              9
+            ]
+          ],
+          [
+            10.0,
+            1,
+            9,
+            [
+              9,
+              1,
+              7
+            ]
+          ],
+          [
+            11.0,
+            1,
+            1,
+            [
+              1,
+              4,
+              9
+            ]
+          ],
+          [
+            12.0,
+            1,
+            2,
+            [
+              2,
+              6,
+              9
+            ]
+          ],
+          [
+            13.0,
+            1,
+            6,
+            [
+              6,
+              2,
+              9
+            ]
+          ],
+          [
+            14.0,
+            1,
+            2,
+            [
+              2,
+              6,
+              0
+            ]
+          ],
+          [
+            15.0,
+            1,
+            6,
+            [
+              6,
+              2,
+              9
+            ]
+          ],
+          [
+            16.0,
+            1,
+            2,
+            [
+              2,
+              6,
+              0
+            ]
+          ],
+          [
+            17.0,
+            1,
+            6,
+            [
+              6,
+              2,
+              9
+            ]
+          ],
+          [
+            18.0,
+            1,
+            7,
+            [
+              7,
+              11,
+              2
+            ]
+          ],
+          [
+            19.0,
+            1,
+            11,
+            [
+              11,
+              7,
+              2
+            ]
+          ],
+          [
+            20.0,
+            1,
+            7,
+            [
+              7,
+              11,
+              2,
+              5
+            ]
+          ],
+          [
+            21.0,
+            1,
+            11,
+            [
+              11,
+              7,
+              2
+            ]
+          ],
+          [
+            22.0,
+            1,
+            7,
+            [
+              7,
+              11,
+              2,
+              5
+            ]
+          ],
+          [
+            23.0,
+            1,
+            11,
+            [
+              11,
+              7,
+              2
+            ]
+          ],
+          [
+            24.0,
+            1,
+            0,
+            [
+              0,
+              4,
+              7
+            ]
+          ],
+          [
+            25.0,
+            1,
+            4,
+            [
+              4,
+              7,
+              0
+            ]
+          ],
+          [
+            26.0,
+            1,
+            4,
+            [
+              4,
+              8,
+              2
+            ]
+          ],
+          [
+            27.0,
+            1,
+            8,
+            [
+              8,
+              4,
+              11
+            ]
+          ],
+          [
+            28.0,
+            1,
+            4,
+            [
+              4,
+              8,
+              2
+            ]
+          ],
+          [
+            29.0,
+            1,
+            8,
+            [
+              8,
+              4,
+              11
+            ]
+          ],
+          [
+            30.0,
+            1,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            31.0,
+            1,
+            1,
+            [
+              1,
+              9,
+              4
+            ]
+          ],
+          [
+            32.0,
+            1,
+            9,
+            [
+              9,
+              1,
+              7
+            ]
+          ],
+          [
+            33.0,
+            1,
+            1,
+            [
+              1,
+              9,
+              4
+            ]
+          ],
+          [
+            34.0,
+            1,
+            9,
+            [
+              9,
+              1,
+              7
+            ]
+          ],
+          [
+            35.0,
+            1,
+            1,
+            [
+              1,
+              4,
+              9
+            ]
+          ],
+          [
+            36.0,
+            1,
+            2,
+            [
+              2,
+              6,
+              9
+            ]
+          ],
+          [
+            37.0,
+            1,
+            1,
+            [
+              1,
+              7,
+              4
+            ]
+          ],
+          [
+            38.0,
+            1,
+            2,
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            39.0,
+            1,
+            1,
+            [
+              1,
+              7,
+              4
+            ]
+          ],
+          [
+            40.0,
+            1,
+            2,
+            [
+              2,
+              6,
+              9
+            ]
+          ],
+          [
+            41.0,
+            1,
+            7,
+            [
+              7,
+              11,
+              2
+            ]
+          ],
+          [
+            42.0,
+            1,
+            2,
+            [
+              2,
+              9,
+              6
+            ]
+          ],
+          [
+            43.0,
+            1,
+            7,
+            [
+              7,
+              11,
+              2
+            ]
+          ],
+          [
+            44.0,
+            1,
+            2,
+            [
+              2,
+              9,
+              6
+            ]
+          ],
+          [
+            45.0,
+            1,
+            6,
+            [
+              6
+            ]
+          ],
+          [
+            46.0,
+            1,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            47.0,
+            1,
+            4,
+            [
+              4,
+              7
+            ]
+          ],
+          [
+            48.0,
+            1,
+            2,
+            [
+              2,
+              6,
+              9
+            ]
+          ],
+          [
+            49.0,
+            1,
+            6,
+            [
+              6,
+              9
+            ]
+          ],
+          [
+            50.0,
+            1,
+            2,
+            [
+              2,
+              6,
+              9
+            ]
+          ],
+          [
+            51.0,
+            1,
+            6,
+            [
+              6,
+              9
+            ]
+          ],
+          [
+            52.0,
+            1,
+            2,
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            53.0,
+            1,
+            6,
+            [
+              6,
+              2,
+              9
+            ]
+          ],
+          [
+            54.0,
+            1,
+            2,
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            55.0,
+            1,
+            6,
+            [
+              6,
+              2,
+              9
+            ]
+          ],
+          [
+            56.0,
+            1,
+            2,
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            57.0,
+            1,
+            9,
+            [
+              9,
+              2,
+              4
+            ]
+          ],
+          [
+            58.0,
+            2,
+            2,
+            [
+              2,
+              6,
+              9
+            ]
+          ],
+          [
+            60.0,
+            1,
+            2,
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            61.0,
+            1,
+            6,
+            [
+              6,
+              2,
+              9
+            ]
+          ],
+          [
+            62.0,
+            2,
+            2,
+            [
+              2,
+              9,
+              6
+            ]
+          ],
+          [
+            64.0,
+            1,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            65.0,
+            1,
+            1,
+            [
+              1,
+              9,
+              4
+            ]
+          ],
+          [
+            66.0,
+            1,
+            9,
+            [
+              9,
+              7,
+              1
+            ]
+          ],
+          [
+            67.0,
+            1,
+            1,
+            [
+              1,
+              9,
+              4
+            ]
+          ],
+          [
+            68.0,
+            2,
+            9,
+            [
+              9,
+              7,
+              1,
+              4
+            ]
+          ],
+          [
+            70.0,
+            2,
+            2,
+            [
+              2,
+              6,
+              9
+            ]
+          ],
+          [
+            72.0,
+            1,
+            2,
+            [
+              2,
+              9,
+              6,
+              0
+            ]
+          ],
+          [
+            73.0,
+            1,
+            2,
+            [
+              2,
+              6,
+              9
+            ]
+          ],
+          [
+            74.0,
+            1,
+            2,
+            [
+              2,
+              9,
+              6,
+              0
+            ]
+          ],
+          [
+            75.0,
+            1,
+            2,
+            [
+              2,
+              6,
+              9
+            ]
+          ],
+          [
+            76.0,
+            1,
+            7,
+            [
+              7,
+              11,
+              2
+            ]
+          ],
+          [
+            77.0,
+            1,
+            11,
+            [
+              11,
+              7,
+              2
+            ]
+          ],
+          [
+            78.0,
+            1,
+            7,
+            [
+              7,
+              2,
+              11,
+              5
+            ]
+          ],
+          [
+            79.0,
+            1,
+            11,
+            [
+              11,
+              7,
+              2,
+              5
+            ]
+          ],
+          [
+            80.0,
+            1,
+            7,
+            [
+              7,
+              2,
+              11,
+              5
+            ]
+          ],
+          [
+            81.0,
+            1,
+            11,
+            [
+              11,
+              7,
+              2,
+              5
+            ]
+          ],
+          [
+            82.0,
+            1,
+            0,
+            [
+              0,
+              4,
+              7
+            ]
+          ],
+          [
+            83.0,
+            1,
+            4,
+            [
+              4,
+              0,
+              7
+            ]
+          ],
+          [
+            84.0,
+            1,
+            4,
+            [
+              4,
+              8,
+              2,
+              11
+            ]
+          ],
+          [
+            85.0,
+            1,
+            8,
+            [
+              8,
+              4,
+              11,
+              2
+            ]
+          ],
+          [
+            86.0,
+            1,
+            4,
+            [
+              4,
+              8,
+              2,
+              11
+            ]
+          ],
+          [
+            87.0,
+            1,
+            8,
+            [
+              8,
+              4,
+              11,
+              2
+            ]
+          ],
+          [
+            88.0,
+            1,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            89.0,
+            1,
+            1,
+            [
+              1,
+              9,
+              4
+            ]
+          ],
+          [
+            90.0,
+            1,
+            9,
+            [
+              9,
+              7,
+              1
+            ]
+          ],
+          [
+            91.0,
+            1,
+            1,
+            [
+              1,
+              9,
+              4
+            ]
+          ],
+          [
+            92.0,
+            1,
+            9,
+            [
+              9,
+              7,
+              1
+            ]
+          ],
+          [
+            93.0,
+            1,
+            1,
+            [
+              1,
+              9,
+              4
+            ]
+          ],
+          [
+            94.0,
+            1,
+            2,
+            [
+              2,
+              6,
+              9
+            ]
+          ],
+          [
+            95.0,
+            1,
+            9,
+            [
+              9,
+              4,
+              1
+            ]
+          ],
+          [
+            96.0,
+            1,
+            2,
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            97.0,
+            1,
+            4,
+            [
+              4,
+              7
+            ]
+          ],
+          [
+            98.0,
+            1,
+            2,
+            [
+              2,
+              6,
+              9
+            ]
+          ],
+          [
+            99.0,
+            1,
+            9,
+            [
+              9,
+              4,
+              1
+            ]
+          ],
+          [
+            100.0,
+            1,
+            2,
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            101.0,
+            1,
+            4,
+            [
+              4,
+              7
+            ]
+          ],
+          [
+            102.0,
+            2,
+            2,
+            [
+              2,
+              6,
+              9
+            ]
+          ],
+          [
+            104.0,
+            1,
+            4,
+            [
+              4,
+              2,
+              8,
+              11
+            ]
+          ],
+          [
+            105.0,
+            1,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            106.0,
+            1,
+            4,
+            [
+              4,
+              11,
+              9
+            ]
+          ],
+          [
+            107.0,
+            1,
+            4,
+            [
+              4,
+              11,
+              8
+            ]
+          ],
+          [
+            108.0,
+            1,
+            9,
+            [
+              9,
+              4,
+              1
+            ]
+          ],
+          [
+            109.0,
+            1,
+            1,
+            [
+              1,
+              4,
+              9
+            ]
+          ],
+          [
+            110.0,
+            1,
+            9,
+            [
+              9,
+              1
+            ]
+          ],
+          [
+            111.0,
+            1,
+            1,
+            [
+              1,
+              4,
+              9
+            ]
+          ]
+        ]
+      },
+      "vbeatus": {
+        "title": "Beatus vir (Sl 111(112), RV 597)",
+        "author": "Antonio Vivaldi",
+        "bpm": 90.0,
+        "beats": 4,
+        "drums": false,
+        "repeatMax": 1,
+        "source": "1.BeatusVir-RV597.mxl (compassos 1-26; melodia: Soprano + Violin I nas pausas)",
+        "melody": "G5/0.75 G5/0.25 E5/0.75 E5/0.25 C5 r/0.625 D5/0.125 E5/0.125 F5/0.125 G5/0.75 G5/0.25 E5/0.75 E5/0.25 C5 r/0.625 D5/0.125 E5/0.125 F5/0.125 G5/0.75 G5/0.25 C5/0.75 C5/0.25 A4 r/0.625 A4/0.125 B4/0.125 C5/0.125 G4/0.75 G4/0.25 F4/0.75 F4/0.25 E4 C4 r/16 G5/0.75 G5/0.25 G5/0.75 A5/0.25 F5/0.75 F5/0.25 F5/0.75 G5/0.25 E5/0.75 E5/0.25 E5/0.75 F5/0.25 D5 r/9 G5/0.5 r/0.125 F5/0.125 E5/0.125 D5/0.125 C5/0.5 r/0.125 Bb4/0.125 A4/0.125 G4/0.125 F4 r/4.75 Eb5/0.25 F5/0.75 F5/0.25 D5/0.75 D5/0.25 Eb5 r/4.75 Eb5/0.25 F5/0.75 F5/0.25 D5/0.75 D5/0.25 Eb5 r/0.75 E5/0.25 F5 D5 E5 r/0.5 C5/0.5 F4/0.5 F4/0.5 D5/0.5 D5/0.5 G4/0.5 G4/0.5 E5/0.5 E5/0.5 A4/0.5 A4/0.5 F5/0.5 F5/0.5 B4/0.5 C5/0.5 r/0.75 F#4/0.25 G4 G3 C4 r/1 E5/4 E5/4 E5/4 E5/3 E5 A4 F5 D5/1.5 C5/0.5",
+        "harmony": [
+          [
+            0.0,
+            1,
+            0,
+            [
+              0,
+              7,
+              4
+            ]
+          ],
+          [
+            1.0,
+            1,
+            4,
+            [
+              4,
+              0,
+              7
+            ]
+          ],
+          [
+            2.0,
+            2,
+            0,
+            [
+              0,
+              7,
+              4
+            ]
+          ],
+          [
+            5.0,
+            1,
+            4,
+            [
+              4,
+              0,
+              7
+            ]
+          ],
+          [
+            6.0,
+            3,
+            0,
+            [
+              0,
+              7,
+              4
+            ]
+          ],
+          [
+            10.0,
+            1,
+            5,
+            [
+              5,
+              9,
+              0
+            ]
+          ],
+          [
+            12.0,
+            1,
+            7,
+            [
+              7,
+              2,
+              11
+            ]
+          ],
+          [
+            13.0,
+            1,
+            7,
+            [
+              7,
+              5,
+              2,
+              11
+            ]
+          ],
+          [
+            14.0,
+            3,
+            0,
+            [
+              0,
+              4,
+              7
+            ]
+          ],
+          [
+            17.0,
+            1,
+            4,
+            [
+              4,
+              0,
+              7
+            ]
+          ],
+          [
+            18.0,
+            2,
+            0,
+            [
+              0,
+              7,
+              4
+            ]
+          ],
+          [
+            21.0,
+            1,
+            4,
+            [
+              4,
+              0,
+              7
+            ]
+          ],
+          [
+            22.0,
+            3,
+            0,
+            [
+              0,
+              7,
+              4
+            ]
+          ],
+          [
+            26.0,
+            1,
+            5,
+            [
+              5,
+              9,
+              0
+            ]
+          ],
+          [
+            28.0,
+            1,
+            7,
+            [
+              7,
+              2,
+              11
+            ]
+          ],
+          [
+            29.0,
+            1,
+            7,
+            [
+              7,
+              5,
+              2,
+              11
+            ]
+          ],
+          [
+            30.0,
+            4,
+            0,
+            [
+              0,
+              4,
+              7
+            ]
+          ],
+          [
+            34.0,
+            2,
+            11,
+            [
+              11,
+              5,
+              2
+            ]
+          ],
+          [
+            36.0,
+            2,
+            9,
+            [
+              9,
+              4,
+              0
+            ]
+          ],
+          [
+            38.0,
+            1,
+            7,
+            [
+              7,
+              2,
+              11
+            ]
+          ],
+          [
+            40.0,
+            2,
+            0,
+            [
+              0,
+              7,
+              4
+            ]
+          ],
+          [
+            42.0,
+            2,
+            11,
+            [
+              11,
+              5,
+              2
+            ]
+          ],
+          [
+            44.0,
+            2,
+            9,
+            [
+              9,
+              4,
+              0
+            ]
+          ],
+          [
+            46.0,
+            1,
+            7,
+            [
+              7,
+              2,
+              11
+            ]
+          ],
+          [
+            48.0,
+            1,
+            0,
+            [
+              0,
+              7,
+              4
+            ]
+          ],
+          [
+            49.0,
+            1,
+            4,
+            [
+              4,
+              0,
+              7
+            ]
+          ],
+          [
+            50.0,
+            1,
+            5,
+            [
+              5,
+              0
+            ]
+          ],
+          [
+            52.0,
+            1,
+            2,
+            [
+              2,
+              9,
+              6
+            ]
+          ],
+          [
+            53.0,
+            1,
+            6,
+            [
+              6,
+              2,
+              9
+            ]
+          ],
+          [
+            54.0,
+            1,
+            7,
+            [
+              7,
+              2
+            ]
+          ],
+          [
+            56.0,
+            1,
+            5,
+            [
+              5,
+              2,
+              8
+            ]
+          ],
+          [
+            57.0,
+            1,
+            7,
+            [
+              7,
+              2,
+              11
+            ]
+          ],
+          [
+            58.0,
+            1,
+            0,
+            [
+              0,
+              3,
+              7
+            ]
+          ],
+          [
+            60.0,
+            1,
+            5,
+            [
+              5,
+              2,
+              9
+            ]
+          ],
+          [
+            61.0,
+            1,
+            7,
+            [
+              7,
+              2,
+              11
+            ]
+          ],
+          [
+            62.0,
+            1,
+            0,
+            [
+              0,
+              4,
+              7
+            ]
+          ],
+          [
+            64.0,
+            1,
+            5,
+            [
+              5,
+              2,
+              8
+            ]
+          ],
+          [
+            65.0,
+            1,
+            7,
+            [
+              7,
+              2,
+              11
+            ]
+          ],
+          [
+            66.0,
+            1,
+            0,
+            [
+              0,
+              3,
+              7
+            ]
+          ],
+          [
+            68.0,
+            1,
+            5,
+            [
+              5,
+              2,
+              9
+            ]
+          ],
+          [
+            69.0,
+            1,
+            7,
+            [
+              7,
+              2,
+              11
+            ]
+          ],
+          [
+            70.0,
+            1,
+            0,
+            [
+              0,
+              4,
+              7
+            ]
+          ],
+          [
+            72.0,
+            1,
+            5,
+            [
+              5
+            ]
+          ],
+          [
+            73.0,
+            1,
+            2,
+            [
+              2
+            ]
+          ],
+          [
+            74.0,
+            1,
+            7,
+            [
+              7
+            ]
+          ],
+          [
+            75.0,
+            1,
+            4,
+            [
+              4
+            ]
+          ],
+          [
+            76.0,
+            1,
+            9,
+            [
+              9
+            ]
+          ],
+          [
+            77.0,
+            1,
+            5,
+            [
+              5
+            ]
+          ],
+          [
+            78.0,
+            1,
+            11,
+            [
+              11
+            ]
+          ],
+          [
+            80.0,
+            2,
+            7,
+            [
+              7
+            ]
+          ],
+          [
+            82.0,
+            1,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            84.0,
+            2,
+            0,
+            [
+              0,
+              4
+            ]
+          ],
+          [
+            86.0,
+            2,
+            11,
+            [
+              11,
+              4,
+              0
+            ]
+          ],
+          [
+            88.0,
+            2,
+            9,
+            [
+              9,
+              4,
+              0
+            ]
+          ],
+          [
+            90.0,
+            2,
+            7,
+            [
+              7,
+              4,
+              0
+            ]
+          ],
+          [
+            92.0,
+            2,
+            5,
+            [
+              5,
+              4,
+              0
+            ]
+          ],
+          [
+            94.0,
+            2,
+            4,
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            96.0,
+            2,
+            0,
+            [
+              0,
+              4
+            ]
+          ],
+          [
+            98.0,
+            2,
+            4,
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            100.0,
+            1,
+            5,
+            [
+              5,
+              9,
+              2
+            ]
+          ],
+          [
+            101.0,
+            1,
+            5,
+            [
+              5,
+              0
+            ]
+          ],
+          [
+            102.0,
+            2,
+            7,
+            [
+              7,
+              2,
+              11
+            ]
+          ]
+        ]
+      },
+      "vlaetatus": {
+        "title": "Laetatus sum (Sl 121(122), RV 607)",
+        "author": "Antonio Vivaldi",
+        "bpm": 108.0,
+        "beats": 3,
+        "drums": false,
+        "repeatMax": 1,
+        "source": "Laetatus_sum_Vivaldi.mxl (compassos 1-40; melodia: Soprano + None nas pausas)",
+        "melody": "C5 C5 C5 D5 D5/2 C5/2 C5 D5 C5 D5 Bb4/3 A4/3 D5 D5 D5 D5 C5/0.5 B4/0.5 C5 C5/2 B4 C5/2 r/1 C5/2 A4 r/1 A4 A4 D5/2 D5 D5 E5 D5 C#5/2 A4 F5 F5 F5/0.5 F5/0.5 E5 E5 D5/2 D5 C#5 D5/3 r/2 E5 C5/1.5 B4/0.5 A4 B4/1.5 B4/0.5 B4/0.5 B4/0.5 C5 C5 C5 C5/1.5 B4/0.5 B4 D5 D5/0.5 D5/0.5 D5/0.5 D5/0.5 D5/1.5 D5/0.5 D5 C5/1.5 C5/0.5 C5 B4 B4/2 C5/3 r/4 C5 C5 C5 C5 C5/0.5 C5/0.5 D5 D5/2 D5 C5/2 D5 C5 D5 Bb4/2 Bb4 A4/3 C5/0.5 C5/0.5 C5 C5/0.5 C5/0.5 D5/1.5 D5/0.5 D5 D5 D5 D5",
+        "harmony": [
+          [
+            0.0,
+            3,
+            5,
+            [
+              5,
+              0,
+              9
+            ]
+          ],
+          [
+            3.0,
+            3,
+            5,
+            [
+              5,
+              10,
+              2
+            ]
+          ],
+          [
+            6.0,
+            3,
+            5,
+            [
+              5,
+              0,
+              9
+            ]
+          ],
+          [
+            9.0,
+            1,
+            5,
+            [
+              5,
+              2,
+              10
+            ]
+          ],
+          [
+            10.0,
+            1,
+            5,
+            [
+              5,
+              0,
+              9
+            ]
+          ],
+          [
+            11.0,
+            1,
+            5,
+            [
+              5,
+              2,
+              10
+            ]
+          ],
+          [
+            12.0,
+            1,
+            7,
+            [
+              7,
+              10,
+              4
+            ]
+          ],
+          [
+            13.0,
+            2,
+            0,
+            [
+              0,
+              10,
+              7,
+              4
+            ]
+          ],
+          [
+            15.0,
+            3,
+            5,
+            [
+              5,
+              9,
+              0
+            ]
+          ],
+          [
+            18.0,
+            3,
+            5,
+            [
+              5,
+              2,
+              9
+            ]
+          ],
+          [
+            21.0,
+            1,
+            5,
+            [
+              5,
+              2,
+              7,
+              11
+            ]
+          ],
+          [
+            22.0,
+            1,
+            5,
+            [
+              5,
+              0,
+              7,
+              11
+            ]
+          ],
+          [
+            23.0,
+            1,
+            0,
+            [
+              0,
+              7,
+              4
+            ]
+          ],
+          [
+            24.0,
+            2,
+            7,
+            [
+              7,
+              0,
+              2
+            ]
+          ],
+          [
+            26.0,
+            1,
+            7,
+            [
+              7,
+              11,
+              2
+            ]
+          ],
+          [
+            27.0,
+            2,
+            0,
+            [
+              0,
+              7,
+              4
+            ]
+          ],
+          [
+            30.0,
+            5,
+            5,
+            [
+              5,
+              0,
+              9
+            ]
+          ],
+          [
+            36.0,
+            3,
+            5,
+            [
+              5,
+              9,
+              2
+            ]
+          ],
+          [
+            39.0,
+            1,
+            7,
+            [
+              7,
+              2,
+              10,
+              5
+            ]
+          ],
+          [
+            40.0,
+            1,
+            7,
+            [
+              7,
+              4,
+              10,
+              5
+            ]
+          ],
+          [
+            41.0,
+            1,
+            7,
+            [
+              7,
+              2,
+              10,
+              5
+            ]
+          ],
+          [
+            42.0,
+            2,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            44.0,
+            1,
+            9,
+            [
+              9,
+              4
+            ]
+          ],
+          [
+            45.0,
+            3,
+            2,
+            [
+              2,
+              5,
+              9
+            ]
+          ],
+          [
+            48.0,
+            2,
+            9,
+            [
+              9,
+              4,
+              1
+            ]
+          ],
+          [
+            50.0,
+            2,
+            2,
+            [
+              2,
+              9,
+              5
+            ]
+          ],
+          [
+            52.0,
+            1,
+            9,
+            [
+              9,
+              2,
+              4
+            ]
+          ],
+          [
+            53.0,
+            1,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            54.0,
+            3,
+            2,
+            [
+              2,
+              9,
+              5
+            ]
+          ],
+          [
+            59.0,
+            1,
+            8,
+            [
+              8,
+              4,
+              11
+            ]
+          ],
+          [
+            60.0,
+            2,
+            9,
+            [
+              9,
+              0,
+              4
+            ]
+          ],
+          [
+            62.0,
+            1,
+            9,
+            [
+              9,
+              4
+            ]
+          ],
+          [
+            63.0,
+            3,
+            4,
+            [
+              4,
+              11,
+              8
+            ]
+          ],
+          [
+            66.0,
+            5,
+            4,
+            [
+              4,
+              0,
+              9
+            ]
+          ],
+          [
+            71.0,
+            1,
+            4,
+            [
+              4,
+              11,
+              8
+            ]
+          ],
+          [
+            72.0,
+            5,
+            4,
+            [
+              4,
+              2,
+              8,
+              11
+            ]
+          ],
+          [
+            77.0,
+            1,
+            4,
+            [
+              4,
+              2,
+              8
+            ]
+          ],
+          [
+            78.0,
+            3,
+            9,
+            [
+              9,
+              0,
+              4
+            ]
+          ],
+          [
+            81.0,
+            1,
+            2,
+            [
+              2,
+              11,
+              9,
+              5
+            ]
+          ],
+          [
+            82.0,
+            1,
+            4,
+            [
+              4,
+              11,
+              9
+            ]
+          ],
+          [
+            83.0,
+            1,
+            4,
+            [
+              4,
+              11,
+              8
+            ]
+          ],
+          [
+            84.0,
+            3,
+            9,
+            [
+              9,
+              0,
+              4
+            ]
+          ],
+          [
+            91.0,
+            5,
+            5,
+            [
+              5,
+              0,
+              9
+            ]
+          ],
+          [
+            96.0,
+            4,
+            5,
+            [
+              5,
+              2,
+              10
+            ]
+          ],
+          [
+            100.0,
+            2,
+            5,
+            [
+              5,
+              0,
+              9
+            ]
+          ],
+          [
+            102.0,
+            1,
+            5,
+            [
+              5,
+              2,
+              10
+            ]
+          ],
+          [
+            103.0,
+            1,
+            5,
+            [
+              5,
+              0,
+              9
+            ]
+          ],
+          [
+            104.0,
+            1,
+            5,
+            [
+              5,
+              2,
+              10
+            ]
+          ],
+          [
+            105.0,
+            1,
+            7,
+            [
+              7,
+              10,
+              4
+            ]
+          ],
+          [
+            106.0,
+            2,
+            0,
+            [
+              0,
+              10,
+              7,
+              4
+            ]
+          ],
+          [
+            108.0,
+            6,
+            5,
+            [
+              5,
+              9,
+              0
+            ]
+          ],
+          [
+            114.0,
+            6,
+            5,
+            [
+              5,
+              2,
+              9
+            ]
+          ]
+        ],
+        "holdBeats": 2
+      },
+      "vexitu": {
+        "title": "In exitu Israel (Sl 113(114), RV 604)",
+        "author": "Antonio Vivaldi",
+        "bpm": 100.0,
+        "beats": 4,
+        "drums": false,
+        "repeatMax": 1,
+        "source": "InExituIsrael-RV604.mxl (compassos 1-28; melodia: Soprano + Violin I nas pausas)",
+        "melody": "G4/0.5 E4/0.5 C4/0.5 r/0.5 E4/0.5 D4/0.5 G3/0.5 r/0.5 A4/0.5 F4/0.5 D4/0.5 r/0.5 F4/0.5 E4/0.5 C4/0.5 r/0.5 Bb4/0.5 E4/0.5 C4/0.5 r/0.5 Bb4/0.5 A4/0.5 F4/0.5 r/0.5 C5/0.5 A4/0.5 F#4/0.5 r/0.5 D5/0.5 B4/0.5 G4/0.5 r/0.5 B4/0.5 C5/0.5 E4/0.5 D4/0.5 B4/0.5 C5 r/0.5 G3/0.5 E4/0.5 D4/0.5 C4/0.5 B3/0.5 C4/0.75 C4/0.25 C4 C4/0.5 C4/0.5 B3 C4 C4/0.5 E4/0.5 D4 D4/0.5 D4/0.5 F#3 G3/0.5 G3/0.5 D4 D3 G3 D4/0.5 D4/0.5 D4/0.5 D4/0.5 D4/0.5 D4/0.25 D4/0.25 D4/0.5 D4/0.5 D4/0.5 D4/0.25 D4/0.25 D4 C4 E4/0.75 A3/0.25 A3/0.5 E4/0.5 C4/0.5 C4/0.5 B3 C4 C4/0.5 A3/0.5 E4/0.5 C4/0.5 B3/0.5 A3/0.5 Ab3/0.5 E3/0.5 r/0.5 D4/0.5 C4/0.5 A3/0.5 r/0.5 E3/0.5 A3/0.5 E3/0.5 C4/0.5 A3/0.5 E4/0.5 C4/0.5 A3/0.5 E4/0.5 E4 Eb4 E4 G4/0.5 E4/0.5 E4/0.5 E4/0.25 E4/0.25 E4/0.5 E4/0.5 C#4 D4 D4/0.5 D4/0.5 D4/0.5 C#4/0.5 D4 r/0.5 D4/0.5 B3/0.5 B3/0.5 B3/0.5 B3/0.5 C4 A3 B3 B3 C4/2 D4/0.5 D4/0.5 D4/0.5 D4/0.5 D4/0.5 D4/0.5 Bb3/0.5 G3/0.5 E3/0.5 E3/0.5 r/0.5 A3/0.5 A3/0.5 F3/0.5 D4/0.5 A3/0.5 Bb3/0.5 Bb3/0.5 A3/0.5 A3/0.5 A3/0.5 A3/0.5 Bb3/0.5 Bb3/0.5 G3/2 F3/2 C4 C4/0.5 C4/0.25 C4/0.25 C4 Bb3/0.5 D4/0.5 D4/0.5 D4/0.5 D4/0.5 C#4/0.5 D4 r/0.5 F4/0.5 D4/0.5 D4/0.5 D4/0.5 D4/0.5 B3 C4 C4 B3",
+        "harmony": [
+          [
+            0.0,
+            1,
+            0,
+            [
+              0,
+              7,
+              4
+            ]
+          ],
+          [
+            1.0,
+            1,
+            0,
+            [
+              0,
+              7
+            ]
+          ],
+          [
+            2.0,
+            1,
+            0,
+            [
+              0,
+              4,
+              7
+            ]
+          ],
+          [
+            3.0,
+            1,
+            7,
+            [
+              7,
+              5,
+              11
+            ]
+          ],
+          [
+            4.0,
+            1,
+            7,
+            [
+              7,
+              11,
+              9
+            ]
+          ],
+          [
+            5.0,
+            1,
+            7,
+            [
+              7,
+              2,
+              5,
+              11
+            ]
+          ],
+          [
+            6.0,
+            1,
+            7,
+            [
+              7,
+              11,
+              5
+            ]
+          ],
+          [
+            7.0,
+            1,
+            0,
+            [
+              0,
+              7
+            ]
+          ],
+          [
+            8.0,
+            1,
+            0,
+            [
+              0,
+              10,
+              7
+            ]
+          ],
+          [
+            9.0,
+            1,
+            0,
+            [
+              0,
+              7
+            ]
+          ],
+          [
+            10.0,
+            1,
+            0,
+            [
+              0,
+              4,
+              10
+            ]
+          ],
+          [
+            11.0,
+            1,
+            5,
+            [
+              5,
+              0
+            ]
+          ],
+          [
+            12.0,
+            1,
+            5,
+            [
+              5,
+              0,
+              9
+            ]
+          ],
+          [
+            13.0,
+            1,
+            6,
+            [
+              6,
+              2
+            ]
+          ],
+          [
+            14.0,
+            1,
+            2,
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            15.0,
+            1,
+            7,
+            [
+              7,
+              2
+            ]
+          ],
+          [
+            16.0,
+            1,
+            5,
+            [
+              5,
+              11,
+              2
+            ]
+          ],
+          [
+            17.0,
+            1,
+            0,
+            [
+              0,
+              4,
+              7
+            ]
+          ],
+          [
+            18.0,
+            1,
+            7,
+            [
+              7,
+              11,
+              2
+            ]
+          ],
+          [
+            19.0,
+            2,
+            0,
+            [
+              0,
+              4,
+              7
+            ]
+          ],
+          [
+            21.0,
+            1,
+            0,
+            [
+              0,
+              7,
+              2,
+              11
+            ]
+          ],
+          [
+            22.0,
+            1,
+            7,
+            [
+              7,
+              11
+            ]
+          ],
+          [
+            23.0,
+            2,
+            0,
+            [
+              0,
+              7,
+              4
+            ]
+          ],
+          [
+            25.0,
+            1,
+            7,
+            [
+              7,
+              0,
+              4
+            ]
+          ],
+          [
+            26.0,
+            1,
+            7,
+            [
+              7,
+              11,
+              2
+            ]
+          ],
+          [
+            27.0,
+            2,
+            0,
+            [
+              0,
+              7,
+              4
+            ]
+          ],
+          [
+            29.0,
+            2,
+            7,
+            [
+              7,
+              2,
+              11
+            ]
+          ],
+          [
+            31.0,
+            1,
+            6,
+            [
+              6,
+              2
+            ]
+          ],
+          [
+            32.0,
+            1,
+            7,
+            [
+              7
+            ]
+          ],
+          [
+            33.0,
+            2,
+            2,
+            [
+              2
+            ]
+          ],
+          [
+            35.0,
+            1,
+            7,
+            [
+              7
+            ]
+          ],
+          [
+            36.0,
+            1,
+            7,
+            [
+              7,
+              11,
+              2
+            ]
+          ],
+          [
+            37.0,
+            2,
+            5,
+            [
+              5,
+              9,
+              2
+            ]
+          ],
+          [
+            39.0,
+            2,
+            4,
+            [
+              4,
+              8,
+              2
+            ]
+          ],
+          [
+            41.0,
+            1,
+            9,
+            [
+              9,
+              2,
+              4
+            ]
+          ],
+          [
+            42.0,
+            2,
+            9,
+            [
+              9,
+              0,
+              4
+            ]
+          ],
+          [
+            44.0,
+            1,
+            8,
+            [
+              8,
+              4,
+              11
+            ]
+          ],
+          [
+            45.0,
+            1,
+            9,
+            [
+              9,
+              0,
+              4
+            ]
+          ],
+          [
+            46.0,
+            1,
+            4,
+            [
+              4,
+              8,
+              11
+            ]
+          ],
+          [
+            47.0,
+            2,
+            9,
+            [
+              9,
+              0,
+              4
+            ]
+          ],
+          [
+            49.0,
+            1,
+            9,
+            [
+              9,
+              0
+            ]
+          ],
+          [
+            50.0,
+            1,
+            2,
+            [
+              2,
+              5,
+              9
+            ]
+          ],
+          [
+            51.0,
+            1,
+            4,
+            [
+              4,
+              11,
+              8
+            ]
+          ],
+          [
+            52.0,
+            1,
+            4,
+            [
+              4,
+              11,
+              8,
+              2
+            ]
+          ],
+          [
+            53.0,
+            4,
+            9,
+            [
+              9,
+              0,
+              4
+            ]
+          ],
+          [
+            57.0,
+            1,
+            9,
+            [
+              9,
+              0
+            ]
+          ],
+          [
+            58.0,
+            1,
+            9,
+            [
+              9,
+              0,
+              4
+            ]
+          ],
+          [
+            59.0,
+            1,
+            11,
+            [
+              11,
+              6,
+              4
+            ]
+          ],
+          [
+            60.0,
+            1,
+            11,
+            [
+              11,
+              6,
+              3
+            ]
+          ],
+          [
+            61.0,
+            1,
+            4,
+            [
+              4,
+              11,
+              7
+            ]
+          ],
+          [
+            62.0,
+            1,
+            4,
+            [
+              4,
+              11
+            ]
+          ],
+          [
+            63.0,
+            2,
+            4,
+            [
+              4,
+              11,
+              7
+            ]
+          ],
+          [
+            65.0,
+            1,
+            9,
+            [
+              9,
+              1,
+              7
+            ]
+          ],
+          [
+            66.0,
+            2,
+            2,
+            [
+              2,
+              9,
+              5
+            ]
+          ],
+          [
+            68.0,
+            1,
+            9,
+            [
+              9,
+              4,
+              1
+            ]
+          ],
+          [
+            69.0,
+            2,
+            2,
+            [
+              2,
+              9,
+              5
+            ]
+          ],
+          [
+            71.0,
+            2,
+            7,
+            [
+              7,
+              11,
+              2
+            ]
+          ],
+          [
+            73.0,
+            1,
+            4,
+            [
+              4,
+              7,
+              0
+            ]
+          ],
+          [
+            74.0,
+            1,
+            5,
+            [
+              5,
+              9,
+              0
+            ]
+          ],
+          [
+            75.0,
+            1,
+            4,
+            [
+              4,
+              11,
+              9
+            ]
+          ],
+          [
+            76.0,
+            1,
+            4,
+            [
+              4,
+              8,
+              11
+            ]
+          ],
+          [
+            77.0,
+            2,
+            9,
+            [
+              9,
+              0,
+              4
+            ]
+          ],
+          [
+            79.0,
+            2,
+            2,
+            [
+              2,
+              9,
+              5
+            ]
+          ],
+          [
+            81.0,
+            2,
+            7,
+            [
+              7,
+              2,
+              10
+            ]
+          ],
+          [
+            83.0,
+            1,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            84.0,
+            1,
+            1,
+            [
+              1,
+              9,
+              4
+            ]
+          ],
+          [
+            85.0,
+            1,
+            2,
+            [
+              2,
+              9,
+              5
+            ]
+          ],
+          [
+            86.0,
+            1,
+            5,
+            [
+              5,
+              2,
+              9
+            ]
+          ],
+          [
+            87.0,
+            1,
+            7,
+            [
+              7,
+              10,
+              2
+            ]
+          ],
+          [
+            88.0,
+            1,
+            9,
+            [
+              9,
+              1,
+              4
+            ]
+          ],
+          [
+            89.0,
+            1,
+            2,
+            [
+              2,
+              9,
+              5
+            ]
+          ],
+          [
+            90.0,
+            1,
+            10,
+            [
+              10,
+              2,
+              5
+            ]
+          ],
+          [
+            91.0,
+            1,
+            0,
+            [
+              0,
+              7,
+              5
+            ]
+          ],
+          [
+            92.0,
+            1,
+            0,
+            [
+              0,
+              7,
+              4
+            ]
+          ],
+          [
+            93.0,
+            3,
+            5,
+            [
+              5,
+              0,
+              9
+            ]
+          ],
+          [
+            96.0,
+            1,
+            3,
+            [
+              3,
+              0,
+              9,
+              7
+            ]
+          ],
+          [
+            97.0,
+            1,
+            2,
+            [
+              2,
+              9,
+              0,
+              6
+            ]
+          ],
+          [
+            98.0,
+            1,
+            7,
+            [
+              7,
+              2,
+              10
+            ]
+          ],
+          [
+            99.0,
+            1,
+            9,
+            [
+              9,
+              5,
+              2
+            ]
+          ],
+          [
+            100.0,
+            1,
+            9,
+            [
+              9,
+              4,
+              1,
+              7
+            ]
+          ],
+          [
+            101.0,
+            4,
+            2,
+            [
+              2,
+              9,
+              5
+            ]
+          ],
+          [
+            105.0,
+            1,
+            7,
+            [
+              7,
+              11,
+              5
+            ]
+          ],
+          [
+            106.0,
+            1,
+            0,
+            [
+              0,
+              7,
+              4
+            ]
+          ],
+          [
+            107.0,
+            1,
+            7,
+            [
+              7,
+              0,
+              4,
+              2
+            ]
+          ],
+          [
+            108.0,
+            1,
+            7,
+            [
+              7,
+              2,
+              11
+            ]
+          ]
+        ]
+      },
+      "adeste": {
+        "title": "Adeste Fideles",
+        "author": "J. F. Wade, séc. XVIII",
+        "bpm": 88,
+        "beats": 4,
+        "drums": false,
+        "season": "natal",
+        "source": "Mutopia Project (adeste_fideles.mid, domínio público): soprano + harmonia das 4 vozes",
+        "melody": "G4 G4/2 D4 G4 A4/2 D4/2 B4 A4 B4 C5 B4/2 A4 G4 G4/2 F#4 E4 F#4 G4 A4 B4 F#4/2 E4/1.5 D4/0.5 D4/4 D5/2 C5 B4 C5/2 B4/2 A4 B4 G4 A4 F#4/1.5 E4/0.5 D4 B4 B4 A4 B4 C5 B4/2 A4 B4 B4 A4 B4 C5 B4/2 A4 B4 C5 B4 A4 G4 F#4/2 G4 C5 B4/2 A4/1.5 G4/0.5 G4/3",
+        "harmony": [
+          [
+            0.0,
+            3,
+            7,
+            [
+              7,
+              2,
+              11
+            ]
+          ],
+          [
+            3.0,
+            1,
+            11,
+            [
+              11,
+              2
+            ]
+          ],
+          [
+            4.0,
+            1,
+            7,
+            [
+              7,
+              2,
+              11
+            ]
+          ],
+          [
+            5.0,
+            4,
+            6,
+            [
+              6,
+              9,
+              2
+            ]
+          ],
+          [
+            9.0,
+            1,
+            7,
+            [
+              7,
+              11,
+              2
+            ]
+          ],
+          [
+            10.0,
+            1,
+            6,
+            [
+              6,
+              9,
+              2
+            ]
+          ],
+          [
+            11.0,
+            1,
+            7,
+            [
+              7,
+              11,
+              2
+            ]
+          ],
+          [
+            12.0,
+            1,
+            0,
+            [
+              0,
+              4,
+              7
+            ]
+          ],
+          [
+            13.0,
+            2,
+            2,
+            [
+              2,
+              11,
+              7
+            ]
+          ],
+          [
+            15.0,
+            1,
+            2,
+            [
+              2,
+              9,
+              6
+            ]
+          ],
+          [
+            16.0,
+            2,
+            4,
+            [
+              4,
+              7,
+              11
+            ]
+          ],
+          [
+            18.0,
+            1,
+            4,
+            [
+              4,
+              7,
+              1
+            ]
+          ],
+          [
+            19.0,
+            1,
+            2,
+            [
+              2,
+              6,
+              9
+            ]
+          ],
+          [
+            20.0,
+            1,
+            9,
+            [
+              9,
+              4,
+              1
+            ]
+          ],
+          [
+            21.0,
+            1,
+            2,
+            [
+              2,
+              6,
+              9
+            ]
+          ],
+          [
+            22.0,
+            1,
+            11,
+            [
+              11,
+              7,
+              2
+            ]
+          ],
+          [
+            23.0,
+            1,
+            6,
+            [
+              6,
+              9,
+              2
+            ]
+          ],
+          [
+            24.0,
+            1,
+            7,
+            [
+              7,
+              11,
+              2,
+              4
+            ]
+          ],
+          [
+            25.0,
+            2,
+            9,
+            [
+              9,
+              6,
+              2
+            ]
+          ],
+          [
+            27.0,
+            2,
+            9,
+            [
+              9,
+              4,
+              1,
+              7
+            ]
+          ],
+          [
+            29.0,
+            4,
+            2,
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            33.0,
+            2,
+            11,
+            [
+              11,
+              2
+            ]
+          ],
+          [
+            35.0,
+            1,
+            9,
+            [
+              9,
+              0,
+              4
+            ]
+          ],
+          [
+            36.0,
+            1,
+            7,
+            [
+              7,
+              11,
+              2
+            ]
+          ],
+          [
+            37.0,
+            1,
+            9,
+            [
+              9,
+              0,
+              7
+            ]
+          ],
+          [
+            38.0,
+            1,
+            9,
+            [
+              9,
+              0,
+              6
+            ]
+          ],
+          [
+            39.0,
+            2,
+            7,
+            [
+              7,
+              11,
+              2
+            ]
+          ],
+          [
+            41.0,
+            1,
+            6,
+            [
+              6,
+              9,
+              2
+            ]
+          ],
+          [
+            42.0,
+            1,
+            7,
+            [
+              7,
+              11,
+              2
+            ]
+          ],
+          [
+            43.0,
+            1,
+            4,
+            [
+              4,
+              7,
+              11
+            ]
+          ],
+          [
+            44.0,
+            1,
+            0,
+            [
+              0,
+              9,
+              4
+            ]
+          ],
+          [
+            45.0,
+            2,
+            2,
+            [
+              2,
+              6,
+              9
+            ]
+          ],
+          [
+            47.0,
+            1,
+            2,
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            48.0,
+            2,
+            11,
+            [
+              11
+            ]
+          ],
+          [
+            50.0,
+            1,
+            9,
+            [
+              9
+            ]
+          ],
+          [
+            51.0,
+            1,
+            11,
+            [
+              11
+            ]
+          ],
+          [
+            52.0,
+            1,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            53.0,
+            2,
+            11,
+            [
+              11
+            ]
+          ],
+          [
+            55.0,
+            1,
+            9,
+            [
+              9
+            ]
+          ],
+          [
+            56.0,
+            2,
+            7,
+            [
+              7,
+              11,
+              2
+            ]
+          ],
+          [
+            58.0,
+            1,
+            6,
+            [
+              6,
+              9,
+              2
+            ]
+          ],
+          [
+            59.0,
+            1,
+            7,
+            [
+              7,
+              11,
+              2
+            ]
+          ],
+          [
+            60.0,
+            1,
+            9,
+            [
+              9,
+              0,
+              2
+            ]
+          ],
+          [
+            61.0,
+            2,
+            7,
+            [
+              7,
+              2,
+              11
+            ]
+          ],
+          [
+            63.0,
+            1,
+            6,
+            [
+              6,
+              9,
+              2
+            ]
+          ],
+          [
+            64.0,
+            1,
+            7,
+            [
+              7,
+              11,
+              2
+            ]
+          ],
+          [
+            65.0,
+            1,
+            9,
+            [
+              9,
+              0,
+              4
+            ]
+          ],
+          [
+            66.0,
+            1,
+            7,
+            [
+              7,
+              11,
+              2
+            ]
+          ],
+          [
+            67.0,
+            1,
+            6,
+            [
+              6,
+              9,
+              2
+            ]
+          ],
+          [
+            68.0,
+            1,
+            4,
+            [
+              4,
+              2,
+              7,
+              9
+            ]
+          ],
+          [
+            69.0,
+            1,
+            2,
+            [
+              2,
+              6,
+              9
+            ]
+          ],
+          [
+            70.0,
+            1,
+            0,
+            [
+              0,
+              6,
+              2,
+              9
+            ]
+          ],
+          [
+            71.0,
+            1,
+            11,
+            [
+              11,
+              7,
+              2
+            ]
+          ],
+          [
+            72.0,
+            1,
+            0,
+            [
+              0,
+              4,
+              7
+            ]
+          ],
+          [
+            73.0,
+            2,
+            2,
+            [
+              2,
+              11,
+              7
+            ]
+          ],
+          [
+            75.0,
+            2,
+            2,
+            [
+              2,
+              9,
+              6
+            ]
+          ],
+          [
+            77.0,
+            3,
+            7,
+            [
+              7,
+              11
+            ]
+          ]
+        ],
+        "pickup": 1,
+        "repeatMax": 1
+      },
+      "noitefeliz": {
+        "title": "Noite Feliz (Stille Nacht)",
+        "author": "F. X. Gruber, 1818",
+        "bpm": 76,
+        "beats": 3,
+        "drums": false,
+        "season": "natal",
+        "source": "Mutopia Project (stille_nacht.mid, domínio público): soprano + harmonia das 4 vozes",
+        "melody": "F4/0.75 G4/0.25 F4/0.5 D4/1.5 F4/0.75 G4/0.25 F4/0.5 D4/1.5 C5 C5/0.5 A4/1.5 Bb4 Bb4/0.5 F4/1.5 G4 G4/0.5 Bb4/0.75 A4/0.25 G4/0.5 F4/0.75 G4/0.25 F4/0.5 D4/1.5 G4 G4/0.5 Bb4/0.75 A4/0.25 G4/0.5 F4/0.75 G4/0.25 F4/0.5 D4/1.5 C5 C5/0.5 Eb5/0.75 C5/0.25 A4/0.5 Bb4/1.5 D5/1.5 Bb4/0.75 F4/0.25 D4/0.5 F4/0.75 Eb4/0.25 C4/0.5 Bb3/3",
+        "harmony": [
+          [
+            0.0,
+            6,
+            10,
+            [
+              10,
+              5,
+              2
+            ]
+          ],
+          [
+            6.0,
+            2,
+            5,
+            [
+              5,
+              0,
+              3,
+              9
+            ]
+          ],
+          [
+            8.0,
+            1,
+            5,
+            [
+              5,
+              0,
+              9
+            ]
+          ],
+          [
+            9.0,
+            3,
+            10,
+            [
+              10,
+              2,
+              5
+            ]
+          ],
+          [
+            12.0,
+            3,
+            3,
+            [
+              3,
+              7,
+              10
+            ]
+          ],
+          [
+            15.0,
+            3,
+            10,
+            [
+              10,
+              5,
+              2
+            ]
+          ],
+          [
+            18.0,
+            3,
+            3,
+            [
+              3,
+              7,
+              10
+            ]
+          ],
+          [
+            21.0,
+            3,
+            10,
+            [
+              10,
+              2,
+              5
+            ]
+          ],
+          [
+            24.0,
+            3,
+            5,
+            [
+              5,
+              0,
+              3,
+              9
+            ]
+          ],
+          [
+            27.0,
+            3,
+            10,
+            [
+              10,
+              2,
+              5
+            ]
+          ],
+          [
+            30.0,
+            2,
+            5,
+            [
+              5,
+              10,
+              2
+            ]
+          ],
+          [
+            32.0,
+            1,
+            5,
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            33.0,
+            3,
+            10,
+            [
+              10,
+              2
+            ]
+          ]
+        ],
+        "repeatMax": 2
+      }
+    },
+    "journeys": {
+      "1": {
+        "title": "Alegrai-vos sempre",
+        "goal": "Toque cada nota quando ela chegar à linha dourada."
+      },
+      "2": {
+        "title": "Servi o Senhor com alegria",
+        "goal": "Segure as notas longas até o fim delas."
+      },
+      "3": {
+        "title": "Os presos escutavam",
+        "goal": "Cante em dueto com Silas: duas notas juntas, dois dedos."
+      },
+      "4": {
+        "title": "Sem murmurações",
+        "goal": "Não toque as notas escuras de murmuração."
+      },
+      "5": {
+        "title": "Nas privações e na abundância",
+        "goal": "Notas lentas e notas rápidas: siga o ritmo."
+      },
+      "6": {
+        "title": "O terremoto",
+        "goal": "Tudo junto: encha o Louvor e cante até o terremoto."
+      }
+    },
+    "verses": {
+      "opening": {
+        "ref": "Fl 4:4",
+        "text": "Alegrai-vos incessantemente no Senhor; outra vez digo, alegrai-vos."
+      },
+      "prison": {
+        "ref": "At 16:25",
+        "text": "Pela meia-noite, Paulo e Silas oravam, cantando louvores a Deus, e os que estavam na prisão ouviam-nos."
+      },
+      "psalm": {
+        "ref": "Sl 99(100):2",
+        "text": "Servi o Senhor com alegria, vinde à sua presença com alvoroço."
+      },
+      "murmur": {
+        "ref": "Fl 2:14",
+        "text": "Fazei, pois, todas as coisas sem murmuração nem contestações."
+      },
+      "abundance": {
+        "ref": "Fl 4:12",
+        "text": "Sei viver nas privações, sei também viver na abundância."
+      },
+      "quake": {
+        "ref": "At 16:26",
+        "text": "Subitamente, sentiu-se um terramoto tão grande que se moveram os fundamentos do cárcere. Abriram-se logo todas as portas, e quebraram-se as cadeias de todos."
+      }
+    },
+    "_resultVersesComment": "Versículo da tela final, sorteado (Matos Soares; o polonês da Gdańska está em locale-pl.json).",
+    "resultVerses": [
+      {
+        "ref": "Fl 4:4",
+        "text": "Alegrai-vos incessantemente no Senhor; outra vez digo, alegrai-vos."
+      },
+      {
+        "ref": "Fl 4:13",
+        "text": "Tudo posso naquele que me conforta."
+      },
+      {
+        "ref": "Fl 4:7",
+        "text": "E a paz de Deus, que está acima de todo o entendimento, guarde os vossos corações e os vossos espíritos em Jesus Cristo."
+      },
+      {
+        "ref": "Fl 2:18",
+        "text": "E vós também alegrai-vos e congratulai-vos comigo."
+      },
+      {
+        "ref": "Fl 1:6",
+        "text": "Aquele, que começou em vós a boa obra, a completará até ao dia (da vinda) de Jesus Cristo."
+      },
+      {
+        "ref": "Fl 4:19",
+        "text": "O meu Deus, pois, cumpra todos os vossos desejos, conforme as suas riquezas, com glória, em Cristo Jesus."
+      },
+      {
+        "ref": "Fl 4:11",
+        "text": "Aprendi a contentar-me com o que tenho."
+      },
+      {
+        "ref": "Fl 3:1",
+        "text": "Quanto ao mais, meus irmãos, alegrai-vos no Senhor."
+      },
+      {
+        "ref": "At 16:25",
+        "text": "Pela meia-noite, Paulo e Silas oravam, cantando louvores a Deus, e os que estavam na prisão ouviam-nos."
+      },
+      {
+        "ref": "Sl 99(100):2",
+        "text": "Servi o Senhor com alegria, vinde à sua presença com alvoroço."
+      }
+    ],
+    "lessons": {
+      "duetsMin": 3,
+      "comboMin": 30,
+      "order": [
+        "silence",
+        "short",
+        "murmured",
+        "full",
+        "noMurmur",
+        "duets",
+        "combo",
+        "won"
+      ],
+      "text": {
+        "silence": "O canto se calou. Paulo escreveu da prisão e mesmo assim: “Alegrai-vos incessantemente no Senhor” (Fl 4:4).",
+        "short": "A música acabou antes de o Louvor encher. Paulo e Silas cantaram em plena meia-noite (At 16:25).",
+        "murmured": "Você tocou notas de murmuração: “Fazei, pois, todas as coisas sem murmuração nem contestações” (Fl 2:14).",
+        "noMurmur": "Nenhuma murmuração tocada: “Fazei, pois, todas as coisas sem murmuração nem contestações” (Fl 2:14).",
+        "full": "Nenhum erro do começo ao fim: “Tudo posso naquele que me conforta” (Fl 4:13).",
+        "duets": "{n} duetos com Silas, e os prisioneiros os escutavam (At 16:25).",
+        "combo": "Uma sequência de {n} notas: “prossigo para a meta, para o prêmio da celeste vocação” (Fl 3:14).",
+        "won": "O louvor abalou os fundamentos do cárcere e as portas se abriram (At 16:26).",
+        "fallback": "“Alegrai-vos incessantemente no Senhor; outra vez digo, alegrai-vos.” (Fl 4:4)"
+      }
+    },
+    "texts": {
+      "wonTitle": "🔓 As portas se abriram!",
+      "lostTitle": "💪 Quase lá!",
+      "lostHint": "Encha o Louvor até o fim da música para passar para a próxima jornada.",
+      "wonBanner": "Terremoto! As portas se abriram!",
+      "lostBanner": "O canto se calou…",
+      "shortBanner": "O Louvor não encheu…"
+    },
+    "_seasonsComment": "Temporadas: entre from e to (MM-DD; pode virar o ano), da 7ª jornada em diante, a cada `every` jornadas toca uma música da temporada (na ordem de `songs`); as jornadas 1-6 não mudam. Para trocar as músicas de uma temporada, edite `songs` (ids de `songs` acima, marcados com \"season\"); para uma temporada nova, acrescente um item. Músicas novas: tools/midi-to-song.py (MIDI), tools/mxl-to-song.py (MusicXML) ou tools/gabc-to-song.cjs (gregoriano).",
+    "seasons": [
+      {
+        "id": "natal",
+        "name": "Natal",
+        "icon": "🎄",
+        "from": "12-01",
+        "to": "01-06",
+        "every": 3,
+        "songs": [
+          "adeste",
+          "noitefeliz"
+        ]
+      }
+    ]
   }
 }

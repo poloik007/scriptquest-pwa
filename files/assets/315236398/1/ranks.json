@@ -1,11 +1,20 @@
 {
-  "_comment": "Classes do jogador. basis = 'level' (hoje) ou 'trophies' (quando o ranking ficar competitivo).",
+  "_comment": "Níveis do jogador = as 7 virtudes, na ordem de aquisição de baixo para cima (Samia/Italo Marsili: começar pela temperança, a mais simples), com a caridade por último (1Cor 13,13). basis = 'level' (hoje) ou 'trophies'. image = brasão (art-src/meshy-home/icons/virtude-<id>.webp, tools/build-virtue-badges.cjs); icon = emoji de reserva.",
   "basis": "level",
   "tiers": [
-    { "id": "bronze",   "name": "Bronze",   "min": 1,  "color": "#c98a4b", "icon": "🥉" },
-    { "id": "prata",    "name": "Prata",    "min": 5,  "color": "#c0c7d1", "icon": "🥈" },
-    { "id": "ouro",     "name": "Ouro",     "min": 10, "color": "#f2c230", "icon": "🥇" },
-    { "id": "platina",  "name": "Platina",  "min": 15, "color": "#7fd3c7", "icon": "💠" },
-    { "id": "diamante", "name": "Diamante", "min": 20, "color": "#7ab8ff", "icon": "💎" }
+    { "id": "temperanca", "name": "Temperança", "min": 1, "color": "#3fb6a8", "icon": "🏺", "image": "virtude-temperanca.webp",
+      "desc": "Domina os desejos e usa bem as coisas boas." },
+    { "id": "fortaleza", "name": "Fortaleza", "min": 4, "color": "#e0574f", "icon": "🏛️", "image": "virtude-fortaleza.webp",
+      "desc": "Firmeza para fazer o bem mesmo quando é difícil." },
+    { "id": "prudencia", "name": "Prudência", "min": 8, "color": "#5cc46a", "icon": "🪔", "image": "virtude-prudencia.webp",
+      "desc": "Enxergar o bem em cada situação e escolher o caminho certo." },
+    { "id": "justica", "name": "Justiça", "min": 12, "color": "#5b8cff", "icon": "⚖️", "image": "virtude-justica.webp",
+      "desc": "Dar a Deus e ao próximo o que lhes é devido." },
+    { "id": "fe", "name": "Fé", "min": 17, "color": "#f2d16b", "icon": "✝️", "image": "virtude-fe.webp",
+      "desc": "Crer em Deus e em tudo o que Ele revelou." },
+    { "id": "esperanca", "name": "Esperança", "min": 23, "color": "#7fc8ff", "icon": "⚓", "image": "virtude-esperanca.webp",
+      "desc": "Confiar nas promessas de Deus e desejar o Céu." },
+    { "id": "caridade", "name": "Caridade", "min": 30, "color": "#ff5a6e", "icon": "❤️‍🔥", "image": "virtude-caridade.webp",
+      "desc": "Amar a Deus sobre todas as coisas e ao próximo como a si mesmo. A maior de todas." }
   ]
 }

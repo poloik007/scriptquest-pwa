@@ -217,6 +217,134 @@
       "color": "#8a6a3a",
       "icon": "📜",
       "image": "avatar-pergaminho.webp"
+    },
+    {
+      "id": "skin_natal_saintpaul",
+      "slot": "skin",
+      "hero": "saintpaul",
+      "name": "São Paulo de Natal",
+      "rarity": "epic",
+      "price": 800,
+      "giftable": false,
+      "color": "#b8323a",
+      "tint": null,
+      "season": "natal",
+      "model": "SaintPaulNatal.glb",
+      "material": "saintpaulnatal_material",
+      "animPrefix": [
+        "SaintPaulNatal_",
+        "SaintPaul_"
+      ],
+      "avatar": "av_natal_saintpaul"
+    },
+    {
+      "id": "av_natal_saintpaul",
+      "slot": "avatar",
+      "unlock": "skin",
+      "skin": "skin_natal_saintpaul",
+      "name": "São Paulo de Natal",
+      "rarity": "epic",
+      "price": 0,
+      "giftable": false,
+      "color": "#b8323a",
+      "icon": "🎄",
+      "image": "avatar-natal-saintpaul.webp"
+    },
+    {
+      "id": "skin_natal_barnabas",
+      "slot": "skin",
+      "hero": "barnabas",
+      "name": "Barnabé de Natal",
+      "rarity": "epic",
+      "price": 800,
+      "giftable": false,
+      "color": "#1f7a46",
+      "tint": null,
+      "season": "natal",
+      "model": "BarnabasNatal.glb",
+      "material": "barnabasnatal_material",
+      "animPrefix": [
+        "BarnabasNatal_",
+        "Barnabas_"
+      ],
+      "avatar": "av_natal_barnabas"
+    },
+    {
+      "id": "av_natal_barnabas",
+      "slot": "avatar",
+      "unlock": "skin",
+      "skin": "skin_natal_barnabas",
+      "name": "Barnabé de Natal",
+      "rarity": "epic",
+      "price": 0,
+      "giftable": false,
+      "color": "#1f7a46",
+      "icon": "🎄",
+      "image": "avatar-natal-barnabas.webp"
+    },
+    {
+      "id": "skin_natal_timothy",
+      "slot": "skin",
+      "hero": "timothy",
+      "name": "Timóteo de Natal",
+      "rarity": "epic",
+      "price": 800,
+      "giftable": false,
+      "color": "#b8323a",
+      "tint": null,
+      "season": "natal",
+      "model": "TimothyNatal.glb",
+      "material": "timothynatal_material",
+      "animPrefix": [
+        "TimothyNatal_",
+        "Timothy_"
+      ],
+      "avatar": "av_natal_timothy"
+    },
+    {
+      "id": "av_natal_timothy",
+      "slot": "avatar",
+      "unlock": "skin",
+      "skin": "skin_natal_timothy",
+      "name": "Timóteo de Natal",
+      "rarity": "epic",
+      "price": 0,
+      "giftable": false,
+      "color": "#b8323a",
+      "icon": "🎄",
+      "image": "avatar-natal-timothy.webp"
+    },
+    {
+      "id": "skin_natal_priscilla",
+      "slot": "skin",
+      "hero": "priscilla",
+      "name": "Priscila de Natal",
+      "rarity": "epic",
+      "price": 800,
+      "giftable": false,
+      "color": "#1f7a46",
+      "tint": null,
+      "season": "natal",
+      "model": "PriscillaNatal.glb",
+      "material": "priscillanatal_material",
+      "animPrefix": [
+        "PriscillaNatal_",
+        "Priscilla_"
+      ],
+      "avatar": "av_natal_priscilla"
+    },
+    {
+      "id": "av_natal_priscilla",
+      "slot": "avatar",
+      "unlock": "skin",
+      "skin": "skin_natal_priscilla",
+      "name": "Priscila de Natal",
+      "rarity": "epic",
+      "price": 0,
+      "giftable": false,
+      "color": "#1f7a46",
+      "icon": "🎄",
+      "image": "avatar-natal-priscilla.webp"
     }
   ],
   "shopExtras": [
@@ -239,5 +367,5 @@
       }
     }
   ],
-  "_comment": "Skins tingem o personagem (tint = cor multiplicada sobre a textura; null = cor original). Avatares (slot avatar) são a foto do perfil: unlock free = todos têm; gift = só saem nos presentes da trilha (giftable); shop = à venda na Loja por 'price' moedas. 'image' é a textura (tag ui-icon); sem ela, usa o emoji 'icon'."
+  "_comment": "Skins tingem o personagem (tint = cor multiplicada sobre a textura; null = cor original). Avatares (slot avatar) são a foto do perfil: unlock free = todos têm; gift = só saem nos presentes da trilha (giftable); shop = à venda na Loja por 'price' moedas. 'image' é a textura (tag ui-icon); sem ela, usa o emoji 'icon'. Skins de herói (campo hero): modelo próprio só daquele herói (model/material/animPrefix, tools/build-meshy-hero.py), equipadas por herói em inventory.equipped.heroSkins; ganham o avatar de \"avatar\" (unlock \"skin\": vale enquanto a skin for sua). season = temporada (informativo)."
 }

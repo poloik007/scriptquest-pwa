@@ -6698,5 +6698,950 @@
         ]
       }
     ]
+  },
+  "tessalonica-run": {
+    "name": "Tessalônica: Vigiai!",
+    "icon": "🪔",
+    "city": "tessalonica",
+    "screen": "tessalonica",
+    "description": "Corra de noite com a lamparina acesa, fugindo da turba de Tessalônica até o amanhecer.",
+    "hint": "Deslize para os lados para trocar de faixa e para cima para pular.",
+    "_comment": "Corrida sem fim de 3 faixas (scripts/core/tessalonica-run.js + scripts/ui/tessalonica.js). speed (unidades/s), length (unidades até o amanhecer), rowTime (s entre fileiras de obstáculos), density (chance de fileira com obstáculo), single (chance de bloquear só 1 faixa), carts/rocks (tipos ligados), rumors (chance de um bloqueio ser placa de boato), oil (chance de jarro), sleepers (chance de dorminhoco), oilStart/oilDrain (por s)/oilGain/hitOil/rumorOil/wakeOil, lowOil (aviso), mob = turba { start: distância, hit: quanto chega a cada batida, recover: por s, near: aviso }, storm/stormMul (tempestade gasta mais óleo), jumpTime (s no ar), invuln (s sem colisão depois de bater), reachGrace (bônus de área que pega a faixa vizinha). byBox = jornadas 1 a 6; beyond = da 7ª em diante (grow = [por jornada, teto]).",
+    "defaults": {
+      "speed": 8.5,
+      "length": 480,
+      "jumpTime": 0.7,
+      "minGap": 7,
+      "rowTime": 1.05,
+      "startClear": 28,
+      "endClear": 14,
+      "density": 0.5,
+      "single": 0.5,
+      "carts": true,
+      "rocks": false,
+      "rumors": 0,
+      "oil": 0.32,
+      "sleepers": 0,
+      "oilStart": 80,
+      "oilDrain": 3.2,
+      "oilGain": 14,
+      "hitOil": 15,
+      "rumorOil": 10,
+      "rumorDark": 1.6,
+      "wakeOil": 4,
+      "wakeLead": 10,
+      "lowOil": 25,
+      "continueOil": 60,
+      "invuln": 1.0,
+      "hitWindow": 0.5,
+      "reachGrace": 1.3,
+      "mob": null,
+      "storm": false,
+      "stormMul": 1.22,
+      "ramp": [0.82, 1.22],
+      "slowHit": 0.45,
+      "slowMud": 0.45,
+      "slowRecover": 0.3,
+      "slowPull": 2.0,
+      "mud": 0,
+      "idlers": 0,
+      "score": {
+        "dodge": 10,
+        "jumpOver": 20,
+        "oil": 25,
+        "wake": 60,
+        "dawn": 500,
+        "noHit": 800,
+        "perOil": 5
+      },
+      "stars": [
+        0.5,
+        0.7
+      ]
+    },
+    "byBox": {
+      "1": {
+        "speed": 7.5,
+        "length": 380,
+        "density": 0.4,
+        "oil": 0.4,
+        "oilDrain": 2.6,
+        "stars": [
+          0.45,
+          0.65
+        ]
+      },
+      "2": {
+        "speed": 8,
+        "length": 440,
+        "rocks": true,
+        "density": 0.48
+      },
+      "3": {
+        "mud": 0.14,
+        "speed": 8.5,
+        "length": 480,
+        "rocks": true,
+        "density": 0.5,
+        "mob": {
+          "start": 12,
+          "hit": 5.5,
+          "recover": 0.28,
+          "near": 6
+        }
+      },
+      "4": {
+        "mud": 0.12,
+        "speed": 8.8,
+        "length": 500,
+        "rocks": true,
+        "density": 0.52,
+        "sleepers": 0.25,
+        "mob": {
+          "start": 12,
+          "hit": 5.5,
+          "recover": 0.28,
+          "near": 6
+        }
+      },
+      "5": {
+        "mud": 0.1,
+        "speed": 9.2,
+        "length": 520,
+        "rocks": true,
+        "density": 0.55,
+        "sleepers": 0.15,
+        "rumors": 0.22,
+        "mob": {
+          "start": 12,
+          "hit": 5.5,
+          "recover": 0.28,
+          "near": 6
+        }
+      },
+      "6": {
+        "mud": 0.1,
+        "idlers": 0.2,
+        "speed": 9.8,
+        "length": 600,
+        "rocks": true,
+        "density": 0.58,
+        "sleepers": 0.15,
+        "rumors": 0.15,
+        "storm": true,
+        "mob": {
+          "start": 12,
+          "hit": 5.5,
+          "recover": 0.28,
+          "near": 6
+        }
+      }
+    },
+    "beyond": {
+      "title": "Até o amanhecer",
+      "goal": "Corra até o amanhecer: cada vez mais rápido.",
+      "base": {
+        "rocks": true,
+        "mud": 0.1,
+        "idlers": 0.16,
+        "sleepers": 0.18,
+        "rumors": 0.15,
+        "storm": false,
+        "mob": {
+          "start": 12,
+          "hit": 5.5,
+          "recover": 0.28,
+          "near": 6
+        }
+      },
+      "grow": {
+        "speed": [
+          0.15,
+          3.5
+        ],
+        "length": [
+          12,
+          240
+        ],
+        "density": [
+          0.01,
+          0.22
+        ],
+        "oilDrain": [
+          0.02,
+          0.35
+        ],
+        "stars": [
+          0.002,
+          0.06
+        ]
+      },
+      "maxDensity": 0.82
+    },
+    "heroBonus": {
+      "revive": 1,
+      "drainMul": 0.85,
+      "grace": 1.35,
+      "lossMul": 0.6,
+      "mobExtra": 3,
+      "firstMistakeShield": 1,
+      "texts": {
+        "revive": "Uma vez por partida, quando a lamparina apaga ou a turba alcança, você continua correndo.",
+        "firstMistakeShield": "O primeiro tropeço não conta.",
+        "timeMul": "A lamparina gasta 15% menos óleo.",
+        "timingWindowMul": "Pega óleo e acorda os irmãos também na faixa ao lado.",
+        "lives": "Os tropeços custam menos e a turba começa mais longe."
+      }
+    },
+    "journeys": {
+      "1": {
+        "title": "Filhos da luz",
+        "goal": "Corra até o amanhecer: troque de faixa para desviar das carroças e pegue óleo para a lamparina."
+      },
+      "2": {
+        "title": "Vigiai",
+        "goal": "Deslize o dedo para cima para pular as pedras."
+      },
+      "3": {
+        "title": "A turba de Tessalônica",
+        "goal": "Não tropece: cada batida deixa a turba mais perto."
+      },
+      "4": {
+        "title": "Não durmamos",
+        "goal": "Passe pela beira da estrada para acordar os irmãos que dormem."
+      },
+      "5": {
+        "title": "Não vos perturbeis",
+        "goal": "Desvie das placas de boato: elas apagam a lamparina."
+      },
+      "6": {
+        "title": "Até Bereia",
+        "goal": "Tempestade: a lamparina gasta mais óleo. Tudo junto até o amanhecer!"
+      }
+    },
+    "verses": {
+      "opening": {
+        "ref": "At 17:10",
+        "text": "Os irmãos, logo que chegou a noite, enviaram Paulo e Silas para Bereia."
+      },
+      "light": {
+        "ref": "1 Ts 5:5",
+        "text": "Todos sois filhos da luz e filhos do dia."
+      },
+      "watch": {
+        "ref": "1 Ts 5:6",
+        "text": "Não durmamos, pois, como os outros, mas vigiemos e sejamos sóbrios."
+      },
+      "mob": {
+        "ref": "At 17:5",
+        "text": "Provocaram motins, puseram a cidade em tumulto."
+      },
+      "thief": {
+        "ref": "1 Ts 5:2",
+        "text": "O dia do Senhor virá como um ladrão durante a noite."
+      },
+      "rumor": {
+        "ref": "2 Ts 2:2",
+        "text": "Que não deixeis facilmente perturbar o vosso espírito nem alarmar por qualquer pretensa revelação, ou palavra."
+      },
+      "storm": {
+        "ref": "2 Ts 3:13",
+        "text": "E vós, irmãos, não vos canseis nunca de fazer bem."
+      },
+      "run": {
+        "ref": "1 Co 9:24",
+        "text": "Correi, pois, de tal maneira que o alcanceis."
+      },
+      "mud": {
+        "ref": "Hb 12:1",
+        "text": "Deixando todo o peso que nos detém e o pecado que nos envolve, corramos com paciência na carreira que nos é proposta."
+      },
+      "idlers": {
+        "ref": "2 Ts 3:11",
+        "text": "Ouvimos dizer que alguns entre vós são preguiçosos, nada fazendo, mas ocupando-se em coisas vãs."
+      }
+    },
+    "_resultVersesComment": "Versículo da tela final: sorteado desta lista (Matos Soares; o polonês vem da Biblia Gdańska em locale-pl.json).",
+    "resultVerses": [
+      {
+        "ref": "1 Ts 5:6",
+        "text": "Não durmamos, pois, como os outros, mas vigiemos e sejamos sóbrios."
+      },
+      {
+        "ref": "1 Ts 5:5",
+        "text": "Todos sois filhos da luz e filhos do dia."
+      },
+      {
+        "ref": "1 Ts 5:16-17",
+        "text": "Estai sempre alegres; orai sem cessar."
+      },
+      {
+        "ref": "1 Ts 5:18",
+        "text": "Por tudo dai graças (a Deus), porque esta é a vontade de Deus, em Jesus Cristo, em relação a todos vós."
+      },
+      {
+        "ref": "1 Ts 5:24",
+        "text": "Fiel é aquele que vos chamou, o qual fará isso."
+      },
+      {
+        "ref": "1 Ts 4:18",
+        "text": "Portanto, consolai-vos uns aos outros com estas palavras."
+      },
+      {
+        "ref": "2 Ts 2:15",
+        "text": "Permanecei, pois, constantes, irmãos, e conservai as tradições, que aprendestes."
+      },
+      {
+        "ref": "2 Ts 3:3",
+        "text": "Mas Deus é fiel: ele vos confirmará e guardará do (espírito) maligno."
+      },
+      {
+        "ref": "2 Ts 3:13",
+        "text": "E vós, irmãos, não vos canseis nunca de fazer bem."
+      },
+      {
+        "ref": "2 Ts 3:16",
+        "text": "O mesmo Senhor de paz vos dê a paz, sempre e por todas as formas."
+      }
+    ],
+    "lessons": {
+      "wokeMin": 3,
+      "oilMin": 8,
+      "order": [
+        "dark",
+        "caught",
+        "rumor",
+        "idlers",
+        "mud",
+        "noHit",
+        "woke",
+        "oil",
+        "won"
+      ],
+      "text": {
+        "dark": "A lamparina apagou. “Vós, irmãos, não estais nas trevas” (1 Ts 5:4): na próxima, pegue mais óleo.",
+        "caught": "A turba alcançou você, como em Tessalônica (At 17:5). De noite, os irmãos enviaram Paulo e Silas para Bereia (At 17:10).",
+        "rumor": "Você bateu numa placa de boato: “não deixeis facilmente perturbar o vosso espírito” (2 Ts 2:2).",
+        "idlers": "Você esbarrou nos ociosos: “alguns entre vós são preguiçosos, nada fazendo” (2 Ts 3:11). E vós, “não vos canseis nunca de fazer bem” (2 Ts 3:13).",
+        "mud": "A lama atrasou você: “deixando todo o peso que nos detém… corramos com paciência” (Hb 12:1).",
+        "noHit": "Nenhum tropeço até o amanhecer: “Fiel é aquele que vos chamou” (1 Ts 5:24).",
+        "woke": "{n} irmãos acordados: “Não durmamos, pois, como os outros, mas vigiemos” (1 Ts 5:6).",
+        "oil": "{n} jarros de óleo: a lamparina não apagou, porque “todos sois filhos da luz e filhos do dia” (1 Ts 5:5).",
+        "won": "Chegou ao amanhecer sem ser surpreendido, como por um ladrão de noite (1 Ts 5:4).",
+        "fallback": "“Estai sempre alegres; orai sem cessar” (1 Ts 5:16-17)."
+      }
+    },
+    "texts": {
+      "wonTitle": "🌅 Amanheceu!",
+      "lostTitle": "💪 Quase lá!",
+      "lostHint": "Chegue ao amanhecer para passar para a próxima jornada.",
+      "wonBanner": "Amanheceu! Bereia à vista!",
+      "darkBanner": "A lamparina apagou…",
+      "caughtBanner": "A turba alcançou você…",
+      "rumorSign": "O Dia já chegou!",
+      "_rumorSignsComment": "Textos das placas de boato (2 Ts 2:2): cada placa sorteia um (item.v).",
+      "rumorSigns": ["O Dia já chegou!", "O fim está próximo!", "Cristo já voltou!", "Parem de trabalhar!", "Carta de Paulo: é hoje!", "Já é tarde demais!"]
+    },
+    "_heroLinesComment": "Falas do herói durante a corrida, além das gerais (CHAT em scripts/ui/tessalonica.js). Com ref = trecho literal (Matos Soares; polonês da Gdańska em locale-pl.json); sem ref = fala inspirada.",
+    "heroLines": {
+      "saintpaul": [
+        { "text": "Tudo posso naquele que me conforta.", "ref": "Fl 4:13" },
+        { "text": "Se Deus é por nós, quem será contra nós?", "ref": "Rm 8:31" },
+        { "text": "Vigiai, permanecei firmes na fé!", "ref": "1 Co 16:13" },
+        { "text": "…para mim o viver é Cristo.", "ref": "Fl 1:21" },
+        { "text": "Combati, até ao fim, o bom combate…", "ref": "2 Tm 4:7" }
+      ],
+      "barnabas": [
+        { "text": "…é por muitas tribulações que devemos entrar no reino de Deus.", "ref": "At 14:22" },
+        { "text": "Nós também somos homens de natureza igual à vossa!", "ref": "At 14:15" },
+        { "text": "Coragem, irmão! Perseverai fiéis ao Senhor!" }
+      ],
+      "timothy": [
+        { "text": "Combate o bom combate da fé!", "ref": "1 Tm 6:12" },
+        { "text": "Suporta os trabalhos como um bom soldado de Jesus Cristo!", "ref": "2 Tm 2:3" },
+        { "text": "Paulo me ensinou a não ter medo!" }
+      ],
+      "priscilla": [
+        { "text": "Examinai tudo e abraçai o que for bom!", "ref": "1 Ts 5:21" },
+        { "text": "Vem, te explico melhor o caminho do Senhor!" },
+        { "text": "Nossa casa está aberta para os irmãos!" }
+      ],
+      "luke": [
+        { "text": "Estejam cingidos os vossos rins, e acesas as vossas lâmpadas.", "ref": "Lc 12:35" },
+        { "text": "Vigiai, pois, orando sem cessar!", "ref": "Lc 21:36" },
+        { "text": "Não temais, porque eis que vos anuncio uma boa nova!", "ref": "Lc 2:10" }
+      ]
+    }
+  },
+  "galacia-slide": {
+    "name": "Galácia: Livres!",
+    "icon": "⛓️",
+    "city": "galacia",
+    "screen": "galacia",
+    "description": "Deslize os blocos da cela para abrir o caminho até a porta e soltar os irmãos das correntes da lei.",
+    "hint": "Arraste os blocos: os deitados andam para os lados; os em pé, para cima e para baixo.",
+    "_comment": "Quebra-cabeça de deslizar (scripts/core/galacia-slide.js + scripts/ui/galacia.js). cells = celas por partida; bucket = balde do banco; opt = faixa da solução mínima das celas sorteadas; slack = passos de folga por cela (total = soma das soluções + slack × celas); hints = dicas; lowSteps = aviso; continueSteps = passos da nova tentativa; spyEvery = o falso irmão anda a cada N jogadas. score: cell (cela solta), perfect (cela no mínimo de passos), perStep (passo que sobrou). byBox = jornadas 1 a 6; beyond = da 7ª em diante (grow = [por jornada, teto]). bank = gerado por tools/build-galacia-bank.cjs (código de 36 letras | solução mínima).",
+    "defaults": {
+      "cells": 3,
+      "bucket": "easy",
+      "opt": [
+        3,
+        7
+      ],
+      "slack": 9,
+      "hints": 1,
+      "lowSteps": 5,
+      "continueSteps": 15,
+      "spyEvery": 3,
+      "score": {
+        "cell": 300,
+        "perfect": 200,
+        "perStep": 15
+      },
+      "stars": [
+        0.6,
+        0.8
+      ]
+    },
+    "byBox": {
+      "1": {
+        "cells": 2,
+        "bucket": "easy",
+        "opt": [
+          3,
+          6
+        ],
+        "slack": 10,
+        "hints": 2,
+        "stars": [
+          0.55,
+          0.75
+        ]
+      },
+      "2": {
+        "cells": 3,
+        "bucket": "long",
+        "opt": [
+          6,
+          10
+        ],
+        "slack": 9
+      },
+      "3": {
+        "cells": 3,
+        "bucket": "chains",
+        "opt": [
+          6,
+          11
+        ],
+        "slack": 8
+      },
+      "4": {
+        "cells": 3,
+        "bucket": "heavy",
+        "opt": [
+          7,
+          12
+        ],
+        "slack": 8
+      },
+      "5": {
+        "cells": 3,
+        "bucket": "spy",
+        "opt": [
+          6,
+          12
+        ],
+        "slack": 8
+      },
+      "6": {
+        "cells": 4,
+        "bucket": "mix",
+        "opt": [
+          12,
+          16
+        ],
+        "slack": 7
+      }
+    },
+    "beyond": {
+      "title": "Livres!",
+      "goal": "Solte os irmãos: celas cada vez mais difíceis.",
+      "base": {
+        "cells": 4,
+        "bucket": "mix",
+        "opt": [
+          12,
+          16
+        ],
+        "slack": 7,
+        "hints": 1
+      },
+      "grow": {
+        "opt": [
+          0.25,
+          12
+        ],
+        "slack": [
+          0.1,
+          3
+        ],
+        "stars": [
+          0.01,
+          0.1
+        ]
+      },
+      "minSlack": 4
+    },
+    "heroBonus": {
+      "revive": 1,
+      "stepsMul": 1.15,
+      "stepsPerCell": 3,
+      "freeUndos": 3,
+      "hints": 2,
+      "texts": {
+        "revive": "Uma vez por partida, quando os passos acabam, você ganha mais passos e continua.",
+        "firstMistakeShield": "Os 3 primeiros “desfazer” devolvem o passo.",
+        "timeMul": "15% a mais de passos.",
+        "timingWindowMul": "Mais 2 dicas por partida.",
+        "lives": "Mais 3 passos por cela."
+      }
+    },
+    "journeys": {
+      "1": {
+        "title": "Cristo nos libertou",
+        "goal": "Arraste os blocos para abrir o caminho e leve o irmão até a porta."
+      },
+      "2": {
+        "title": "O pedagogo",
+        "goal": "Blocos longos: pense antes de mexer. Solte 3 irmãos."
+      },
+      "3": {
+        "title": "Não volteis ao jugo",
+        "goal": "As correntes presas não se movem: dê a volta nelas."
+      },
+      "4": {
+        "title": "Levai os fardos",
+        "goal": "As pedras pesadas andam só uma casa por jogada."
+      },
+      "5": {
+        "title": "Falsos irmãos",
+        "goal": "O falso irmão anda sozinho a cada 3 jogadas, indo e voltando."
+      },
+      "6": {
+        "title": "Livres de verdade",
+        "goal": "Tudo junto: solte 4 irmãos."
+      }
+    },
+    "verses": {
+      "opening": {
+        "ref": "Gl 5:1",
+        "text": "Foi para gozarmos desta liberdade que Cristo nos libertou."
+      },
+      "yoke": {
+        "ref": "Gl 5:1",
+        "text": "Permanecei firmes e não vos deixeis prender de novo ao jugo da escravidão."
+      },
+      "long": {
+        "ref": "Gl 3:24",
+        "text": "A lei, pois, foi o nosso pedagogo, para nos conduzir a Cristo, a fim de sermos justificados pela fé."
+      },
+      "heavy": {
+        "ref": "Gl 6:2",
+        "text": "Levai os fardos uns dos outros: desta maneira, cumprireis a lei de Cristo."
+      },
+      "spy": {
+        "ref": "Gl 2:4",
+        "text": "…por causa dos falsos irmãos, que se intrometeram a espiar a liberdade, que temos em Jesus Cristo."
+      },
+      "son": {
+        "ref": "Gl 4:7",
+        "text": "Portanto já não és servo, mas filho; e, se és filho, também és herdeiro de Deus."
+      }
+    },
+    "_headerVerses": "versículos curtos da carta, um sorteado por partida, embaixo do título",
+    "headerVerses": [
+      {
+        "ref": "Gl 5:1",
+        "text": "Foi para gozarmos desta liberdade que Cristo nos libertou."
+      },
+      {
+        "ref": "Gl 4:7",
+        "text": "Portanto já não és servo, mas filho."
+      },
+      {
+        "ref": "Gl 5:13",
+        "text": "Vós, irmãos, fostes chamados à liberdade."
+      },
+      {
+        "ref": "Gl 5:25",
+        "text": "Se vivemos pelo Espírito, conduzamo-nos também pelo Espírito."
+      },
+      {
+        "ref": "Gl 3:28",
+        "text": "Todos vós sois um só em Jesus Cristo."
+      }
+    ],
+    "_resultVersesComment": "Versículo da tela final, sorteado (Matos Soares; o polonês vem da Biblia Gdańska em locale-pl.json).",
+    "resultVerses": [
+      {
+        "ref": "Gl 5:1",
+        "text": "Foi para gozarmos desta liberdade que Cristo nos libertou."
+      },
+      {
+        "ref": "Gl 4:7",
+        "text": "Portanto já não és servo, mas filho; e, se és filho, também és herdeiro de Deus."
+      },
+      {
+        "ref": "Gl 5:13",
+        "text": "Vós, irmãos, fostes chamados à liberdade."
+      },
+      {
+        "ref": "Gl 5:14",
+        "text": "Toda a lei se encerra nesta palavra: Amarás o teu próximo como a ti mesmo."
+      },
+      {
+        "ref": "Gl 5:22-23",
+        "text": "O fruto do Espírito é caridade, gozo, paz, longanimidade, afabilidade, bondade, fidelidade, mansidão, temperança."
+      },
+      {
+        "ref": "Gl 6:2",
+        "text": "Levai os fardos uns dos outros: desta maneira, cumprireis a lei de Cristo."
+      },
+      {
+        "ref": "Gl 6:9",
+        "text": "Não nos cansemos, pois, de fazer o bem, porque a seu tempo colheremos, não desfalecendo."
+      },
+      {
+        "ref": "Gl 2:20",
+        "text": "Já não sou eu que vivo, é Cristo que vive em mim."
+      },
+      {
+        "ref": "Gl 3:28",
+        "text": "Não há judeu, nem grego; não há servo, nem livre; não há homem, nem mulher: todos vós sois um só em Jesus Cristo."
+      },
+      {
+        "ref": "Gl 5:25",
+        "text": "Se vivemos pelo Espírito, conduzamo-nos também pelo Espírito."
+      }
+    ],
+    "lessons": {
+      "order": [
+        "lost",
+        "allPerfect",
+        "heavy",
+        "hints",
+        "undos",
+        "won"
+      ],
+      "text": {
+        "lost": "Os passos acabaram com o irmão ainda preso. “Permanecei firmes” (Gl 5:1): tente de novo, com calma.",
+        "allPerfect": "Todas as celas no mínimo de passos: “já não és servo, mas filho” (Gl 4:7).",
+        "heavy": "As pedras pesadas andam devagar: “levai os fardos uns dos outros” (Gl 6:2).",
+        "hints": "Uma dica abriu o caminho: na liberdade, “servi-vos uns aos outros pela caridade” (Gl 5:13).",
+        "undos": "Desfazer e recomeçar faz parte: “não nos cansemos, pois, de fazer o bem” (Gl 6:9).",
+        "won": "Irmãos livres! “Foi para gozarmos desta liberdade que Cristo nos libertou” (Gl 5:1).",
+        "fallback": "“Se vivemos pelo Espírito, conduzamo-nos também pelo Espírito” (Gl 5:25)."
+      }
+    },
+    "texts": {
+      "wonTitle": "🔓 Livres!",
+      "lostTitle": "💪 Quase lá!",
+      "lostHint": "Solte todos os irmãos para passar para a próxima jornada.",
+      "wonBanner": "Livres em Cristo!",
+      "lostBanner": "Os passos acabaram…"
+    },
+    "bank": {
+      "easy": [
+        "....DD.E...F.EAA.F.......GG.CCHHBBB.|3",
+        "...IID.....D..AAED..F.E.BBF...CC....|3",
+        "..CCC.....E.I.AAE.IB.FFFIB......DD..|3",
+        "..DGGF..D..F..AAEC....EC..BB....IIHH|3",
+        "..........DB..AADB....FF..GHCC..GHEE|3",
+        ".CC....BBD..AA.DG.....GFE....FE.....|3",
+        ".EE.GG........AACB....CB.........DD.|3",
+        "HH..EEDD....G.AA.BG....B.....F.CCC.F|3",
+        "...BB.HH..II..AAED....ED.....DCC....|3",
+        "...BBG.HHIIG.AAD.F..ED.F..E.........|3",
+        "....DD.....C..AA.CF...EEF..BB.......|3",
+        "...........CAA..EC...DE....DB.....B.|3",
+        "........GGFFEAAC.DEHHC.D......BB....|3",
+        ".GG.....CCD.BAAEDHB..E.HII....FF....|4",
+        "...DD..HCCC..HAAFB....FB...EE....GG.|4",
+        "EEII..DDD..FAAG.BF..G.B.............|4",
+        "...I.B.EEI.BAA.H.D.FFH.D...CC..GGG..|4",
+        "BB.CC.EE...F..AAGF....G.H..II.H..DDD|4",
+        "..DDFF.HHH...AA..EB.II.EBC...G.C...G|4",
+        "E.H...E.HCBIAA.CBIF.....F.DD......GG|4",
+        ".FF.BB....E...AAE....CH.GG.CH.....DD|4",
+        "......BBFCH.AAFCH.............DDGGEE|4",
+        "........CB.FAACB.F.....E...DDE.GG...|4",
+        "......GGG...AABF..EEBF.D..HH.D.CC...|4",
+        "........DDEFAA.BEF...B.C.....C......|4",
+        "..........FDAA.EFD...E.DCC.....BB...|4",
+        "..BB..E..DG.EAADGH..CC.HIII.........|5",
+        ".IIDDD....HH..AA.G.EE.BG..FFBC.....C|5",
+        "....CC...D..AA.DB..E..B..E..B..FFHH.|5",
+        ".........FHHGAAFC.G...C.DD.BE.II.BE.|5",
+        ".EE..C.HH..CAABD.C..BDG..FF.G.......|5",
+        "......BBB.E...AAE.CCC.E...GGFF....DD|5",
+        ".CC....GG...AAE..BD.E..BD.F..B..FHH.|5",
+        ".........DFG.AADFGIB.D..IB...HCCEE.H|6",
+        "...HII...HGFAA..GF.D.....D.CCCBB..EE|6",
+        "....BI....BI..AAHE.DD.HE...FHE.CCFGG|6",
+        "...HII...H..GAAFE.G..FE.DDD.CB....CB|6",
+        "HHEBDD..EBC.AA.BC.......FF.GG.......|6",
+        ".C.EE..C.BBBAAF.G...F.G.....D.....D.|7",
+        "..BCC.EEB..H.AAF.H.IGF...IGDDD.I....|7"
+      ],
+      "long": [
+        ".KFFF.HKJJJCH.AABCID..BCIDELB..DELGG|6",
+        ".JKKHH.J...GBJAA.GBC..EI.CDDEI..FFE.|6",
+        ".HHH..DDDGG.AA.CB...FCB...FCBE..FIIE|6",
+        "CCIIIGJ...EGJ.AAEGHL.BBBHL.FF.KK.DD.|6",
+        ".LEC.K.LECBK.AACBDHHH.BDJ.II..J...GG|6",
+        "L....CLHHGGCFAAKI.F..KI.BB.JJ..DDEEE|6",
+        "III.GGCCC.KBD.AAKBDFFHHB..LL..EEE...|7",
+        "LJJKK.LD..EE.DAACGBDF.CGB.FII.B.HH..|7",
+        ".....HFFF..H.AA..H.LLBBBCC..JJ.EEIII|7",
+        "GGGB.F...BHF.AABHFD.EEE.DIII....CC..|8",
+        "FF.ELL...EH.JAA.HDJ.II.DJ.GGGKCC...K|8",
+        "GFDDCCGF...IGFAAEIJJ.HEBL.KHEBL.K..B|8",
+        "L.GGJJL..DHE.AADHECCC.IF..BBIF...KKK|8",
+        "CKH.EECKHFG.AAHFGB.L.F.BJL..IBJDD.I.|8",
+        ".KKCII...CGB.AA.GBE.HHHBEDD.LLJJ.FFF|8",
+        ".IIICDFFJ.CDAAJ.CD...H..G..HBBG..H..|8",
+        "EFFFCCE.LLGGEAAH.KIIIH.KDDD.BB..JJ..|9",
+        ".HJJ...H.KK.AA..CB.EDFCBIEDFCBI.DFGG|9",
+        "KKKDGG.FFD.LAAJDCLIBJ.CHIB...HIEEE..|9",
+        "KKK.EE..FFF..AAIHBJL.IHBJLGGGB.DD.CC|9",
+        ".GGEEEBKKKHFBLAAHFBL.JJJ.II..CDDD..C|9",
+        ".CBBBH.C.FFH.CAAEHK.LLE.KJIDD..JIGGG|9",
+        ".DDGG..JJHHF.KAACF.K..CF.KBBB..EELLL|9",
+        ".FBJJJ.FBGGDAAB.HDLK..H.LK.EEE..CC..|9",
+        ".CCCHHLJJBBBL.AADFGG.IDFEEEIDK...I.K|9",
+        ".KKEEEGGCC.JAA.F.JIDDF.HIBBB.HILLL..|10",
+        "ICCC..IFFF.DAAJGBDELJGBHELJKBH...K.H|10",
+        "...CCC....G.AA..GEBHHHGEBFDDDEBF....|10",
+        ".H....FH..CCFAA.EDFBBBEDGLLIEDGKKIJJ|10",
+        "EEDDI...KHIBAAKHIBFJGGGBFJ.CC.F...LL|10",
+        "DDEEE.GG..FH.KAAFHLKIBBHLKIJJ....CCC|10",
+        "L.FFF.L.DDCCAA.GI..BBGIJEEEKKJ.HH...|10",
+        "F.EGG.F.EH..AA.H.DBBB..D..CLLLIIC.JJ|10",
+        "HHH..C.EGGLC.EAALCDIIIFFD..B..D..BJJ|10",
+        "EE.GGG..BBBLCAAIHLC.FIHD.KF.HD.KFJJD|11",
+        "ELLLIKE.CCIK.AABIJD..B.JD..GFFD..GHH|11",
+        "L..FFFLHHCCC.AAG..JJJG.KID.EEKID.BB.|11",
+        "LL.BDDGG.BCJEAA.CJE.IIIJE..HKK...HFF|11",
+        ".IIIBBDJJCCCDAAK.EFFFK.E.GGGLL...HH.|11",
+        ".HHGG...K.EEAAKB...CKBJLFCIIJLFC..DD|11",
+        "FFFBB...LL.G.AAEHGCD.EHGCDKKJJ...II.|11",
+        "J.DDDFJ.LLGFAAH.GF.BHCCC.B.EEE.BKK..|11",
+        "D.BBB.D..HEL.AAHEL.F..EJIFCCCJIFKKGG|12",
+        "...DDD..CB.EAACBKEJJC.K..HHH.LGG.FFL|12",
+        "FHHH..FDDEEEAA..GL.IB.GL.IBCCC.JJ.KK|12",
+        "JJJIIB.FFC.BAAGC.B..G.KK.DDEEELL.HHH|12",
+        ".F.LL.JF....J.AAEGDDIIEGKKC.EGHHCBB.|13",
+        "..IIH...KEHBAAKEHBD.GGGBDL.CCCDLJJFF|13",
+        "FDDDH.FEIIHCFEAAHC..K....BK.JJ.B.GG.|13",
+        "JJJ.I.KK.FI..AAFI.HDDCCGHBBB.GH.EE.G|13"
+      ],
+      "chains": [
+        "KKHHH...FG.xAAFG...BBBEJ..IIEJ.DD.EJ|6",
+        "DD.HHH.x..FC..AAFCx.JEEC.GJ....GBB..|6",
+        "xGG...CCCH..DAAHEFDJJHEFD..IIF..BBB.|6",
+        "H.JJJ.HxDDGIAA.CGIx..CEF...CEF..BBx.|6",
+        "JJx..GFF.xxGAA..BD.EKKBD.ECCCD..HH..|6",
+        "JKGxHxJKG.H.AAGEB..I.EBFDI.E.FD.CC.F|6",
+        "..xII...HHH.JAAFEGJ..FEGCCBF....BDDD|6",
+        ".I..x..IHCBEAAHCBE.G.DDFJG...FJG..KK|6",
+        "...DD.BBI.EKAAIFEKH.xFCJH.GFCJH.G..x|6",
+        ".x.CC.EEGB..AAGBF.JJG.F.K..H.IKDDH.I|7",
+        "GGG..x..DDD..AA.FH..JJFHBB.IEE.KKICC|7",
+        ".x.EExDDD.F.K.AAFJKCI..J.CIGGGBB..HH|7",
+        ".KIIEE.Kx.C..AA.CGBB...G..D.H...D.H.|7",
+        "..JF...DJFBB.DAAECHII.ECH.x..K....xK|7",
+        ".....F.xE..FAAE.CHxxEBCHDD.BCH...BGG|7",
+        ".H.CII.H.CGxJ.AAG.JFF.G.K.BE.xK.BEDD|7",
+        "..JEEEHHJGGB.AAFDB...FDI.C...IxC.KKx|7",
+        "x.x.GGDD..EEAA.HKC...HKC...BBFx....F|7",
+        ".BEEE.xB..CJ.KAACJHK.FFFHDDII.....GG|8",
+        ".IK.B.xIK.BD..AABDJ..CCCJHHFFG...EEG|8",
+        ".KKKBBDDDCHH.AAC..x..C.E.IIJJEGGG..x|8",
+        "GIIKK.G.x.CD..AACDx..BBDHEE.FFH...JJ|8",
+        "..EE...BBB.JAAFCIJ..FCIH..FDDHx.KK.H|8",
+        "...II.DGGGEEDAAB..FH.B..FH.xJJCCCKK.|8",
+        "x.GGEEFF..C..AA.CBKHJJCBKH.DDDKH.II.|8",
+        "DxJJ..D..BI..AABICHExxICHE.KKKFF.GG.|9",
+        ".GG..F..HHEFAAB.E...BJ.DCCBJ.DxIII.D|9",
+        "HEEFFFH.JJ.B..AADB.CC.D..xK.Dx..KIII|9",
+        "B.x.HHBFFF.CJAA.GCJDDDGC...EII...EKK|9",
+        "xBFFF.JB.EG.JAAEGI...E.IK.CCHIK.DDH.|9",
+        "FGGGJJF.BK..AABK.CDIIx.CD.EE...HH...|10",
+        ".KK.....GGHFDAAIHFD.CIHx.JC....JCBB.|10",
+        "CxxDD.CJJJ.FAA.IGF.BxIGF.BKKG..EEHH.|10",
+        "FFHHKx..BBKCAAJ..CG.JEIIGxxE..G..DDD|10",
+        "HH.BF...xBFI..AAFIJJ.KK.ECCDD.E.GGG.|10",
+        "xEE...BBJxKCAAJGKC.x.GKCFHHH..FII.DD|11",
+        "FCCC..F.BBH.AA.EHJxDDEHJ.IGG.J.I.KKK|11",
+        "x.BBB...J.CCAAJIEGFx.IEGF.KKED.....D|11",
+        ".KKKBIJJE.BIAAE...FHHGGDF.x..D.CC..D|12",
+        "..EExG....IGAA..IGHCC.FFHJJDBB..xDKK|12",
+        "K.IIGGKFFFHHAABD.JCCBDxJ...D.x..EE..|12",
+        "....HH.FFF.EAADGBE.JDGBE.JDIx.CCCI..|12",
+        "JCBBEEJCxI..JAAI.G.FDD.G.FKKH.....H.|13",
+        "xFFF...II.JDAA.GJDHE.GJDHECC..H.BB..|13",
+        "..DDDK..Cx.KAACBG...JBGxIEJBG.IEFFF.|13",
+        "IDDDBBI..FKC.AAFKC..EEE...HJJG..H.xG|14",
+        "IDCCBBIDx.J.IAAFJ..HxFEE.HxKKG.H...G|14",
+        "..x..G..CCCGAAEI....EIFFBBB.D.JJx.Dx|14",
+        ".JJ..B.DDD.BAAHC....HCFIGEEEFIG..xF.|14",
+        "KK.CC....GEE.AAG.IDDDG.IJBBB.HJx.FFH|14"
+      ],
+      "heavy": [
+        "IJ.dC.IJGdCFAAGHCF...H.F.BBB..EEE...|6",
+        "E.ggg.E..CH..AACH....xDI.KK.DIJJbbb.|6",
+        "DDIIIC..JJhC.AAbhC...bh.x..b....FF..|6",
+        "IfffD.I..BD..AAB.gxKKH.g.J.H.C.J.H.C|6",
+        "DDJ.CC..JKKi.EAABi.E..B..E.HHHgg.FFF|6",
+        "JJJ.FFHGGEC.HAAEC.I..dKKI..d.....BB.|6",
+        "......F.....F.AACB.E..CBKEhhCDKggIID|6",
+        "K..E..K..EHH.AAEC.G.iiC.G.F..JDDFbbJ|6",
+        "........JJII.AA.fG.eBBfG.eHHH.DD....|6",
+        ".GG.KEJHH.KEJAADIEJ..DI..cbD...cbFF.|7",
+        ".ge....geHxJAABHFJIIB.FJ..CCF.KK..DD|7",
+        ".CFBBB.CF.hi..AAhi.EE.hD..x..DJJ...D|7",
+        "....E.....Eb.GAAEbdG....dGHHH..JJKK.|7",
+        ".GGGdd...FIb.AAFIbx..FI....CCC...JJ.|7",
+        "...I.....IBB.gAADHegK.DHe.K.CCe...FF|7",
+        "ICHH..ICjjGB.AAEGBKD.E.BKD.F...D.F..|7",
+        ".xIIHHKKKF..jAAFDBj.GGDB.eeeD....CC.|7",
+        ".hhEEE...G.FAA.G.FDJJJCCD.I..K..I..K|7",
+        ".H.GG..H.EEE..AAId.JJ.IdCCCBBB.FF.KK|8",
+        "cc..GG...e.H.AAeBHJ.DDB.J..IFF...I..|8",
+        "JJHHH.FFF.E.BGAAE.BGDDCCx..ii.....kk|8",
+        "...DFF...DB.gCAAB.gCHEEkgJH..k.JH...|8",
+        ".FJ.II.FJ.C..AA.CB..KKKBGEEddHG....H|8",
+        "III.HHDD..JeK.AAJeK.fffe.CCBB.x..GGG|8",
+        "cccIIx..JJJ.AA.FHD...FHD.BGFH..BGee.|8",
+        "HJJ.BEHD..BE.DAABk.GG..k.ICCC..I.FFF|9",
+        ".xFFF....JJBAA.I.B..HIEEG.HCCdGKKK.d|9",
+        ".GGcHH.EEcB...AABJ.D..FJiD..F.i...F.|9",
+        "KKIDD...I.EG.AA.EG.CCbb...H.JJ..HFFF|9",
+        ".FFIID.EEc.D.AAcJDGG.cJ.H.bbb.H.....|9",
+        "JJ.CCb.....bAAHEKb.IHEK.FIH.D.FGG.D.|10",
+        "EE.FGGB..Fk.BAA.kC.xIIdC....dC......|10",
+        "...eeG...FKG.AAFKGBJJJI.Bd.CI..d.CHH|10",
+        "KKHHG..E..G..EAAGc.EBB.c.IJ..c.IJFF.|10",
+        "GG.BBB.KK.i..EAAi.FED...FEDJJ.HH.CC.|10",
+        "EggHHHE.BJ.CAABJ.C..B.KK.DII...Dfff.|10",
+        "...x..FF.cHHEAAcGkE.J.Gk..JIII......|11",
+        ".DJHHH.DJII...AAGB.CCeGB.kkeFF...e..|11",
+        "..DKIIEHDKFJEHAAFJbHCC..b..x.Gb....G|11",
+        ".....GII.j.GHAAj.GH..CCCDFFKKKDBBBee|11",
+        "...JCC...JeFAABJeF..Bgg.....H.DDIIH.|11",
+        "CIIIH.C.xeH..AAeHJ.FDD.JKF.gggKF.BBB|11",
+        "x.FCJJb.FCg.bAA.gD.IIEHD...EH....EH.|12",
+        ".GGG...eeIIB.FAA.B.FCd.B.JCd...J.dHH|12",
+        ".EiFF.GEi.B.GEAABCHHK.DC..K.Dx.JJJ..|12",
+        ".Gee...GHHD.AA.JD..IIJD.FFK.bb..KCC.|12",
+        ".IKGG.JIKxcBJAA.cBJ.E..B..E.HH..FFDD|13",
+        "CCC..H.JJJBH.AAEB.g..EB.g.DEFF..D.II|13",
+        ".xJII...JcD.AA.cDEKKBB.E..GGhE..FFh.|13",
+        "J.B.DDJ.BciGJAAciGFxKK.HF....H...EEH|14"
+      ],
+      "spy": [
+        "JJ...#FFF.H#..AAHGD....GDbbEEEIICCC.|6",
+        ".DDDGG...BB.AA...fC.EExfC..#.fC..#HH|6",
+        ".x..GCEEEDGC.AAD.CIJBBHHIJf#....f#..|6",
+        "..DD..JJ....CAAEG#CH.EG#CH.FG..H.FBB|6",
+        ".EDDD.CEggHFCAA.HF..I.Bx..I#B....#..|6",
+        "II.GG.EEEC.F.AACDF..BBDx.HHHD#.....#|6",
+        ".CDD...CGGG..CAA#....E#....EFF...hh.|7",
+        "...C.H...CBH.AA.BH.JeIIIFJe.#.FJDD#.|7",
+        "...EEE.GG.#..CAA#.xC...D.JJ..DFF..BB|7",
+        "dd....CCHI..AAHI.#...JB#...JBG...JBG|7",
+        ".C.II..CGG..HCAA#.H.EE#.HDD.F.bbb.F.|7",
+        ".HH...FFEE...AA#..J..#xCJbGGIC.b..I.|7",
+        "....HHBBFF#I.AA.#I.....D..CC.D.GGG..|7",
+        "...II#.....#..AAf.DD.Cf..BBCH.....H.|7",
+        "DD.GG......BAA.#.B..I#.BeeIJJ.x.CC..|7",
+        ".III#.BBB.#...AAFE....FECHGGFECHJJDD|8",
+        "JJffC.....C.HAA#CGH..#.GHIIBB...EE..|8",
+        ".EFFBB.EHHHCAA.JIC...JI...#..x..#DD.|8",
+        "...Jx.G..J#.GAA.#DCFEiiDCFEB.D...BHH|8",
+        ".F....IFJJJ.IAA.G.Ihh#GDC..#BDC...B.|8",
+        "DD.CC..FBBBi.FAAEiJF..E.JHH.G#....G#|8",
+        "HDJJ#.HD..#..DAA.ICCCBBI.GGe.I...eFF|8",
+        "J..FFFJEEEBH.AAcBH.I.c...IGG#D....#D|8",
+        "J..H..J..HEE.AAH.d..BBBdxII..#FFCC.#|9",
+        ".DDDFFII.GC.AA.GCJ..EECJ..BB.#...hh#|9",
+        ".HH.#.JJ.d#.AA.dEF.CB.EF.CBGGG...II.|9",
+        "..xGCC.IIGJ.AA.BJ....B.#HH.B.#DDEE..|9",
+        "J.CCC.J..FBBAA.FDGH...DGH.Ie#...Ie#.|9",
+        "F.D.EEF.D.I.F.AAI.GGB.#H.JB.#H.J.cc.|9",
+        "IIEEE#.FF.b#..AAb.D.GGG.D.CCC.D...HH|10",
+        ".DJ..GIDJBBGI.AA#GE.FF#.E...H...CCH.|10",
+        "E.GDDFE.GxBF.HAAB..H......C.I#..C.I#|10",
+        ".CCC...FFF#.AA..#.......EEDDDBgg...B|10",
+        ".....#..DD.#AAC...J.CIB.JECIB..EffB.|10",
+        "..ccHHIII#DD.AA#G..B..GF.BEEGFxJJ..F|10",
+        "..Bx.hJJB.GhAA.#G.D..#G.DEEE..DCC...|10",
+        "HHb.D...b#D.FAA#..F.....E..IIIEGG.CC|10",
+        "...H...x.H#..AAH#Cddd..C..FFEEBB....|10",
+        "DD.II.JJJ.eCAA.HeC..BH....B#GG...#..|11",
+        "..HH..JBB..CJAA.#CJII.#CffDGGGEED...|11",
+        ".xIBBJ..I.GJ..AAG.DDD.#.F.EE#.F...cc|11",
+        "...GG..dd.FIAAC#FIBHC#FIBH.EEEB..JJJ|11",
+        "HGGG..H.DDD.AA#iJ.CC#iJE...F.E.BBF..|12",
+        "EHH.c.E.DDc#.AA.c#.GG.....JFFFIIJBB.|12",
+        ".BFFII.B#DD.AA#..jC....jC....H.....H|12",
+        ".Bc..H.Bc..HAAcJ#EIIIJ#E..FFDD....GG|13",
+        "..EI....EICCAA.B#.DD.B#G.HHFFG...jj.|13",
+        "HGG.#.H.D.#CAAD.FCEEE.FC.x.bb...II..|13",
+        ".BB......H..EAAHD.E.iiD...JxD#CCJFF#|13",
+        "BB.HHHC..x#FC.AA#F..d.JJ..dEEG.....G|14"
+      ],
+      "mix": [
+        ".GGDD.ffKC..AAKCEJNLIIEJNLBBHHmmm..x|12",
+        ".IGGGcNIFFDcNAA.Dc.LL.J.BM..J.BMHHKK|12",
+        "...GKKFC.GxIFCAAMIFEH.MI.EHJJ..bbbdd|12",
+        "BIIFFFBJllccKJAADEKNN.DE..GGGH.....H|12",
+        "M.JJJIMlllEIAAD#EHG.D#KHG..BKHcc.BFF|12",
+        ".LL..IcH.xeIcHAAeI.D.BBBFDJJKKFMMMGG|12",
+        "JJneHHCCneFK.AA.FK..LDD...LBBI.GGMMI|13",
+        "LLbbb#NNJEE#AAJiF.M..iFCMDDDFCGG.HHC|13",
+        "..MHBBI.MHELIGAAELIGKKDF.cc.DFJJ.NNF|13",
+        "nKIICCnKxFLEAAHFLE..HFJJ.DHBB..DGGx.|13",
+        "KFFjjMKhh.EMAABLECIIBLxCGGB..C.xDDD.|13",
+        "KKLBB.JNL.G.JNAAG#DFFmm#D.CCCHEEEiiH|13",
+        "BFFJJJB..CCCI.AAGDI.K.GDLLKnGx.MMnEE|14",
+        "..MBB.F.M...FAAdcEIIJdcE..Jd#KHHGG#K|14",
+        "HHHNNFBBKK.FJ.AACFJ...C.IEE.DDImmggg|14",
+        "EEdd.H..BKcHAABKc..MNNN.GMIIJJG.FF..|15",
+        "..HHKK.LLmmGDAA.FGD.IJFG.xIJbb..EECC|15",
+        "LEE.GGL.B...AAB.cFKKKIcFDD.IHH.mmJJJ|15",
+        "J..ECCJ..EBBJAA.il.DHHilGDFFixG.KKMM|15",
+        "ImmC.bI.FC.bAAF..bKEEJJJKHD.LL.HD.GG|15",
+        "LLGDDD.IGjjjfIAA.BfCCMMBfHH..#.EEKK#|16",
+        "EFFDIIE..D#L.AA.#LBHHH..B.Cjj.GGC.KK|16",
+        ".JI.BB.JIG.HAACGkHe.CFkLe.CF#L.DDD#.|16",
+        ".Eff.H.ELLDHAA.JDH..CJbbx.CJ....C...|18",
+        ".LLDDDMMCGBKAACGBKEx.jjiE.FF.iEHH.NN|18",
+        "EEGG..III.B#AAFlB#J.FlBCJDD..CJKK.HH|19",
+        "J.EHHGJ.EDNGAA.DNGbccFF.bI.LLL.IKKMM|19",
+        "..x.Jx..CCJF.AAI#FDD.I#FgEhKK.gEh.BB|20",
+        "..BFFLMMB..LEAA.KdEgHHKdIgCCCdINNJJJ|20",
+        "MLLjDDM..jGFAA..GF.ICCGENIB..ENIBKK.|21",
+        "dLGGC.dLIECNAAIE.NJJFFHB..MkHB..Mk..|22",
+        "GG.MllJJ.M.BFiAAEBFiCCEDNiH.EDN.H.KK|23",
+        ".CCCIJ..G.IJAAG.IdBee..dBFK.LL.FKHHH|23",
+        ".LL..E.BBB.EgAA.MFgKDDMFgKCJHHIICJ..|23",
+        "KK..FF.MMLb.GAALbHGdCCbHGdI.NNJJIEE.|23",
+        ".MMHHCbx.DJCbAADJGb.FFJG..Kee.LLKII.|24",
+        "..DDbKL..#bKLAA#bICfMGGICfM.JJCHHEE.|25",
+        "CCC..IxDD.BIAA.HB.J.lHB.Jel.KKJeFFGG|25"
+      ]
+    }
   }
 }

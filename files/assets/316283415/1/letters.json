@@ -18,7 +18,7 @@
     },
     {
       "id": "galacia", "name": "Galácia", "letter": "Gálatas", "icon": "⛓️", "color": "#f4a261",
-      "lon": 32.6, "lat": 39.9, "map": [77.0, 30.6], "status": "soon",
+      "lon": 32.6, "lat": 39.9, "map": [77.0, 30.6], "status": "open", "game": "galacia-slide", "clip": "clip-galacia.webp", "tiers": [1, 10, 25, 50, 75, 100],
       "bible": { "pt": "galatas", "pl": "galatas" },
       "problem": "Voltar às correntes da lei depois de conhecer a liberdade.",
       "mechanic": "Em breve."
@@ -46,10 +46,10 @@
     },
     {
       "id": "tessalonica", "name": "Tessalônica", "letter": "1 e 2 Tessalonicenses", "icon": "🌅", "color": "#73d2de",
-      "lon": 22.9, "lat": 40.6, "map": [52.6, 28.4], "status": "soon",
+      "lon": 22.9, "lat": 40.6, "map": [52.6, 28.4], "status": "open", "game": "tessalonica-run", "clip": "clip-tessalonica.webp", "tiers": [1, 10, 25, 50, 75, 100],
       "bible": { "pt": "i-tessalonicenses", "pl": "1-tessalonicenses" },
       "problem": "Uma igreja perseguida esperando a volta de Cristo: vigiar sem desanimar.",
-      "mechanic": "Em breve."
+      "mechanic": "Corra de noite com a lamparina acesa, fugindo da turba até o amanhecer: troque de faixa, pule as pedras e não deixe o óleo acabar."
     }
   ]
 }

@@ -155,6 +155,10 @@
 .sq-fp-count.pop { animation: fpCount .5s cubic-bezier(.3, 1.6, .5, 1); }
 @keyframes fpCount { from { transform: scale(.3); opacity: 0; } }
 
+/* Vitória: a área da pista vira a tela toda (só a animação: poeira, ouro); pistas e botões somem */
+.sq-fp.ending .sq-fp-stage { top: 0; left: 0; right: 0; bottom: 0; width: auto; height: auto; border: 0; background: none; pointer-events: none; }
+.sq-fp.ending .sq-fp-hw, .sq-fp.ending .sq-fp-pads, .sq-fp.ending .sq-fp-count { opacity: 0; transition: opacity .5s; }
+
 /* Faixa de fim */
 .sq-fp-banner { position: absolute; left: 0; right: 0; top: 40%; z-index: 4; display: none; justify-content: center; pointer-events: none; }
 .sq-fp-banner.on { display: flex; animation: fpBanner .45s cubic-bezier(.3, 1.6, .5, 1); }
@@ -212,7 +216,7 @@
 /* Em pé: pistas embaixo, herói em cima */
 @media (orientation: portrait) {
   .sq-screen-filipos { --fp-sw: 100vw; }
-  .sq-fp-stage { top: auto; left: 0; right: 0; bottom: 0; width: auto; height: 50vh; border-left: 0; border-right: 0; border-top: 2.5px solid var(--fp-ink); }
+  .sq-fp-stage { top: auto; left: 0; right: 0; bottom: 0; width: auto; height: 50vh; border-left: 0; border-right: 0; border-top: 0; }
   /* painel em faixa compacta embaixo do topo: Alegria e Louvor lado a lado, para não cobrir o herói */
   .sq-fp-card { top: 56px; left: max(8px, env(safe-area-inset-left)); right: max(8px, env(safe-area-inset-right)); width: auto;
     display: grid; grid-template-columns: 1fr 1fr; gap: 3px 10px; padding: 5px 8px; }

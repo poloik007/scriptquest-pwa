@@ -1075,6 +1075,8 @@ button.sq-pill { pointer-events: auto; color: inherit; font: inherit; }
 .sq-hz-alert { display: none; pointer-events: none; --foe: #e8333f; }
 .sq-hz-alert.sq-foe-puffed { --foe: #e2559c; }
 .sq-hz-alert.sq-show { display: flex; }
+/* alerta do inimigo abaixo da linha do placar (não cobre as % dos grupos em celular estreito) */
+.sq-hz-alert { margin-top: 74px; }
 .sq-hz-alert-band { display: flex; align-items: center; gap: 8px; max-width: min(290px, 42vw); padding: 4px 12px 4px 4px;
   border-radius: 999px 14px 14px 999px; background: var(--foe); border: 2.5px solid var(--hz-ink); box-shadow: 0 3px 0 var(--hz-ink);
   animation: sq-hz-alert-in .3s cubic-bezier(.2,1.3,.4,1); }

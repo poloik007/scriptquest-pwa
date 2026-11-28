@@ -6,8 +6,28 @@
       "pl": "https://poloik007.github.io/scriptquest-pwa/updates-pl.xml"
     }
   },
-  "updated": "2026-11-28T11:54:29Z",
+  "updated": "2026-11-28T12:39:24Z",
   "releases": [
+    {
+      "version": "0.6.2",
+      "build": "2feebd85cb",
+      "date": "2026-11-28T12:39:24Z",
+      "source": "https://playcanv.as/apps/4abd76bc",
+      "title": {
+        "pt": "Correção das contas online",
+        "pl": "Poprawka kont online"
+      },
+      "items": [
+        {
+          "pt": "Vitórias rápidas agora contam na conta online (antes o servidor recusava)",
+          "pl": "Szybkie zwycięstwa liczą się teraz na koncie online (wcześniej serwer je odrzucał)"
+        },
+        {
+          "pt": "Quando o servidor não aceita algo, o aviso mostra o motivo",
+          "pl": "Gdy serwer czegoś nie przyjmie, komunikat pokazuje powód"
+        }
+      ]
+    },
     {
       "version": "0.6.1",
       "build": "d5907cdd30",

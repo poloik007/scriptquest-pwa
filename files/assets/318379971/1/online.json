@@ -1,0 +1,7 @@
+{
+  "_comment": "Configuração PÚBLICA das contas online (pode ficar no jogo e no git). Segredos (service_role) só no Render. Ver docs/online.md.",
+  "supabaseUrl": "https://ppeyvfavhvbtilcmxllf.supabase.co",
+  "supabaseKey": "sb_publishable_Z2OUi7DhmKYMzsEg9Uvhfw_beCqTAW9",
+  "server": "https://scriptquest-server.onrender.com",
+  "_serverComment": "URL do serviço no Render (https://….onrender.com); vazio = contas desligadas no jogo. O WebSocket do duelo usa a mesma URL com wss:// e /ws."
+}

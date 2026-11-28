@@ -1,53 +1,196 @@
 {
   "_comment": "As 7 cidades que receberam cartas de Paulo. Cada cidade é um modo de jogo: a mecânica é o problema que a carta resolve. status: 'open' (jogável) | 'soon'. lon/lat: posição real. map: [x, y] em % da imagem do mapa (art/mapa-cartas.webp), ajustado à mão porque o desenho é estilizado. bible: id do livro em cada Bíblia (pt = Matos Soares, pl = Gdańska). image (opcional): nome do asset de textura com a ilustração da cidade; sem ele o painel usa um recorte do mapa. tiers (opcional): jornadas vencidas que liberam os avatares da cidade (Bronze, Prata, Ouro, Platina, Diamante, Lendário; mesmas molduras dos heróis). clip (opcional): nome do asset com o WebP animado do jogo sendo jogado, mostrado no pop-up da cidade (gravado com o piloto automático no Launch; tools/city-clips/).",
   "start": "corinto",
+  "_unlockComment": "Fases (jornadas) vencidas numa cidade para liberar a próxima cidade pronta, na ordem de \"order\". Quem já jogou uma cidade continua com ela liberada.",
+  "unlockJourneys": 7,
   "order": [
     {
-      "id": "corinto", "name": "Corinto", "letter": "1 Coríntios", "icon": "🕊️", "color": "#62a8ff",
-      "lon": 22.9, "lat": 37.9, "map": [46.6, 45.6], "status": "open", "game": "corinth-capture", "clip": "clip-corinto.webp", "tiers": [1, 10, 25, 50, 75, 100],
-      "bible": { "pt": "i-corintios", "pl": "1-corintios" },
+      "id": "corinto",
+      "name": "Corinto",
+      "letter": "1 Coríntios",
+      "icon": "🕊️",
+      "color": "#62a8ff",
+      "lon": 22.9,
+      "lat": 37.9,
+      "map": [
+        46.6,
+        45.6
+      ],
+      "status": "open",
+      "game": "corinth-capture",
+      "clip": "clip-corinto.webp",
+      "tiers": [
+        1,
+        10,
+        25,
+        50,
+        75,
+        100
+      ],
+      "bible": {
+        "pt": "i-corintios",
+        "pl": "1-corintios"
+      },
       "problem": "Uma igreja dividida em grupos: “eu sou de Paulo! eu de Apolo!…”",
       "mechanic": "Reconcilie os quatro grupos. Abençoe quem te ofende; revidar derruba o Amor."
     },
     {
-      "id": "roma", "name": "Roma", "letter": "Romanos", "icon": "🏛️", "color": "#e07a5f",
-      "lon": 12.5, "lat": 41.9, "map": [24.2, 24.5], "status": "open", "game": "roma-match", "clip": "clip-roma.webp", "tiers": [1, 10, 25, 50, 75, 100],
-      "bible": { "pt": "romanos", "pl": "romanos" },
+      "id": "roma",
+      "name": "Roma",
+      "letter": "Romanos",
+      "icon": "🏛️",
+      "color": "#e07a5f",
+      "lon": 12.5,
+      "lat": 41.9,
+      "map": [
+        24.2,
+        24.5
+      ],
+      "status": "open",
+      "game": "roma-match",
+      "clip": "clip-roma.webp",
+      "tiers": [
+        1,
+        10,
+        25,
+        50,
+        75,
+        100
+      ],
+      "bible": {
+        "pt": "romanos",
+        "pl": "romanos"
+      },
       "problem": "Judeus e gentios disputando quem é mais justo diante de Deus.",
       "mechanic": "Una os dois povos na mesma oliveira: combine peças de judeus e gentios na mesma jogada e quebre as pedras de julgamento."
     },
     {
-      "id": "galacia", "name": "Galácia", "letter": "Gálatas", "icon": "⛓️", "color": "#f4a261",
-      "lon": 32.6, "lat": 39.9, "map": [77.0, 30.6], "status": "open", "game": "galacia-slide", "clip": "clip-galacia.webp", "tiers": [1, 10, 25, 50, 75, 100],
-      "bible": { "pt": "galatas", "pl": "galatas" },
+      "id": "galacia",
+      "name": "Galácia",
+      "letter": "Gálatas",
+      "icon": "⛓️",
+      "color": "#f4a261",
+      "lon": 32.6,
+      "lat": 39.9,
+      "map": [
+        77.0,
+        30.6
+      ],
+      "status": "open",
+      "game": "galacia-slide",
+      "clip": "clip-galacia.webp",
+      "tiers": [
+        1,
+        10,
+        25,
+        50,
+        75,
+        100
+      ],
+      "bible": {
+        "pt": "galatas",
+        "pl": "galatas"
+      },
       "problem": "Voltar às correntes da lei depois de conhecer a liberdade.",
       "mechanic": "Em breve."
     },
     {
-      "id": "efeso", "name": "Éfeso", "letter": "Efésios", "icon": "🛡️", "color": "#c084fc",
-      "lon": 27.3, "lat": 37.9, "map": [66.2, 40.2], "status": "soon",
-      "bible": { "pt": "efesios", "pl": "efesios" },
+      "id": "efeso",
+      "name": "Éfeso",
+      "letter": "Efésios",
+      "icon": "🛡️",
+      "color": "#c084fc",
+      "lon": 27.3,
+      "lat": 37.9,
+      "map": [
+        66.2,
+        40.2
+      ],
+      "status": "soon",
+      "bible": {
+        "pt": "efesios",
+        "pl": "efesios"
+      },
       "problem": "Uma luta que não é contra carne e sangue: a armadura de Deus.",
       "mechanic": "Em breve."
     },
     {
-      "id": "filipos", "name": "Filipos", "letter": "Filipenses", "icon": "⛓️‍💥", "color": "#ffd166",
-      "lon": 24.3, "lat": 41.0, "map": [58.3, 26.0], "status": "open", "game": "filipos-rhythm", "clip": "clip-filipos.webp", "tiers": [1, 10, 25, 50, 75, 100],
-      "bible": { "pt": "filipenses", "pl": "filipenses" },
+      "id": "filipos",
+      "name": "Filipos",
+      "letter": "Filipenses",
+      "icon": "⛓️‍💥",
+      "color": "#ffd166",
+      "lon": 24.3,
+      "lat": 41.0,
+      "map": [
+        58.3,
+        26.0
+      ],
+      "status": "open",
+      "game": "filipos-rhythm",
+      "clip": "clip-filipos.webp",
+      "tiers": [
+        1,
+        10,
+        25,
+        50,
+        75,
+        100
+      ],
+      "bible": {
+        "pt": "filipenses",
+        "pl": "filipenses"
+      },
       "problem": "Alegria mesmo na prisão: “alegrai-vos incessantemente no Senhor”.",
       "mechanic": "Cante no ritmo com Paulo e Silas na prisão: cada nota certa enche o Louvor, até o terremoto abrir as portas."
     },
     {
-      "id": "colossos", "name": "Colossos", "letter": "Colossenses", "icon": "👑", "color": "#6ee7b7",
-      "lon": 29.2, "lat": 37.8, "map": [74.6, 44.6], "status": "soon",
-      "bible": { "pt": "colossenses", "pl": "colossenses" },
+      "id": "colossos",
+      "name": "Colossos",
+      "letter": "Colossenses",
+      "icon": "👑",
+      "color": "#6ee7b7",
+      "lon": 29.2,
+      "lat": 37.8,
+      "map": [
+        74.6,
+        44.6
+      ],
+      "status": "soon",
+      "bible": {
+        "pt": "colossenses",
+        "pl": "colossenses"
+      },
       "problem": "Filosofias vazias querendo ocupar o lugar de Cristo.",
       "mechanic": "Em breve."
     },
     {
-      "id": "tessalonica", "name": "Tessalônica", "letter": "1 e 2 Tessalonicenses", "icon": "🌅", "color": "#73d2de",
-      "lon": 22.9, "lat": 40.6, "map": [52.6, 28.4], "status": "open", "game": "tessalonica-run", "clip": "clip-tessalonica.webp", "tiers": [1, 10, 25, 50, 75, 100],
-      "bible": { "pt": "i-tessalonicenses", "pl": "1-tessalonicenses" },
+      "id": "tessalonica",
+      "name": "Tessalônica",
+      "letter": "1 e 2 Tessalonicenses",
+      "icon": "🌅",
+      "color": "#73d2de",
+      "lon": 22.9,
+      "lat": 40.6,
+      "map": [
+        52.6,
+        28.4
+      ],
+      "status": "open",
+      "game": "tessalonica-run",
+      "clip": "clip-tessalonica.webp",
+      "tiers": [
+        1,
+        10,
+        25,
+        50,
+        75,
+        100
+      ],
+      "bible": {
+        "pt": "i-tessalonicenses",
+        "pl": "1-tessalonicenses"
+      },
       "problem": "Uma igreja perseguida esperando a volta de Cristo: vigiar sem desanimar.",
       "mechanic": "Corra de noite com a lamparina acesa, fugindo da turba até o amanhecer: troque de faixa, pule as pedras e não deixe o óleo acabar."
     }

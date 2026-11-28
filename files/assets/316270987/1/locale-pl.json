@@ -1146,7 +1146,24 @@
     "Excluir para sempre": "Usuń na zawsze",
     "Conta excluída": "Konto usunięte",
     "Seus dados foram apagados.": "Twoje dane zostały usunięte.",
-    "Não deu para excluir": "Nie udało się usunąć"
+    "Não deu para excluir": "Nie udało się usunąć",
+    "🔒 Trancada": "🔒 Zablokowane",
+    "❓ Em breve": "❓ Wkrótce",
+    "🔒 Vença as ": "🔒 Wygraj ",
+    "Vença as ": "Wygraj ",
+    " primeiras fases de ": " pierwszych etapów w mieście ",
+    " para liberar.": ", aby odblokować.",
+    " liberada! Veja no mapa.": " odblokowane! Zobacz na mapie.",
+    "❓ Em breve: o modo desta cidade ainda está sendo preparado.": "❓ Wkrótce: tryb tego miasta jest jeszcze przygotowywany.",
+    "☁️ Preparando a partida…": "☁️ Przygotowanie gry…",
+    "Falando com o servidor. Na primeira vez do dia pode levar até 1 minuto.": "Łączenie z serwerem. Za pierwszym razem w ciągu dnia może to potrwać do 1 minuty.",
+    "Sem conexão com o servidor": "Brak połączenia z serwerem",
+    "Logado, a partida precisa do servidor para valer. Verifique a internet e tente de novo.": "Po zalogowaniu gra liczy się tylko przez serwer. Sprawdź internet i spróbuj ponownie.",
+    "☁️ O servidor não contou esta partida": "☁️ Serwer nie zaliczył tej gry",
+    "☁️ O servidor não confirmou: progresso atualizado": "☁️ Serwer nie potwierdził: postępy zaktualizowane",
+    "Treino contra o computador não conta na conta online": "Trening z komputerem nie liczy się na koncie online",
+    "Não deu para abrir": "Nie udało się otworzyć",
+    "Agora: vença as ": "Teraz: wygraj "
   },
   "fragments": {
     "Antigo Testamento": "Stary Testament",
@@ -1378,6 +1395,7 @@
     "Uma igreja dividida em grupos: “eu sou de Paulo! eu de Apolo!…”": "Kościół podzielony na stronnictwa: „ja jestem Pawłowy, ja Apollosowy…”",
     "Alegria mesmo na prisão: “alegrai-vos incessantemente no Senhor”.": "Radość nawet w więzieniu: „radujcie się zawsze w Panu”.",
     "🎄 Épica · ": "🎄 Epicka · ",
-    "Gl ": "Ga "
+    "Gl ": "Ga ",
+    "Ir para ": "Idź do "
   }
 }

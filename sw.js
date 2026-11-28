@@ -1,5 +1,5 @@
 // Gerado por tools/build-pwa.cjs — não editar à mão.
-const VERSION = '94898e5269';
+const VERSION = 'd5907cdd30';
 const CACHE = 'sq-' + VERSION;
 const SHELL = ["./","2649099.json","__game-scripts.js","__loading__.js","__start__.js","config.json","manifest.webmanifest","playcanvas-stable.min.js","pwa/apple-touch-icon.png","pwa/icon-192.png","pwa/icon-512.png","pwa/maskable-192.png","pwa/maskable-512.png","styles.css"];
 self.addEventListener('install', (e) => {

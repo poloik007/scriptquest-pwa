@@ -11,7 +11,24 @@
     "timeLimit": 105,
     "zoneRadius": 3.0,
     "_zoneLayoutComment": "Os grupos mudam de lugar a cada partida (sorteio pela semente: os dois lados do duelo veem igual). Ordem em volta do centro = ordem dos vizinhos. minCenter/edge = distância do centro e folga da borda; minArc/maxArc = abertura entre grupos vizinhos (rad); zoneGap = folga entre círculos; obstacleGap/gateGap = folga até blocos/portões. Blocos/enfeites do mapa que caem em cima de um grupo (ou no caminho dele) saem da partida, no máximo maxDrop blocos (senão fica a tentativa que tirou menos). Se nenhuma tentativa serve, fica o zones fixo do mapa (plan.fixedZones também força o fixo).",
-    "zoneLayout": { "random": true, "order": ["paulo", "apolo", "cristo", "cefas"], "minCenter": 5.0, "edge": 0.8, "minArc": 0.9, "maxArc": 2.4, "zoneGap": 1.0, "obstacleGap": 0.5, "gateGap": 1.0, "maxDrop": 3, "tries": 800 },
+    "zoneLayout": {
+      "random": true,
+      "order": [
+        "paulo",
+        "apolo",
+        "cristo",
+        "cefas"
+      ],
+      "minCenter": 5.0,
+      "edge": 0.8,
+      "minArc": 0.9,
+      "maxArc": 2.4,
+      "zoneGap": 1.0,
+      "obstacleGap": 0.5,
+      "gateGap": 1.0,
+      "maxDrop": 3,
+      "tries": 800
+    },
     "startUnity": 0.45,
     "fillSeconds": 8,
     "drainOutside": 0.025,
@@ -19,102 +36,804 @@
     "schismSeconds": 5,
     "fireMul": 1,
     "speedMul": 1,
-    "love": { "start": 1.5, "max": 3, "zoneUnited": 0.75, "perfect": 0.1, "hit": 0.25, "retaliate": 0.5 },
-    "bless": { "perfect": 0.16, "good": 0.32, "whiffLock": 0.4, "perfectUnity": 0.05 },
-    "retaliate": { "unity": 0.1, "cooldown": 0.6 },
+    "love": {
+      "start": 1.5,
+      "max": 3,
+      "zoneUnited": 0.75,
+      "perfect": 0.1,
+      "hit": 0.25,
+      "retaliate": 0.5
+    },
+    "bless": {
+      "perfect": 0.16,
+      "good": 0.32,
+      "whiffLock": 0.4,
+      "perfectUnity": 0.05
+    },
+    "retaliate": {
+      "unity": 0.1,
+      "cooldown": 0.6
+    },
     "words": {
-      "interval": 0.75, "calm": 1.5, "firstDelay": 0.9, "speed": 4.2, "hitRadius": 0.6,
-      "rim": 0.3, "spread": 1.2, "maxActive": 6, "life": 4, "invuln": 0.6
+      "interval": 0.75,
+      "calm": 1.5,
+      "firstDelay": 0.9,
+      "speed": 4.2,
+      "hitRadius": 0.6,
+      "rim": 0.3,
+      "spread": 1.2,
+      "maxActive": 6,
+      "life": 4,
+      "invuln": 0.6
     },
     "gifts": {
-      "first": 6, "stagger": 4, "respawn": 9, "radius": 1.0, "max": 2
+      "first": 6,
+      "stagger": 4,
+      "respawn": 9,
+      "radius": 1.0,
+      "max": 2
     },
-    "prophecy": { "seconds": 2.5, "slow": 0.55 },
-    "knowledge": { "push": 2.5, "stun": 1.5, "puffGrow": 0.4 },
-    "tongues": { "confusionSeconds": 4, "confusionDrain": 0.05, "interpretedFill": 0.1 },
+    "prophecy": {
+      "seconds": 2.5,
+      "slow": 0.55
+    },
+    "knowledge": {
+      "push": 2.5,
+      "stun": 1.5,
+      "puffGrow": 0.4
+    },
+    "tongues": {
+      "confusionSeconds": 4,
+      "confusionDrain": 0.05,
+      "interpretedFill": 0.1
+    },
     "enemies": [],
     "giftTypes": [],
     "arenaRadius": 14,
     "_mapsComment": "Mapas redondos e SIMÉTRICOS (espelho nos dois eixos: o teste confere). A partida sorteia um (mesma semente = mesmo mapa, então os dois lados do duelo veem o mesmo). Ângulos: -z = norte (longe da câmera). zones = centro de cada grupo; enemyEntries = portões por onde entram os inimigos (o 1º é o início do Fofoqueiro no duelo); gifts = pontos dos dons; obstacles bloqueiam (kind = peça do CorinthProps.glb); decor é só enfeite.",
     "maps": [
       {
-        "id": "agora", "name": "Ágora",
-        "zones": { "paulo": [-5.94, -5.94], "apolo": [5.94, -5.94], "cristo": [5.94, 5.94], "cefas": [-5.94, 5.94] },
-        "enemyEntries": [[0.0, -13.1], [0.0, 13.1], [-13.1, 0.0], [13.1, 0.0]],
-        "gifts": [[0.0, -9.4], [0.0, 9.4], [-9.4, 0.0], [9.4, 0.0]],
+        "id": "agora",
+        "name": "Ágora",
+        "zones": {
+          "paulo": [
+            -5.94,
+            -5.94
+          ],
+          "apolo": [
+            5.94,
+            -5.94
+          ],
+          "cristo": [
+            5.94,
+            5.94
+          ],
+          "cefas": [
+            -5.94,
+            5.94
+          ]
+        },
+        "enemyEntries": [
+          [
+            0.0,
+            -13.1
+          ],
+          [
+            0.0,
+            13.1
+          ],
+          [
+            -13.1,
+            0.0
+          ],
+          [
+            13.1,
+            0.0
+          ]
+        ],
+        "gifts": [
+          [
+            0.0,
+            -9.4
+          ],
+          [
+            0.0,
+            9.4
+          ],
+          [
+            -9.4,
+            0.0
+          ],
+          [
+            9.4,
+            0.0
+          ]
+        ],
         "obstacles": [
-          { "x": -2.0, "z": -11.6, "w": 1.0, "d": 1.0, "kind": "amphorae" }, { "x": -2.0, "z": 11.6, "w": 1.0, "d": 1.0, "kind": "amphorae" },
-          { "x": 2.0, "z": -11.6, "w": 1.0, "d": 1.0, "kind": "amphorae" }, { "x": 2.0, "z": 11.6, "w": 1.0, "d": 1.0, "kind": "amphorae" },
-          { "x": -11.6, "z": -2.0, "w": 1.0, "d": 1.0, "kind": "amphorae" }, { "x": -11.6, "z": 2.0, "w": 1.0, "d": 1.0, "kind": "amphorae" },
-          { "x": 11.6, "z": -2.0, "w": 1.0, "d": 1.0, "kind": "amphorae" }, { "x": 11.6, "z": 2.0, "w": 1.0, "d": 1.0, "kind": "amphorae" },
-          { "x": 0.0, "z": -3.8, "w": 1.0, "d": 1.0, "kind": "crates" }, { "x": 0.0, "z": 3.8, "w": 1.0, "d": 1.0, "kind": "crates" },
-          { "x": -3.8, "z": 0.0, "w": 1.0, "d": 1.0, "kind": "crates" }, { "x": 3.8, "z": 0.0, "w": 1.0, "d": 1.0, "kind": "crates" }
+          {
+            "x": -2.0,
+            "z": -11.6,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "amphorae"
+          },
+          {
+            "x": -2.0,
+            "z": 11.6,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "amphorae"
+          },
+          {
+            "x": 2.0,
+            "z": -11.6,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "amphorae"
+          },
+          {
+            "x": 2.0,
+            "z": 11.6,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "amphorae"
+          },
+          {
+            "x": -11.6,
+            "z": -2.0,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "amphorae"
+          },
+          {
+            "x": -11.6,
+            "z": 2.0,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "amphorae"
+          },
+          {
+            "x": 11.6,
+            "z": -2.0,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "amphorae"
+          },
+          {
+            "x": 11.6,
+            "z": 2.0,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "amphorae"
+          },
+          {
+            "x": 0.0,
+            "z": -3.8,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "crates"
+          },
+          {
+            "x": 0.0,
+            "z": 3.8,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "crates"
+          },
+          {
+            "x": -3.8,
+            "z": 0.0,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "crates"
+          },
+          {
+            "x": 3.8,
+            "z": 0.0,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "crates"
+          }
         ],
         "decor": [
-          { "x": -9.4, "z": -9.4, "kind": "bush" }, { "x": -9.4, "z": 9.4, "kind": "bush" },
-          { "x": 9.4, "z": -9.4, "kind": "bush" }, { "x": 9.4, "z": 9.4, "kind": "bush" },
-          { "x": -4.6, "z": -12.6, "kind": "flowers" }, { "x": -4.6, "z": 12.6, "kind": "flowers" },
-          { "x": 4.6, "z": -12.6, "kind": "flowers" }, { "x": 4.6, "z": 12.6, "kind": "flowers" },
-          { "x": -12.6, "z": -4.6, "kind": "flowers" }, { "x": -12.6, "z": 4.6, "kind": "flowers" },
-          { "x": 12.6, "z": -4.6, "kind": "flowers" }, { "x": 12.6, "z": 4.6, "kind": "flowers" }
+          {
+            "x": -9.4,
+            "z": -9.4,
+            "kind": "bush"
+          },
+          {
+            "x": -9.4,
+            "z": 9.4,
+            "kind": "bush"
+          },
+          {
+            "x": 9.4,
+            "z": -9.4,
+            "kind": "bush"
+          },
+          {
+            "x": 9.4,
+            "z": 9.4,
+            "kind": "bush"
+          },
+          {
+            "x": -4.6,
+            "z": -12.6,
+            "kind": "flowers"
+          },
+          {
+            "x": -4.6,
+            "z": 12.6,
+            "kind": "flowers"
+          },
+          {
+            "x": 4.6,
+            "z": -12.6,
+            "kind": "flowers"
+          },
+          {
+            "x": 4.6,
+            "z": 12.6,
+            "kind": "flowers"
+          },
+          {
+            "x": -12.6,
+            "z": -4.6,
+            "kind": "flowers"
+          },
+          {
+            "x": -12.6,
+            "z": 4.6,
+            "kind": "flowers"
+          },
+          {
+            "x": 12.6,
+            "z": -4.6,
+            "kind": "flowers"
+          },
+          {
+            "x": 12.6,
+            "z": 4.6,
+            "kind": "flowers"
+          }
         ]
       },
       {
-        "id": "mercado", "name": "Mercado",
-        "zones": { "paulo": [0.0, -8.4], "apolo": [8.4, 0.0], "cristo": [0.0, 8.4], "cefas": [-8.4, 0.0] },
-        "enemyEntries": [[-9.26, -9.26], [9.26, 9.26], [-9.26, 9.26], [9.26, -9.26]],
-        "gifts": [[-4.67, -4.67], [4.67, -4.67], [4.67, 4.67], [-4.67, 4.67]],
+        "id": "mercado",
+        "name": "Mercado",
+        "zones": {
+          "paulo": [
+            0.0,
+            -8.4
+          ],
+          "apolo": [
+            8.4,
+            0.0
+          ],
+          "cristo": [
+            0.0,
+            8.4
+          ],
+          "cefas": [
+            -8.4,
+            0.0
+          ]
+        },
+        "enemyEntries": [
+          [
+            -9.26,
+            -9.26
+          ],
+          [
+            9.26,
+            9.26
+          ],
+          [
+            -9.26,
+            9.26
+          ],
+          [
+            9.26,
+            -9.26
+          ]
+        ],
+        "gifts": [
+          [
+            -4.67,
+            -4.67
+          ],
+          [
+            4.67,
+            -4.67
+          ],
+          [
+            4.67,
+            4.67
+          ],
+          [
+            -4.67,
+            4.67
+          ]
+        ],
         "obstacles": [
-          { "x": -2.6, "z": -2.6, "w": 1.0, "d": 1.0, "kind": "crates" }, { "x": -2.6, "z": 2.6, "w": 1.0, "d": 1.0, "kind": "crates" },
-          { "x": 2.6, "z": -2.6, "w": 1.0, "d": 1.0, "kind": "crates" }, { "x": 2.6, "z": 2.6, "w": 1.0, "d": 1.0, "kind": "crates" },
-          { "x": -4.3, "z": -10.6, "w": 1.0, "d": 1.0, "kind": "amphorae" }, { "x": -4.3, "z": 10.6, "w": 1.0, "d": 1.0, "kind": "amphorae" },
-          { "x": 4.3, "z": -10.6, "w": 1.0, "d": 1.0, "kind": "amphorae" }, { "x": 4.3, "z": 10.6, "w": 1.0, "d": 1.0, "kind": "amphorae" },
-          { "x": -10.6, "z": -4.3, "w": 1.0, "d": 1.0, "kind": "amphorae" }, { "x": -10.6, "z": 4.3, "w": 1.0, "d": 1.0, "kind": "amphorae" },
-          { "x": 10.6, "z": -4.3, "w": 1.0, "d": 1.0, "kind": "amphorae" }, { "x": 10.6, "z": 4.3, "w": 1.0, "d": 1.0, "kind": "amphorae" }
+          {
+            "x": -2.6,
+            "z": -2.6,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "crates"
+          },
+          {
+            "x": -2.6,
+            "z": 2.6,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "crates"
+          },
+          {
+            "x": 2.6,
+            "z": -2.6,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "crates"
+          },
+          {
+            "x": 2.6,
+            "z": 2.6,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "crates"
+          },
+          {
+            "x": -4.3,
+            "z": -10.6,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "amphorae"
+          },
+          {
+            "x": -4.3,
+            "z": 10.6,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "amphorae"
+          },
+          {
+            "x": 4.3,
+            "z": -10.6,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "amphorae"
+          },
+          {
+            "x": 4.3,
+            "z": 10.6,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "amphorae"
+          },
+          {
+            "x": -10.6,
+            "z": -4.3,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "amphorae"
+          },
+          {
+            "x": -10.6,
+            "z": 4.3,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "amphorae"
+          },
+          {
+            "x": 10.6,
+            "z": -4.3,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "amphorae"
+          },
+          {
+            "x": 10.6,
+            "z": 4.3,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "amphorae"
+          }
         ],
         "decor": [
-          { "x": 0.0, "z": -12.9, "kind": "flowers" }, { "x": 0.0, "z": 12.9, "kind": "flowers" },
-          { "x": -12.9, "z": 0.0, "kind": "flowers" }, { "x": 12.9, "z": 0.0, "kind": "flowers" },
-          { "x": -3.8, "z": -12.6, "kind": "bush" }, { "x": -3.8, "z": 12.6, "kind": "bush" },
-          { "x": 3.8, "z": -12.6, "kind": "bush" }, { "x": 3.8, "z": 12.6, "kind": "bush" },
-          { "x": -12.6, "z": -3.8, "kind": "bush" }, { "x": -12.6, "z": 3.8, "kind": "bush" },
-          { "x": 12.6, "z": -3.8, "kind": "bush" }, { "x": 12.6, "z": 3.8, "kind": "bush" }
+          {
+            "x": 0.0,
+            "z": -12.9,
+            "kind": "flowers"
+          },
+          {
+            "x": 0.0,
+            "z": 12.9,
+            "kind": "flowers"
+          },
+          {
+            "x": -12.9,
+            "z": 0.0,
+            "kind": "flowers"
+          },
+          {
+            "x": 12.9,
+            "z": 0.0,
+            "kind": "flowers"
+          },
+          {
+            "x": -3.8,
+            "z": -12.6,
+            "kind": "bush"
+          },
+          {
+            "x": -3.8,
+            "z": 12.6,
+            "kind": "bush"
+          },
+          {
+            "x": 3.8,
+            "z": -12.6,
+            "kind": "bush"
+          },
+          {
+            "x": 3.8,
+            "z": 12.6,
+            "kind": "bush"
+          },
+          {
+            "x": -12.6,
+            "z": -3.8,
+            "kind": "bush"
+          },
+          {
+            "x": -12.6,
+            "z": 3.8,
+            "kind": "bush"
+          },
+          {
+            "x": 12.6,
+            "z": -3.8,
+            "kind": "bush"
+          },
+          {
+            "x": 12.6,
+            "z": 3.8,
+            "kind": "bush"
+          }
         ]
       },
       {
-        "id": "colunata", "name": "Colunata",
-        "zones": { "paulo": [-5.94, -5.94], "apolo": [5.94, -5.94], "cristo": [5.94, 5.94], "cefas": [-5.94, 5.94] },
-        "enemyEntries": [[0.0, -13.1], [0.0, 13.1], [-13.1, 0.0], [13.1, 0.0]],
-        "gifts": [[0.0, -7.8], [0.0, 7.8], [-7.8, 0.0], [7.8, 0.0]],
+        "id": "colunata",
+        "name": "Colunata",
+        "zones": {
+          "paulo": [
+            -5.94,
+            -5.94
+          ],
+          "apolo": [
+            5.94,
+            -5.94
+          ],
+          "cristo": [
+            5.94,
+            5.94
+          ],
+          "cefas": [
+            -5.94,
+            5.94
+          ]
+        },
+        "enemyEntries": [
+          [
+            0.0,
+            -13.1
+          ],
+          [
+            0.0,
+            13.1
+          ],
+          [
+            -13.1,
+            0.0
+          ],
+          [
+            13.1,
+            0.0
+          ]
+        ],
+        "gifts": [
+          [
+            0.0,
+            -7.8
+          ],
+          [
+            0.0,
+            7.8
+          ],
+          [
+            -7.8,
+            0.0
+          ],
+          [
+            7.8,
+            0.0
+          ]
+        ],
         "obstacles": [
-          { "x": 0.0, "z": -4.0, "w": 0.9, "d": 0.9, "kind": "pillar" }, { "x": 0.0, "z": 4.0, "w": 0.9, "d": 0.9, "kind": "pillar" },
-          { "x": -4.0, "z": 0.0, "w": 0.9, "d": 0.9, "kind": "pillar" }, { "x": 4.0, "z": 0.0, "w": 0.9, "d": 0.9, "kind": "pillar" },
-          { "x": -2.6, "z": -11.0, "w": 0.9, "d": 0.9, "kind": "pillar" }, { "x": -2.6, "z": 11.0, "w": 0.9, "d": 0.9, "kind": "pillar" },
-          { "x": 2.6, "z": -11.0, "w": 0.9, "d": 0.9, "kind": "pillar" }, { "x": 2.6, "z": 11.0, "w": 0.9, "d": 0.9, "kind": "pillar" },
-          { "x": -11.0, "z": -2.6, "w": 0.9, "d": 0.9, "kind": "pillar" }, { "x": -11.0, "z": 2.6, "w": 0.9, "d": 0.9, "kind": "pillar" },
-          { "x": 11.0, "z": -2.6, "w": 0.9, "d": 0.9, "kind": "pillar" }, { "x": 11.0, "z": 2.6, "w": 0.9, "d": 0.9, "kind": "pillar" }
+          {
+            "x": 0.0,
+            "z": -4.0,
+            "w": 0.9,
+            "d": 0.9,
+            "kind": "pillar"
+          },
+          {
+            "x": 0.0,
+            "z": 4.0,
+            "w": 0.9,
+            "d": 0.9,
+            "kind": "pillar"
+          },
+          {
+            "x": -4.0,
+            "z": 0.0,
+            "w": 0.9,
+            "d": 0.9,
+            "kind": "pillar"
+          },
+          {
+            "x": 4.0,
+            "z": 0.0,
+            "w": 0.9,
+            "d": 0.9,
+            "kind": "pillar"
+          },
+          {
+            "x": -2.6,
+            "z": -11.0,
+            "w": 0.9,
+            "d": 0.9,
+            "kind": "pillar"
+          },
+          {
+            "x": -2.6,
+            "z": 11.0,
+            "w": 0.9,
+            "d": 0.9,
+            "kind": "pillar"
+          },
+          {
+            "x": 2.6,
+            "z": -11.0,
+            "w": 0.9,
+            "d": 0.9,
+            "kind": "pillar"
+          },
+          {
+            "x": 2.6,
+            "z": 11.0,
+            "w": 0.9,
+            "d": 0.9,
+            "kind": "pillar"
+          },
+          {
+            "x": -11.0,
+            "z": -2.6,
+            "w": 0.9,
+            "d": 0.9,
+            "kind": "pillar"
+          },
+          {
+            "x": -11.0,
+            "z": 2.6,
+            "w": 0.9,
+            "d": 0.9,
+            "kind": "pillar"
+          },
+          {
+            "x": 11.0,
+            "z": -2.6,
+            "w": 0.9,
+            "d": 0.9,
+            "kind": "pillar"
+          },
+          {
+            "x": 11.0,
+            "z": 2.6,
+            "w": 0.9,
+            "d": 0.9,
+            "kind": "pillar"
+          }
         ],
         "decor": [
-          { "x": -9.6, "z": -9.6, "kind": "flowers" }, { "x": -9.6, "z": 9.6, "kind": "flowers" },
-          { "x": 9.6, "z": -9.6, "kind": "flowers" }, { "x": 9.6, "z": 9.6, "kind": "flowers" }
+          {
+            "x": -9.6,
+            "z": -9.6,
+            "kind": "flowers"
+          },
+          {
+            "x": -9.6,
+            "z": 9.6,
+            "kind": "flowers"
+          },
+          {
+            "x": 9.6,
+            "z": -9.6,
+            "kind": "flowers"
+          },
+          {
+            "x": 9.6,
+            "z": 9.6,
+            "kind": "flowers"
+          }
         ]
       },
       {
-        "id": "muralhas", "name": "Muralhas",
-        "zones": { "paulo": [-5.94, -5.94], "apolo": [5.94, -5.94], "cristo": [5.94, 5.94], "cefas": [-5.94, 5.94] },
-        "enemyEntries": [[0.0, -13.1], [0.0, 13.1], [-13.1, 0.0], [13.1, 0.0]],
-        "gifts": [[0.0, -7.6], [0.0, 7.6], [-7.6, 0.0], [7.6, 0.0]],
+        "id": "muralhas",
+        "name": "Muralhas",
+        "zones": {
+          "paulo": [
+            -5.94,
+            -5.94
+          ],
+          "apolo": [
+            5.94,
+            -5.94
+          ],
+          "cristo": [
+            5.94,
+            5.94
+          ],
+          "cefas": [
+            -5.94,
+            5.94
+          ]
+        },
+        "enemyEntries": [
+          [
+            0.0,
+            -13.1
+          ],
+          [
+            0.0,
+            13.1
+          ],
+          [
+            -13.1,
+            0.0
+          ],
+          [
+            13.1,
+            0.0
+          ]
+        ],
+        "gifts": [
+          [
+            0.0,
+            -7.6
+          ],
+          [
+            0.0,
+            7.6
+          ],
+          [
+            -7.6,
+            0.0
+          ],
+          [
+            7.6,
+            0.0
+          ]
+        ],
         "obstacles": [
-          { "x": 0.0, "z": -4.2, "w": 2.0, "d": 1.0, "kind": "wall" }, { "x": 0.0, "z": 4.2, "w": 2.0, "d": 1.0, "kind": "wall" },
-          { "x": -4.2, "z": 0.0, "w": 1.0, "d": 2.0, "kind": "wall" }, { "x": 4.2, "z": 0.0, "w": 1.0, "d": 2.0, "kind": "wall" },
-          { "x": -2.9, "z": -10.9, "w": 1.0, "d": 2.0, "kind": "wall" }, { "x": -2.9, "z": 10.9, "w": 1.0, "d": 2.0, "kind": "wall" },
-          { "x": 2.9, "z": -10.9, "w": 1.0, "d": 2.0, "kind": "wall" }, { "x": 2.9, "z": 10.9, "w": 1.0, "d": 2.0, "kind": "wall" },
-          { "x": -10.9, "z": -2.9, "w": 2.0, "d": 1.0, "kind": "wall" }, { "x": -10.9, "z": 2.9, "w": 2.0, "d": 1.0, "kind": "wall" },
-          { "x": 10.9, "z": -2.9, "w": 2.0, "d": 1.0, "kind": "wall" }, { "x": 10.9, "z": 2.9, "w": 2.0, "d": 1.0, "kind": "wall" }
+          {
+            "x": 0.0,
+            "z": -4.2,
+            "w": 2.0,
+            "d": 1.0,
+            "kind": "wall"
+          },
+          {
+            "x": 0.0,
+            "z": 4.2,
+            "w": 2.0,
+            "d": 1.0,
+            "kind": "wall"
+          },
+          {
+            "x": -4.2,
+            "z": 0.0,
+            "w": 1.0,
+            "d": 2.0,
+            "kind": "wall"
+          },
+          {
+            "x": 4.2,
+            "z": 0.0,
+            "w": 1.0,
+            "d": 2.0,
+            "kind": "wall"
+          },
+          {
+            "x": -2.9,
+            "z": -10.9,
+            "w": 1.0,
+            "d": 2.0,
+            "kind": "wall"
+          },
+          {
+            "x": -2.9,
+            "z": 10.9,
+            "w": 1.0,
+            "d": 2.0,
+            "kind": "wall"
+          },
+          {
+            "x": 2.9,
+            "z": -10.9,
+            "w": 1.0,
+            "d": 2.0,
+            "kind": "wall"
+          },
+          {
+            "x": 2.9,
+            "z": 10.9,
+            "w": 1.0,
+            "d": 2.0,
+            "kind": "wall"
+          },
+          {
+            "x": -10.9,
+            "z": -2.9,
+            "w": 2.0,
+            "d": 1.0,
+            "kind": "wall"
+          },
+          {
+            "x": -10.9,
+            "z": 2.9,
+            "w": 2.0,
+            "d": 1.0,
+            "kind": "wall"
+          },
+          {
+            "x": 10.9,
+            "z": -2.9,
+            "w": 2.0,
+            "d": 1.0,
+            "kind": "wall"
+          },
+          {
+            "x": 10.9,
+            "z": 2.9,
+            "w": 2.0,
+            "d": 1.0,
+            "kind": "wall"
+          }
         ],
         "decor": [
-          { "x": -8.9, "z": -8.9, "kind": "bush" }, { "x": -8.9, "z": 8.9, "kind": "bush" },
-          { "x": 8.9, "z": -8.9, "kind": "bush" }, { "x": 8.9, "z": 8.9, "kind": "bush" }
+          {
+            "x": -8.9,
+            "z": -8.9,
+            "kind": "bush"
+          },
+          {
+            "x": -8.9,
+            "z": 8.9,
+            "kind": "bush"
+          },
+          {
+            "x": 8.9,
+            "z": -8.9,
+            "kind": "bush"
+          },
+          {
+            "x": 8.9,
+            "z": 8.9,
+            "kind": "bush"
+          }
         ]
       },
       {
@@ -123,23 +842,182 @@
         "shape": "rect",
         "half": 9,
         "zoneRadius": 2.6,
-        "zoneLayout": {"random": false},
-        "zones": {"paulo": [-5, -5], "apolo": [5, -5], "cristo": [5, 5], "cefas": [-5, 5]},
-        "enemyEntries": [[0, -8.5], [0, 8.5], [-8.5, 0], [8.5, 0]],
-        "gifts": [[0, -7.5], [0, 7.5], [-7.5, 0], [7.5, 0]],
+        "zoneLayout": {
+          "random": false
+        },
+        "zones": {
+          "paulo": [
+            -5,
+            -5
+          ],
+          "apolo": [
+            5,
+            -5
+          ],
+          "cristo": [
+            5,
+            5
+          ],
+          "cefas": [
+            -5,
+            5
+          ]
+        },
+        "enemyEntries": [
+          [
+            0,
+            -8.5
+          ],
+          [
+            0,
+            8.5
+          ],
+          [
+            -8.5,
+            0
+          ],
+          [
+            8.5,
+            0
+          ]
+        ],
+        "gifts": [
+          [
+            0,
+            -7.5
+          ],
+          [
+            0,
+            7.5
+          ],
+          [
+            -7.5,
+            0
+          ],
+          [
+            7.5,
+            0
+          ]
+        ],
         "obstacles": [
-          {"x": -2.0, "z": -7.9, "w": 1.0, "d": 1.0, "kind": "crates"}, {"x": -2.0, "z": 7.9, "w": 1.0, "d": 1.0, "kind": "crates"},
-          {"x": 2.0, "z": -7.9, "w": 1.0, "d": 1.0, "kind": "crates"}, {"x": 2.0, "z": 7.9, "w": 1.0, "d": 1.0, "kind": "crates"},
-          {"x": -7.9, "z": -2.0, "w": 1.0, "d": 1.0, "kind": "amphorae"}, {"x": -7.9, "z": 2.0, "w": 1.0, "d": 1.0, "kind": "amphorae"},
-          {"x": 7.9, "z": -2.0, "w": 1.0, "d": 1.0, "kind": "amphorae"}, {"x": 7.9, "z": 2.0, "w": 1.0, "d": 1.0, "kind": "amphorae"}
+          {
+            "x": -2.0,
+            "z": -7.9,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "crates"
+          },
+          {
+            "x": -2.0,
+            "z": 7.9,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "crates"
+          },
+          {
+            "x": 2.0,
+            "z": -7.9,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "crates"
+          },
+          {
+            "x": 2.0,
+            "z": 7.9,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "crates"
+          },
+          {
+            "x": -7.9,
+            "z": -2.0,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "amphorae"
+          },
+          {
+            "x": -7.9,
+            "z": 2.0,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "amphorae"
+          },
+          {
+            "x": 7.9,
+            "z": -2.0,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "amphorae"
+          },
+          {
+            "x": 7.9,
+            "z": 2.0,
+            "w": 1.0,
+            "d": 1.0,
+            "kind": "amphorae"
+          }
         ],
         "decor": [
-          {"x": -8.1, "z": -8.1, "kind": "bush"}, {"x": -8.1, "z": 8.1, "kind": "bush"},
-          {"x": 8.1, "z": -8.1, "kind": "bush"}, {"x": 8.1, "z": 8.1, "kind": "bush"},
-          {"x": -4.0, "z": -8.4, "kind": "flowers"}, {"x": -4.0, "z": 8.4, "kind": "flowers"},
-          {"x": 4.0, "z": -8.4, "kind": "flowers"}, {"x": 4.0, "z": 8.4, "kind": "flowers"},
-          {"x": -8.4, "z": -4.0, "kind": "flowers"}, {"x": -8.4, "z": 4.0, "kind": "flowers"},
-          {"x": 8.4, "z": -4.0, "kind": "flowers"}, {"x": 8.4, "z": 4.0, "kind": "flowers"}
+          {
+            "x": -8.1,
+            "z": -8.1,
+            "kind": "bush"
+          },
+          {
+            "x": -8.1,
+            "z": 8.1,
+            "kind": "bush"
+          },
+          {
+            "x": 8.1,
+            "z": -8.1,
+            "kind": "bush"
+          },
+          {
+            "x": 8.1,
+            "z": 8.1,
+            "kind": "bush"
+          },
+          {
+            "x": -4.0,
+            "z": -8.4,
+            "kind": "flowers"
+          },
+          {
+            "x": -4.0,
+            "z": 8.4,
+            "kind": "flowers"
+          },
+          {
+            "x": 4.0,
+            "z": -8.4,
+            "kind": "flowers"
+          },
+          {
+            "x": 4.0,
+            "z": 8.4,
+            "kind": "flowers"
+          },
+          {
+            "x": -8.4,
+            "z": -4.0,
+            "kind": "flowers"
+          },
+          {
+            "x": -8.4,
+            "z": 4.0,
+            "kind": "flowers"
+          },
+          {
+            "x": 8.4,
+            "z": -4.0,
+            "kind": "flowers"
+          },
+          {
+            "x": 8.4,
+            "z": 4.0,
+            "kind": "flowers"
+          }
         ]
       },
       {
@@ -148,27 +1026,174 @@
         "shape": "rect",
         "half": 9,
         "zoneRadius": 2.6,
-        "zoneLayout": {"minCenter": 4.0, "edge": 0.6},
-        "zones": {"paulo": [-5, -5], "apolo": [5, -5], "cristo": [5, 5], "cefas": [-5, 5]},
-        "enemyEntries": [[0, -8.5], [0, 8.5], [-8.5, 0], [8.5, 0]],
-        "gifts": [[0, -6.8], [0, 6.8], [-6.8, 0], [6.8, 0]],
+        "zoneLayout": {
+          "minCenter": 4.0,
+          "edge": 0.6
+        },
+        "zones": {
+          "paulo": [
+            -5,
+            -5
+          ],
+          "apolo": [
+            5,
+            -5
+          ],
+          "cristo": [
+            5,
+            5
+          ],
+          "cefas": [
+            -5,
+            5
+          ]
+        },
+        "enemyEntries": [
+          [
+            0,
+            -8.5
+          ],
+          [
+            0,
+            8.5
+          ],
+          [
+            -8.5,
+            0
+          ],
+          [
+            8.5,
+            0
+          ]
+        ],
+        "gifts": [
+          [
+            0,
+            -6.8
+          ],
+          [
+            0,
+            6.8
+          ],
+          [
+            -6.8,
+            0
+          ],
+          [
+            6.8,
+            0
+          ]
+        ],
         "obstacles": [
-          {"x": -2.3, "z": -8.0, "w": 0.9, "d": 0.9, "kind": "pillar"}, {"x": -2.3, "z": 8.0, "w": 0.9, "d": 0.9, "kind": "pillar"},
-          {"x": 2.3, "z": -8.0, "w": 0.9, "d": 0.9, "kind": "pillar"}, {"x": 2.3, "z": 8.0, "w": 0.9, "d": 0.9, "kind": "pillar"},
-          {"x": -8.0, "z": -2.3, "w": 0.9, "d": 0.9, "kind": "pillar"}, {"x": -8.0, "z": 2.3, "w": 0.9, "d": 0.9, "kind": "pillar"},
-          {"x": 8.0, "z": -2.3, "w": 0.9, "d": 0.9, "kind": "pillar"}, {"x": 8.0, "z": 2.3, "w": 0.9, "d": 0.9, "kind": "pillar"}
+          {
+            "x": -2.3,
+            "z": -8.0,
+            "w": 0.9,
+            "d": 0.9,
+            "kind": "pillar"
+          },
+          {
+            "x": -2.3,
+            "z": 8.0,
+            "w": 0.9,
+            "d": 0.9,
+            "kind": "pillar"
+          },
+          {
+            "x": 2.3,
+            "z": -8.0,
+            "w": 0.9,
+            "d": 0.9,
+            "kind": "pillar"
+          },
+          {
+            "x": 2.3,
+            "z": 8.0,
+            "w": 0.9,
+            "d": 0.9,
+            "kind": "pillar"
+          },
+          {
+            "x": -8.0,
+            "z": -2.3,
+            "w": 0.9,
+            "d": 0.9,
+            "kind": "pillar"
+          },
+          {
+            "x": -8.0,
+            "z": 2.3,
+            "w": 0.9,
+            "d": 0.9,
+            "kind": "pillar"
+          },
+          {
+            "x": 8.0,
+            "z": -2.3,
+            "w": 0.9,
+            "d": 0.9,
+            "kind": "pillar"
+          },
+          {
+            "x": 8.0,
+            "z": 2.3,
+            "w": 0.9,
+            "d": 0.9,
+            "kind": "pillar"
+          }
         ],
         "decor": [
-          {"x": -8.1, "z": -8.1, "kind": "flowers"}, {"x": -8.1, "z": 8.1, "kind": "flowers"},
-          {"x": 8.1, "z": -8.1, "kind": "flowers"}, {"x": 8.1, "z": 8.1, "kind": "flowers"}
+          {
+            "x": -8.1,
+            "z": -8.1,
+            "kind": "flowers"
+          },
+          {
+            "x": -8.1,
+            "z": 8.1,
+            "kind": "flowers"
+          },
+          {
+            "x": 8.1,
+            "z": -8.1,
+            "kind": "flowers"
+          },
+          {
+            "x": 8.1,
+            "z": 8.1,
+            "kind": "flowers"
+          }
         ]
       }
     ],
-    "gossip": { "speed": 4.2, "spawnAfter": 6, "respawn": 7, "size": 1 },
-    "puffed": { "speed": 1.6, "spawnAfter": 12, "respawn": 12, "size": 1, "maxSize": 2.4, "minSize": 0.35, "shrinkRate": 0.35, "shrinkLove": 2 },
-    "score": { "perSecond": 10, "perLove": 100, "perPerfect": 50, "noRetaliationBonus": 300 },
+    "gossip": {
+      "speed": 4.2,
+      "spawnAfter": 6,
+      "respawn": 7,
+      "size": 1
+    },
+    "puffed": {
+      "speed": 1.6,
+      "spawnAfter": 12,
+      "respawn": 12,
+      "size": 1,
+      "maxSize": 2.4,
+      "minSize": 0.35,
+      "shrinkRate": 0.35,
+      "shrinkLove": 2
+    },
+    "score": {
+      "perSecond": 10,
+      "perLove": 100,
+      "perPerfect": 50,
+      "noRetaliationBonus": 300
+    },
     "heroBonus": {
-      "revive": 1, "timeMul": 1.1, "timingWindowMul": 1.15, "lives": 1, "firstMistakeShield": 1,
+      "revive": 1,
+      "timeMul": 1.1,
+      "timingWindowMul": 1.15,
+      "lives": 1,
+      "firstMistakeShield": 1,
       "texts": {
         "revive": "Uma vez por partida, ao perder, continua de graça.",
         "firstMistakeShield": "A primeira palavra dura que te acertar não tira Amor.",
@@ -179,46 +1204,217 @@
     },
     "_resultVersesComment": "Versículo da tela final: sorteado desta lista a cada partida (sem repetir o último). Texto do Pe. Matos Soares (domínio público); polonês (Gdańska) em locale-pl.json.",
     "resultVerses": [
-      {"ref": "1 Co 1:9", "text": "Fiel é Deus, pelo qual fostes chamados à sociedade de seu Filho Jesus Cristo Nosso Senhor."},
-      {"ref": "1 Co 3:6", "text": "Eu plantei. Apolo regou, mas Deus é que deu o crescimento."},
-      {"ref": "1 Co 3:9", "text": "Efetivamente, somos cooperadores de Deus. Vós sois cultura de Deus, sois edifício de Deus."},
-      {"ref": "1 Co 10:17", "text": "Visto que há um só pão, nós, embora muitos, formamos um só corpo, nós todos que participamos do mesmo pão."},
-      {"ref": "1 Co 12:12", "text": "Do mesmo modo que o corpo é um e tem muitos membros, mas todos os membros do corpo, embora sejam muitos, são contudo um só corpo, assim é também Cristo."},
-      {"ref": "1 Co 12:26", "text": "Se um membro sofre, todos os membros sofrem com ele; se um membro recebe glória, todos os membros se regozijam com ele."},
-      {"ref": "1 Co 12:27", "text": "Ora vós sois corpo de Cristo, e cada um, por sua parte, um dos seus membros."},
-      {"ref": "1 Co 13:4", "text": "A caridade é paciente, é benéfica; a caridade não é invejosa, não é temerária; não se ensoberbece."},
-      {"ref": "1 Co 13:7", "text": "Tudo desculpa, tudo crê, tudo espera, tudo sofre."},
-      {"ref": "1 Co 13:13", "text": "Agora permanecem (como necessárias para todos) estas três coisas: a fé, a esperança, a caridade; porém, a maior delas é a caridade."},
-      {"ref": "1 Co 15:58", "text": "Portanto, meus amados Irmãos, sede firmes e constantes, trabalhando sempre cada vez mais na obra do Senhor, sabendo que o vosso trabalho não é vão no Senhor."},
-      {"ref": "1 Co 16:14", "text": "Todas as vossas obras sejam feitas em caridade."}
+      {
+        "ref": "1 Co 1:9",
+        "text": "Fiel é Deus, pelo qual fostes chamados à sociedade de seu Filho Jesus Cristo Nosso Senhor."
+      },
+      {
+        "ref": "1 Co 3:6",
+        "text": "Eu plantei. Apolo regou, mas Deus é que deu o crescimento."
+      },
+      {
+        "ref": "1 Co 3:9",
+        "text": "Efetivamente, somos cooperadores de Deus. Vós sois cultura de Deus, sois edifício de Deus."
+      },
+      {
+        "ref": "1 Co 10:17",
+        "text": "Visto que há um só pão, nós, embora muitos, formamos um só corpo, nós todos que participamos do mesmo pão."
+      },
+      {
+        "ref": "1 Co 12:12",
+        "text": "Do mesmo modo que o corpo é um e tem muitos membros, mas todos os membros do corpo, embora sejam muitos, são contudo um só corpo, assim é também Cristo."
+      },
+      {
+        "ref": "1 Co 12:26",
+        "text": "Se um membro sofre, todos os membros sofrem com ele; se um membro recebe glória, todos os membros se regozijam com ele."
+      },
+      {
+        "ref": "1 Co 12:27",
+        "text": "Ora vós sois corpo de Cristo, e cada um, por sua parte, um dos seus membros."
+      },
+      {
+        "ref": "1 Co 13:4",
+        "text": "A caridade é paciente, é benéfica; a caridade não é invejosa, não é temerária; não se ensoberbece."
+      },
+      {
+        "ref": "1 Co 13:7",
+        "text": "Tudo desculpa, tudo crê, tudo espera, tudo sofre."
+      },
+      {
+        "ref": "1 Co 13:13",
+        "text": "Agora permanecem (como necessárias para todos) estas três coisas: a fé, a esperança, a caridade; porém, a maior delas é a caridade."
+      },
+      {
+        "ref": "1 Co 15:58",
+        "text": "Portanto, meus amados Irmãos, sede firmes e constantes, trabalhando sempre cada vez mais na obra do Senhor, sabendo que o vosso trabalho não é vão no Senhor."
+      },
+      {
+        "ref": "1 Co 16:14",
+        "text": "Todas as vossas obras sejam feitas em caridade."
+      }
     ],
     "byBox": {
-      "1": { "zones": ["cefas"], "timeLimit": 90 },
-      "2": { "zones": ["cefas", "paulo"], "timeLimit": 90 },
-      "3": { "zones": ["paulo", "apolo", "cefas", "cristo"], "enemies": ["gossip"], "timeLimit": 105 },
-      "4": { "zones": ["paulo", "apolo", "cefas", "cristo"], "enemies": ["gossip"], "giftTypes": ["prophecy", "knowledge", "tongues", "interpretation"], "timeLimit": 110 },
-      "5": { "zones": ["paulo", "apolo", "cefas", "cristo"], "enemies": ["gossip", "puffed"], "giftTypes": ["prophecy", "knowledge", "tongues", "interpretation"], "timeLimit": 115 },
-      "6": { "zones": ["paulo", "apolo", "cefas", "cristo"], "enemies": ["gossip", "puffed"], "giftTypes": ["prophecy", "knowledge", "tongues", "interpretation"], "timeLimit": 110, "fireMul": 1.15, "speedMul": 1.1 }
+      "1": {
+        "zones": [
+          "cefas"
+        ],
+        "timeLimit": 90
+      },
+      "2": {
+        "zones": [
+          "cefas",
+          "paulo"
+        ],
+        "timeLimit": 90
+      },
+      "3": {
+        "zones": [
+          "paulo",
+          "apolo",
+          "cefas",
+          "cristo"
+        ],
+        "enemies": [
+          "gossip"
+        ],
+        "timeLimit": 105
+      },
+      "4": {
+        "zones": [
+          "paulo",
+          "apolo",
+          "cefas",
+          "cristo"
+        ],
+        "enemies": [
+          "gossip"
+        ],
+        "giftTypes": [
+          "prophecy",
+          "knowledge",
+          "tongues",
+          "interpretation"
+        ],
+        "timeLimit": 110
+      },
+      "5": {
+        "zones": [
+          "paulo",
+          "apolo",
+          "cefas",
+          "cristo"
+        ],
+        "enemies": [
+          "gossip",
+          "puffed"
+        ],
+        "giftTypes": [
+          "prophecy",
+          "knowledge",
+          "tongues",
+          "interpretation"
+        ],
+        "timeLimit": 115
+      },
+      "6": {
+        "zones": [
+          "paulo",
+          "apolo",
+          "cefas",
+          "cristo"
+        ],
+        "enemies": [
+          "gossip",
+          "puffed"
+        ],
+        "giftTypes": [
+          "prophecy",
+          "knowledge",
+          "tongues",
+          "interpretation"
+        ],
+        "timeLimit": 110,
+        "fireMul": 1.15,
+        "speedMul": 1.1
+      }
     },
-    "beyond": { "speedMul": 0.05, "fireMul": 0.06, "timeLimit": -3, "minTime": 80, "maxExtra": 24 },
+    "beyond": {
+      "speedMul": 0.05,
+      "fireMul": 0.06,
+      "timeLimit": -3,
+      "minTime": 80,
+      "maxExtra": 24
+    },
     "versus": {
       "_comment": "Multiplayer 1 contra 1: Reconciliador x Fofoqueiro (jogador). journey = jornada usada como base; round sobrescreve. Velocidades em u/s, tempos em s. moveSlack = folga de velocidade aceita do celular; maxRewind/netGrace = compensação do atraso da rede no ABENÇOAR.",
       "journey": 4,
-      "round": { "zones": ["paulo", "apolo", "cefas", "cristo"], "enemies": [], "giftTypes": ["prophecy", "knowledge", "tongues", "interpretation"], "timeLimit": 90 },
+      "round": {
+        "zones": [
+          "paulo",
+          "apolo",
+          "cefas",
+          "cristo"
+        ],
+        "enemies": [],
+        "giftTypes": [
+          "prophecy",
+          "knowledge",
+          "tongues",
+          "interpretation"
+        ],
+        "timeLimit": 90
+      },
       "reconcilerSpeed": 6,
       "moveSlack": 1.15,
       "maxRewind": 0.3,
       "netGrace": 0.15,
-      "gossip": { "speed": 5.5 },
-      "hide": { "seconds": 5, "cooldown": 15, "firstCooldown": 5 },
-      "rumor": { "seconds": 6, "cooldown": 12, "firstCooldown": 6, "drain": 0.05 },
-      "bless": { "range": 1.5, "shameSeconds": 3, "shameSlow": 0.5, "love": 0.1 },
-      "retaliate": { "range": 3, "stun": 1, "fastSeconds": 4, "fastMul": 1.4, "cooldown": 2 },
-      "score": { "perDrained": 100, "perRumor": 40, "neverBlessedBonus": 200, "winBonus": 400 },
-      "matchmaking": { "botAfterSeconds": 30, "reconnectSeconds": 20 },
+      "gossip": {
+        "speed": 5.5
+      },
+      "hide": {
+        "seconds": 5,
+        "cooldown": 15,
+        "firstCooldown": 5
+      },
+      "rumor": {
+        "seconds": 6,
+        "cooldown": 12,
+        "firstCooldown": 6,
+        "drain": 0.05
+      },
+      "bless": {
+        "range": 1.5,
+        "shameSeconds": 3,
+        "shameSlow": 0.5,
+        "love": 0.1
+      },
+      "retaliate": {
+        "range": 3,
+        "stun": 1,
+        "fastSeconds": 4,
+        "fastMul": 1.4,
+        "cooldown": 2
+      },
+      "score": {
+        "perDrained": 100,
+        "perRumor": 40,
+        "neverBlessedBonus": 200,
+        "winBonus": 400
+      },
+      "matchmaking": {
+        "botAfterSeconds": 30,
+        "reconnectSeconds": 20
+      },
       "lessons": {
         "reconciler": {
-          "order": ["schism", "won", "blessed", "retaliated", "time", "love"],
+          "order": [
+            "schism",
+            "won",
+            "blessed",
+            "retaliated",
+            "time",
+            "love"
+          ],
           "text": {
             "schism": "Um boato bastou para um grupo ir embora. Paulo temia encontrar em Corinto contendas e mexericos (2 Co 12:20).",
             "won": "Você uniu a igreja mesmo com o mexerico correndo solto. Era isso que Paulo pedia: que não haja divisões entre vós (1 Co 1:10).",
@@ -230,7 +1426,12 @@
           }
         },
         "gossip": {
-          "order": ["won", "lost", "blessed", "rumors"],
+          "order": [
+            "won",
+            "lost",
+            "blessed",
+            "rumors"
+          ],
           "text": {
             "won": "Você dividiu a igreja. Era exatamente isso que Paulo temia encontrar em Corinto: contendas e mexericos (2 Co 12:20).",
             "lost": "Desta vez a unidade venceu o mexerico: a caridade tudo desculpa (1 Co 13:7).",
@@ -242,50 +1443,198 @@
       }
     },
     "journeys": {
-      "1": { "title": "Um grupo só", "goal": "Entre na zona, desvie e abençoe." },
-      "2": { "title": "Duas zonas", "goal": "Uma esvazia enquanto você está na outra." },
-      "3": { "title": "O Fofoqueiro", "goal": "Quatro grupos e alguém espalhando divisão." },
-      "4": { "title": "Os dons", "goal": "Dons valem pelo Amor. Sem Amor, só barulho." },
-      "5": { "title": "O Inchado", "goal": "Com Amor alto, o orgulho murcha." },
-      "6": { "title": "A igreja inteira", "goal": "Mais palavras, mais rápido." }
+      "1": {
+        "title": "Um grupo só",
+        "goal": "Entre na zona, desvie e abençoe."
+      },
+      "2": {
+        "title": "Duas zonas",
+        "goal": "Uma esvazia enquanto você está na outra."
+      },
+      "3": {
+        "title": "O Fofoqueiro",
+        "goal": "Quatro grupos e alguém espalhando divisão."
+      },
+      "4": {
+        "title": "Os dons",
+        "goal": "Dons valem pelo Amor. Sem Amor, só barulho."
+      },
+      "5": {
+        "title": "O Inchado",
+        "goal": "Com Amor alto, o orgulho murcha."
+      },
+      "6": {
+        "title": "A igreja inteira",
+        "goal": "Mais palavras, mais rápido."
+      }
     },
     "zones": {
-      "paulo": { "name": "de Paulo", "color": "#62a8ff", "x": -5, "z": -5, "ownCharacter": "saintpaul", "ownCharacterFireMul": 1.4,
-        "words": ["eu sou de Paulo", "orgulho", "partido", "contenda", "rivalidade"] },
-      "apolo": { "name": "de Apolo", "color": "#c084fc", "x": 5, "z": -5, "fireMul": 1.6, "speedMul": 1.25,
-        "words": ["eloquência", "sabedoria", "discurso", "vaidade", "soberba", "retórica"] },
-      "cefas": { "name": "de Cefas", "color": "#f4a261", "x": -5, "z": 5, "fireMul": 0.6, "speedMul": 0.7, "fillMul": 0.7, "drainMul": 0.5,
-        "words": ["tradição", "lei", "costume", "julgamento"] },
-      "cristo": { "name": "de Cristo", "color": "#6ee7b7", "x": 5, "z": 5, "homing": 1.6,
-        "words": ["os verdadeiros", "puros", "superiores", "inveja", "desprezo"] }
+      "paulo": {
+        "name": "de Paulo",
+        "color": "#62a8ff",
+        "x": -5,
+        "z": -5,
+        "ownCharacter": "saintpaul",
+        "ownCharacterFireMul": 1.4,
+        "words": [
+          "eu sou de Paulo",
+          "orgulho",
+          "partido",
+          "contenda",
+          "rivalidade"
+        ]
+      },
+      "apolo": {
+        "name": "de Apolo",
+        "color": "#c084fc",
+        "x": 5,
+        "z": -5,
+        "fireMul": 1.6,
+        "speedMul": 1.25,
+        "words": [
+          "eloquência",
+          "sabedoria",
+          "discurso",
+          "vaidade",
+          "soberba",
+          "retórica"
+        ]
+      },
+      "cefas": {
+        "name": "de Cefas",
+        "color": "#f4a261",
+        "x": -5,
+        "z": 5,
+        "fireMul": 0.6,
+        "speedMul": 0.7,
+        "fillMul": 0.7,
+        "drainMul": 0.5,
+        "words": [
+          "tradição",
+          "lei",
+          "costume",
+          "julgamento"
+        ]
+      },
+      "cristo": {
+        "name": "de Cristo",
+        "color": "#6ee7b7",
+        "x": 5,
+        "z": 5,
+        "homing": 1.6,
+        "words": [
+          "os verdadeiros",
+          "puros",
+          "superiores",
+          "inveja",
+          "desprezo"
+        ]
+      }
     },
     "neighbors": {
-      "paulo": ["apolo", "cefas"], "apolo": ["paulo", "cristo"],
-      "cefas": ["paulo", "cristo"], "cristo": ["apolo", "cefas"]
+      "paulo": [
+        "apolo",
+        "cefas"
+      ],
+      "apolo": [
+        "paulo",
+        "cristo"
+      ],
+      "cefas": [
+        "paulo",
+        "cristo"
+      ],
+      "cristo": [
+        "apolo",
+        "cefas"
+      ]
     },
     "giftDefs": {
-      "prophecy": { "name": "Profecia", "icon": "👁️", "color": "#ffd166" },
-      "knowledge": { "name": "Conhecimento", "icon": "📘", "color": "#73d2de" },
-      "tongues": { "name": "Línguas", "icon": "🗣️", "color": "#ff8fab" },
-      "interpretation": { "name": "Interpretação", "icon": "👂", "color": "#b8f2a1" }
+      "prophecy": {
+        "name": "Profecia",
+        "icon": "👁️",
+        "color": "#ffd166"
+      },
+      "knowledge": {
+        "name": "Conhecimento",
+        "icon": "📘",
+        "color": "#73d2de"
+      },
+      "tongues": {
+        "name": "Línguas",
+        "icon": "🗣️",
+        "color": "#ff8fab"
+      },
+      "interpretation": {
+        "name": "Interpretação",
+        "icon": "👂",
+        "color": "#b8f2a1"
+      }
     },
     "verses": {
-      "opening": { "ref": "1 Co 1:10", "text": "Que digais todos o mesmo e que entre vós não haja discórdias, mas vivei em perfeita harmonia no mesmo espírito e no mesmo parecer." },
-      "factions": { "ref": "1 Co 1:12", "text": "“Eu sou de Paulo! Eu de Apolo! Eu de Cefas! Eu de Cristo.”" },
-      "pauloZone": { "ref": "1 Co 1:13", "text": "Está dividido Cristo? Porventura Paulo foi crucificado por vós?" },
-      "perfect": { "ref": "1 Co 4:12", "text": "Amaldiçoam-nos, e bendizemos." },
-      "retaliate": { "ref": "1 Co 13:5", "text": "Não se irrita, não guarda ressentimento pelo mal sofrido." },
-      "gong": { "ref": "1 Co 13:1", "text": "Se não tiver caridade, sou como um bronze que soa, ou como um címbalo que tine." },
-      "puffGrow": { "ref": "1 Co 8:1", "text": "A ciência incha, mas a caridade edifica." },
-      "puffedContest": { "ref": "1 Co 13:4", "text": "A caridade não é invejosa, não é temerária; não se ensoberbece." },
-      "tonguesAlone": { "ref": "1 Co 14:28", "text": "Se não houver intérprete, estejam calados na Igreja." },
-      "interpretation": { "ref": "1 Co 14:27", "text": "…e haja um que interprete." },
-      "united": { "ref": "1 Co 12:26", "text": "Se um membro recebe glória, todos os membros se regozijam com ele." },
-      "won": { "ref": "1 Co 10:17", "text": "Há um só pão, nós, embora muitos, formamos um só corpo." }
+      "opening": {
+        "ref": "1 Co 1:10",
+        "text": "Que digais todos o mesmo e que entre vós não haja discórdias, mas vivei em perfeita harmonia no mesmo espírito e no mesmo parecer."
+      },
+      "factions": {
+        "ref": "1 Co 1:12",
+        "text": "“Eu sou de Paulo! Eu de Apolo! Eu de Cefas! Eu de Cristo.”"
+      },
+      "pauloZone": {
+        "ref": "1 Co 1:13",
+        "text": "Está dividido Cristo? Porventura Paulo foi crucificado por vós?"
+      },
+      "perfect": {
+        "ref": "1 Co 4:12",
+        "text": "Amaldiçoam-nos, e bendizemos."
+      },
+      "retaliate": {
+        "ref": "1 Co 13:5",
+        "text": "Não se irrita, não guarda ressentimento pelo mal sofrido."
+      },
+      "gong": {
+        "ref": "1 Co 13:1",
+        "text": "Se não tiver caridade, sou como um bronze que soa, ou como um címbalo que tine."
+      },
+      "puffGrow": {
+        "ref": "1 Co 8:1",
+        "text": "A ciência incha, mas a caridade edifica."
+      },
+      "puffedContest": {
+        "ref": "1 Co 13:4",
+        "text": "A caridade não é invejosa, não é temerária; não se ensoberbece."
+      },
+      "tonguesAlone": {
+        "ref": "1 Co 14:28",
+        "text": "Se não houver intérprete, estejam calados na Igreja."
+      },
+      "interpretation": {
+        "ref": "1 Co 14:27",
+        "text": "…e haja um que interprete."
+      },
+      "united": {
+        "ref": "1 Co 12:26",
+        "text": "Se um membro recebe glória, todos os membros se regozijam com ele."
+      },
+      "won": {
+        "ref": "1 Co 10:17",
+        "text": "Há um só pão, nós, embora muitos, formamos um só corpo."
+      }
     },
     "lessons": {
       "perfectMin": 3,
-      "order": ["schism", "love", "time", "retaliate", "gong", "tonguesAlone", "puffGrew", "perfect", "interpreted", "won"],
+      "order": [
+        "schism",
+        "love",
+        "time",
+        "retaliate",
+        "gong",
+        "tonguesAlone",
+        "puffGrew",
+        "perfect",
+        "interpreted",
+        "won"
+      ],
       "text": {
         "schism": "O grupo {zone} foi embora quando a unidade chegou a zero. Paulo pediu: “que entre vós não haja discórdias” (1 Co 1:10).",
         "love": "Sem Amor, cada palavra dura feriu de verdade. “A caridade é paciente” (1 Co 13:4).",
@@ -382,7 +1731,11 @@
       "oliveNeed": 3
     },
     "heroBonus": {
-      "revive": 1, "timeMul": 1.1, "oliveMul": 1.15, "livesMoves": 3, "firstMistakeShield": 1,
+      "revive": 1,
+      "timeMul": 1.1,
+      "oliveMul": 1.15,
+      "livesMoves": 3,
+      "firstMistakeShield": 1,
       "texts": {
         "revive": "Uma vez por partida, ao perder, continua de graça.",
         "firstMistakeShield": "A primeira jogada que não ajuda as metas não gasta jogada nem espalha pedra.",
@@ -393,39 +1746,491 @@
     },
     "_resultVersesComment": "Versículo da tela final: sorteado desta lista a cada partida (sem repetir o último). Texto do Pe. Matos Soares (domínio público); polonês (Gdańska) em locale-pl.json.",
     "resultVerses": [
-      {"ref": "Rm 5:1", "text": "Justificados, pois, pela fé, tenhamos paz com Deus, por meio de Nosso Senhor Jesus Cristo."},
-      {"ref": "Rm 5:8", "text": "Mas Deus manifesta a sua caridade para connosco, porque, quando ainda éramos pecadores, então morreu Cristo por nós."},
-      {"ref": "Rm 8:28", "text": "Ora nós sabemos que todas as coisas concorrem para o bem daqueles que amam a Deus, para o bem daqueles que, segundo o seu desígnio, foram chamados."},
-      {"ref": "Rm 8:31", "text": "Que diremos, pois, à vista destas coisas? Se Deus é por nós, quem será contra nós?"},
-      {"ref": "Rm 12:5", "text": "Assim, ainda que muitos, somos um só corpo em Cristo, e todos, membros uns dos outros."},
-      {"ref": "Rm 12:10", "text": "Amai-vos reciprocamente com caridade fraternal, adiantando-vos em honrar uns aos outros."},
-      {"ref": "Rm 12:12", "text": "Alegres na esperança; pacientes na tribulação; perseverantes na oração."},
-      {"ref": "Rm 12:21", "text": "Não te deixes vencer do mal, mas vence o mal com o bem."},
-      {"ref": "Rm 13:10", "text": "A caridade não faz mal ao próximo. Logo, o amor é o complemento da lei."},
-      {"ref": "Rm 14:19", "text": "Sigamos, pois, as coisas que contribuem para a paz e para a edificação mútua."},
-      {"ref": "Rm 15:5", "text": "O Deus da paciência e da consolação vos conceda ter uns para com os outros os mesmos sentimentos segundo Jesus Cristo."},
-      {"ref": "Rm 15:7", "text": "Por isso, acolhei-vos uns aos outros, como também Cristo vos acolheu para glória de Deus."},
-      {"ref": "Rm 15:13", "text": "O Deus, pois, da esperança vos encha de todo o gozo e de paz na (vossa) fé, para que abundeis na esperança pela virtude do Espírito Santo."}
+      {
+        "ref": "Rm 5:1",
+        "text": "Justificados, pois, pela fé, tenhamos paz com Deus, por meio de Nosso Senhor Jesus Cristo."
+      },
+      {
+        "ref": "Rm 5:8",
+        "text": "Mas Deus manifesta a sua caridade para connosco, porque, quando ainda éramos pecadores, então morreu Cristo por nós."
+      },
+      {
+        "ref": "Rm 8:28",
+        "text": "Ora nós sabemos que todas as coisas concorrem para o bem daqueles que amam a Deus, para o bem daqueles que, segundo o seu desígnio, foram chamados."
+      },
+      {
+        "ref": "Rm 8:31",
+        "text": "Que diremos, pois, à vista destas coisas? Se Deus é por nós, quem será contra nós?"
+      },
+      {
+        "ref": "Rm 12:5",
+        "text": "Assim, ainda que muitos, somos um só corpo em Cristo, e todos, membros uns dos outros."
+      },
+      {
+        "ref": "Rm 12:10",
+        "text": "Amai-vos reciprocamente com caridade fraternal, adiantando-vos em honrar uns aos outros."
+      },
+      {
+        "ref": "Rm 12:12",
+        "text": "Alegres na esperança; pacientes na tribulação; perseverantes na oração."
+      },
+      {
+        "ref": "Rm 12:21",
+        "text": "Não te deixes vencer do mal, mas vence o mal com o bem."
+      },
+      {
+        "ref": "Rm 13:10",
+        "text": "A caridade não faz mal ao próximo. Logo, o amor é o complemento da lei."
+      },
+      {
+        "ref": "Rm 14:19",
+        "text": "Sigamos, pois, as coisas que contribuem para a paz e para a edificação mútua."
+      },
+      {
+        "ref": "Rm 15:5",
+        "text": "O Deus da paciência e da consolação vos conceda ter uns para com os outros os mesmos sentimentos segundo Jesus Cristo."
+      },
+      {
+        "ref": "Rm 15:7",
+        "text": "Por isso, acolhei-vos uns aos outros, como também Cristo vos acolheu para glória de Deus."
+      },
+      {
+        "ref": "Rm 15:13",
+        "text": "O Deus, pois, da esperança vos encha de todo o gozo e de paz na (vossa) fé, para que abundeis na esperança pela virtude do Espírito Santo."
+      }
     ],
     "byBox": {
-      "1": { "kinds": 4, "moves": 12, "goals": [{ "type": "collect", "kind": "menorah", "need": 45 }, { "type": "collect", "kind": "laurel", "need": 45 }], "stars": [9500, 11000] },
-      "2": { "kinds": 4, "moves": 12, "goals": [{ "type": "graft", "need": 8 }], "stars": [8500, 12000] },
-      "3": { "kinds": 5, "moves": 16, "stones": 10, "goals": [{ "type": "stones", "need": 10 }, { "type": "graft", "need": 4 }], "stars": [5000, 6000] },
-      "4": { "kinds": 5, "moves": 19, "time": 120, "stones": 8, "spread": true, "goals": [{ "type": "stones", "need": 8 }, { "type": "collect", "kind": "scroll", "need": 35 }], "stars": [7500, 9000] },
-      "5": { "kinds": 5, "moves": 18, "time": 110, "stones": 6, "spread": true, "goals": [{ "type": "special", "need": 6 }, { "type": "graft", "need": 4 }], "stars": [6000, 7500] },
-      "6": { "kinds": 6, "moves": 24, "time": 140, "stones": 6, "stoneHp": 2, "spread": true, "goals": [{ "type": "stones", "need": 6 }, { "type": "collect", "kind": "tablets", "need": 22 }, { "type": "collect", "kind": "grapes", "need": 22 }], "stars": [5500, 8500] }
+      "1": {
+        "kinds": 4,
+        "moves": 12,
+        "goals": [
+          {
+            "type": "collect",
+            "kind": "menorah",
+            "need": 45
+          },
+          {
+            "type": "collect",
+            "kind": "laurel",
+            "need": 45
+          }
+        ],
+        "stars": [
+          9500,
+          11000
+        ]
+      },
+      "2": {
+        "kinds": 4,
+        "moves": 12,
+        "goals": [
+          {
+            "type": "graft",
+            "need": 8
+          }
+        ],
+        "stars": [
+          8500,
+          12000
+        ]
+      },
+      "3": {
+        "kinds": 5,
+        "moves": 16,
+        "stones": 10,
+        "goals": [
+          {
+            "type": "stones",
+            "need": 10
+          },
+          {
+            "type": "graft",
+            "need": 4
+          }
+        ],
+        "stars": [
+          5000,
+          6000
+        ]
+      },
+      "4": {
+        "kinds": 5,
+        "moves": 19,
+        "time": 120,
+        "stones": 8,
+        "spread": true,
+        "goals": [
+          {
+            "type": "stones",
+            "need": 8
+          },
+          {
+            "type": "collect",
+            "kind": "scroll",
+            "need": 35
+          }
+        ],
+        "stars": [
+          7500,
+          9000
+        ]
+      },
+      "5": {
+        "kinds": 5,
+        "moves": 18,
+        "time": 110,
+        "stones": 6,
+        "spread": true,
+        "goals": [
+          {
+            "type": "special",
+            "need": 6
+          },
+          {
+            "type": "graft",
+            "need": 4
+          }
+        ],
+        "stars": [
+          6000,
+          7500
+        ]
+      },
+      "6": {
+        "kinds": 6,
+        "moves": 24,
+        "time": 140,
+        "stones": 6,
+        "stoneHp": 2,
+        "spread": true,
+        "goals": [
+          {
+            "type": "stones",
+            "need": 6
+          },
+          {
+            "type": "collect",
+            "kind": "tablets",
+            "need": 22
+          },
+          {
+            "type": "collect",
+            "kind": "grapes",
+            "need": 22
+          }
+        ],
+        "stars": [
+          5500,
+          8500
+        ]
+      }
     },
-    "beyond": { "moves": -0.5, "minMoves": 20, "need": 0.05, "maxNeed": 0.5, "time": -4, "minTime": 90,
+    "beyond": {
+      "moves": -0.5,
+      "minMoves": 20,
+      "need": 0.05,
+      "maxNeed": 0.5,
+      "time": -4,
+      "minTime": 90,
       "_templatesComment": "Da 7ª jornada em diante, cada jornada usa um destes modelos (sorteados pela semente da volta, sem repetir em seguida). kind \"j\"/\"g\" = um tipo daquele povo, sorteado pela jornada. A dificuldade sobe com need/moves/time acima até o teto.",
       "templates": [
-        {"id": "pedras-enxertos", "title": "Pedras e enxertos", "goal": "Quebre as pedras e faça enxertos.", "kinds": 6, "moves": 24, "time": 140, "stones": 7, "stoneHp": 1, "spread": true, "goals": [{"type": "stones", "need": 7}, {"type": "graft", "need": 4}], "stars": [5500, 6500]},
-        {"id": "dois-povos", "title": "Dois povos, muitas peças", "goal": "Junte muitas peças de judeus e de gentios.", "kinds": 5, "moves": 24, "time": 0, "stones": 0, "goals": [{"type": "collect", "kind": "j", "need": 28}, {"type": "collect", "kind": "g", "need": 28}], "stars": [5800, 6800]},
-        {"id": "pomba-ramo", "title": "A pomba e o ramo", "goal": "Faça especiais e enxertos.", "kinds": 6, "moves": 24, "time": 140, "stones": 0, "stoneHp": 1, "spread": false, "goals": [{"type": "special", "need": 5}, {"type": "graft", "need": 3}], "stars": [5500, 6200]},
-        {"id": "uma-oliveira", "title": "Uma só oliveira", "goal": "Pedras duras, peças dos dois povos e enxertos.", "kinds": 6, "moves": 24, "time": 140, "stones": 6, "stoneHp": 2, "spread": true, "goals": [{"type": "stones", "need": 6}, {"type": "collect", "kind": "j", "need": 20}, {"type": "collect", "kind": "g", "need": 20}], "stars": [5000, 8000]},
-        {"id": "muitos-enxertos", "title": "Enxertados", "goal": "Muitos enxertos: os dois povos na mesma jogada.", "kinds": 5, "moves": 22, "time": 0, "stones": 0, "goals": [{"type": "graft", "need": 8}], "stars": [7800, 9300]},
-        {"id": "pedras-duras", "title": "Não julgueis", "goal": "Pedras duras que se espalham: quebre todas.", "kinds": 5, "moves": 22, "time": 140, "stones": 14, "stoneHp": 2, "spread": true, "goals": [{"type": "stones", "need": 14}, {"type": "graft", "need": 4}], "stars": [6500, 8000]},
-        {"id": "pontos", "title": "Fruto abundante", "goal": "Faça muitos pontos e alguns enxertos.", "kinds": 6, "moves": 24, "time": 0, "stones": 0, "goals": [{"type": "score", "need": 2400}, {"type": "graft", "need": 2}], "stars": [4000, 4600]}
-      ] },
+        {
+          "id": "pedras-enxertos",
+          "title": "Pedras e enxertos",
+          "goal": "Quebre as pedras e faça enxertos.",
+          "kinds": 6,
+          "moves": 24,
+          "time": 140,
+          "stones": 7,
+          "stoneHp": 1,
+          "spread": true,
+          "goals": [
+            {
+              "type": "stones",
+              "need": 7
+            },
+            {
+              "type": "graft",
+              "need": 4
+            }
+          ],
+          "stars": [
+            5500,
+            6500
+          ]
+        },
+        {
+          "id": "dois-povos",
+          "title": "Dois povos, muitas peças",
+          "goal": "Junte muitas peças de judeus e de gentios.",
+          "kinds": 5,
+          "moves": 24,
+          "time": 0,
+          "stones": 0,
+          "goals": [
+            {
+              "type": "collect",
+              "kind": "j",
+              "need": 28
+            },
+            {
+              "type": "collect",
+              "kind": "g",
+              "need": 28
+            }
+          ],
+          "stars": [
+            5800,
+            6800
+          ]
+        },
+        {
+          "id": "pomba-ramo",
+          "title": "A pomba e o ramo",
+          "goal": "Faça especiais e enxertos.",
+          "kinds": 6,
+          "moves": 24,
+          "time": 140,
+          "stones": 0,
+          "stoneHp": 1,
+          "spread": false,
+          "goals": [
+            {
+              "type": "special",
+              "need": 5
+            },
+            {
+              "type": "graft",
+              "need": 3
+            }
+          ],
+          "stars": [
+            5500,
+            6200
+          ]
+        },
+        {
+          "id": "uma-oliveira",
+          "title": "Uma só oliveira",
+          "goal": "Pedras duras, peças dos dois povos e enxertos.",
+          "kinds": 6,
+          "moves": 24,
+          "time": 140,
+          "stones": 6,
+          "stoneHp": 2,
+          "spread": true,
+          "goals": [
+            {
+              "type": "stones",
+              "need": 6
+            },
+            {
+              "type": "collect",
+              "kind": "j",
+              "need": 20
+            },
+            {
+              "type": "collect",
+              "kind": "g",
+              "need": 20
+            }
+          ],
+          "stars": [
+            5000,
+            8000
+          ]
+        },
+        {
+          "id": "muitos-enxertos",
+          "title": "Enxertados",
+          "goal": "Muitos enxertos: os dois povos na mesma jogada.",
+          "kinds": 5,
+          "moves": 22,
+          "time": 0,
+          "stones": 0,
+          "goals": [
+            {
+              "type": "graft",
+              "need": 8
+            }
+          ],
+          "stars": [
+            7800,
+            9300
+          ]
+        },
+        {
+          "id": "pedras-duras",
+          "title": "Não julgueis",
+          "goal": "Pedras duras que se espalham: quebre todas.",
+          "kinds": 5,
+          "moves": 22,
+          "time": 140,
+          "stones": 14,
+          "stoneHp": 2,
+          "spread": true,
+          "goals": [
+            {
+              "type": "stones",
+              "need": 14
+            },
+            {
+              "type": "graft",
+              "need": 4
+            }
+          ],
+          "stars": [
+            6500,
+            8000
+          ]
+        },
+        {
+          "id": "pontos",
+          "title": "Fruto abundante",
+          "goal": "Faça muitos pontos e alguns enxertos.",
+          "kinds": 6,
+          "moves": 24,
+          "time": 0,
+          "stones": 0,
+          "goals": [
+            {
+              "type": "score",
+              "need": 2400
+            },
+            {
+              "type": "graft",
+              "need": 2
+            }
+          ],
+          "stars": [
+            4000,
+            4600
+          ]
+        },
+        {
+          "id": "colheita",
+          "title": "A grande colheita",
+          "goal": "Junte três tipos de peças.",
+          "kinds": 6,
+          "moves": 24,
+          "time": 0,
+          "stones": 0,
+          "goals": [
+            {
+              "type": "collect",
+              "kind": "j",
+              "need": 20
+            },
+            {
+              "type": "collect",
+              "kind": "g",
+              "need": 20
+            },
+            {
+              "type": "collect",
+              "kind": "j",
+              "need": 20
+            }
+          ],
+          "stars": [
+            5600,
+            6600
+          ]
+        },
+        {
+          "id": "relogio",
+          "title": "A noite vai adiantada",
+          "goal": "Contra o relógio: faça pontos antes que o tempo acabe.",
+          "kinds": 6,
+          "moves": 45,
+          "time": 100,
+          "stones": 0,
+          "goals": [
+            {
+              "type": "score",
+              "need": 2600
+            }
+          ],
+          "stars": [
+            4000,
+            4800
+          ]
+        },
+        {
+          "id": "dons",
+          "title": "Dons diferentes",
+          "goal": "Faça muitos especiais: ramos, pães e pombas.",
+          "kinds": 6,
+          "moves": 22,
+          "time": 0,
+          "stones": 0,
+          "goals": [
+            {
+              "type": "special",
+              "need": 7
+            }
+          ],
+          "stars": [
+            5200,
+            6200
+          ]
+        },
+        {
+          "id": "mal-com-bem",
+          "title": "Vence o mal com o bem",
+          "goal": "Quebre as pedras e faça pontos.",
+          "kinds": 6,
+          "moves": 24,
+          "time": 0,
+          "stones": 8,
+          "stoneHp": 1,
+          "spread": false,
+          "goals": [
+            {
+              "type": "stones",
+              "need": 8
+            },
+            {
+              "type": "score",
+              "need": 1600
+            }
+          ],
+          "stars": [
+            4200,
+            5200
+          ]
+        },
+        {
+          "id": "um-corpo",
+          "title": "Um só corpo",
+          "goal": "Menos tipos de peça: junte muitas e faça especiais.",
+          "kinds": 5,
+          "moves": 20,
+          "time": 0,
+          "stones": 0,
+          "goals": [
+            {
+              "type": "collect",
+              "kind": "j",
+              "need": 34
+            },
+            {
+              "type": "collect",
+              "kind": "g",
+              "need": 34
+            },
+            {
+              "type": "special",
+              "need": 4
+            }
+          ],
+          "stars": [
+            5600,
+            6600
+          ]
+        }
+      ]
+    },
     "score": {
       "perPiece": 10,
       "perSpecial": 60,
@@ -456,15 +2261,42 @@
     },
     "_headerVerses": "versículos curtos da carta, um sorteado por partida, embaixo do título",
     "headerVerses": [
-      { "ref": "Rm 5:1", "text": "Justificados, pois, pela fé, tenhamos paz com Deus, por meio de Nosso Senhor Jesus Cristo." },
-      { "ref": "Rm 5:8", "text": "Mas Deus manifesta a sua caridade para connosco, porque, quando ainda éramos pecadores, então morreu Cristo por nós." },
-      { "ref": "Rm 8:31", "text": "Que diremos, pois, à vista destas coisas? Se Deus é por nós, quem será contra nós?" },
-      { "ref": "Rm 12:10", "text": "Amai-vos reciprocamente com caridade fraternal, adiantando-vos em honrar uns aos outros." },
-      { "ref": "Rm 12:12", "text": "Alegres na esperança; pacientes na tribulação; perseverantes na oração." },
-      { "ref": "Rm 12:21", "text": "Não te deixes vencer do mal, mas vence o mal com o bem." },
-      { "ref": "Rm 13:10", "text": "A caridade não faz mal ao próximo. Logo, o amor é o complemento da lei." },
-      { "ref": "Rm 14:19", "text": "Sigamos, pois, as coisas que contribuem para a paz e para a edificação mútua." },
-      { "ref": "Rm 15:7", "text": "Por isso, acolhei-vos uns aos outros, como também Cristo vos acolheu para glória de Deus." }
+      {
+        "ref": "Rm 5:1",
+        "text": "Justificados, pois, pela fé, tenhamos paz com Deus, por meio de Nosso Senhor Jesus Cristo."
+      },
+      {
+        "ref": "Rm 5:8",
+        "text": "Mas Deus manifesta a sua caridade para connosco, porque, quando ainda éramos pecadores, então morreu Cristo por nós."
+      },
+      {
+        "ref": "Rm 8:31",
+        "text": "Que diremos, pois, à vista destas coisas? Se Deus é por nós, quem será contra nós?"
+      },
+      {
+        "ref": "Rm 12:10",
+        "text": "Amai-vos reciprocamente com caridade fraternal, adiantando-vos em honrar uns aos outros."
+      },
+      {
+        "ref": "Rm 12:12",
+        "text": "Alegres na esperança; pacientes na tribulação; perseverantes na oração."
+      },
+      {
+        "ref": "Rm 12:21",
+        "text": "Não te deixes vencer do mal, mas vence o mal com o bem."
+      },
+      {
+        "ref": "Rm 13:10",
+        "text": "A caridade não faz mal ao próximo. Logo, o amor é o complemento da lei."
+      },
+      {
+        "ref": "Rm 14:19",
+        "text": "Sigamos, pois, as coisas que contribuem para a paz e para a edificação mútua."
+      },
+      {
+        "ref": "Rm 15:7",
+        "text": "Por isso, acolhei-vos uns aos outros, como também Cristo vos acolheu para glória de Deus."
+      }
     ],
     "verses": {
       "opening": {
@@ -6738,7 +8570,10 @@
       "mob": null,
       "storm": false,
       "stormMul": 1.22,
-      "ramp": [0.82, 1.22],
+      "ramp": [
+        0.82,
+        1.22
+      ],
       "slowHit": 0.45,
       "slowMud": 0.45,
       "slowRecover": 0.3,
@@ -7040,36 +8875,90 @@
       "caughtBanner": "A turba alcançou você…",
       "rumorSign": "O Dia já chegou!",
       "_rumorSignsComment": "Textos das placas de boato (2 Ts 2:2): cada placa sorteia um (item.v).",
-      "rumorSigns": ["O Dia já chegou!", "O fim está próximo!", "Cristo já voltou!", "Parem de trabalhar!", "Carta de Paulo: é hoje!", "Já é tarde demais!"]
+      "rumorSigns": [
+        "O Dia já chegou!",
+        "O fim está próximo!",
+        "Cristo já voltou!",
+        "Parem de trabalhar!",
+        "Carta de Paulo: é hoje!",
+        "Já é tarde demais!"
+      ]
     },
     "_heroLinesComment": "Falas do herói durante a corrida, além das gerais (CHAT em scripts/ui/tessalonica.js). Com ref = trecho literal (Matos Soares; polonês da Gdańska em locale-pl.json); sem ref = fala inspirada.",
     "heroLines": {
       "saintpaul": [
-        { "text": "Tudo posso naquele que me conforta.", "ref": "Fl 4:13" },
-        { "text": "Se Deus é por nós, quem será contra nós?", "ref": "Rm 8:31" },
-        { "text": "Vigiai, permanecei firmes na fé!", "ref": "1 Co 16:13" },
-        { "text": "…para mim o viver é Cristo.", "ref": "Fl 1:21" },
-        { "text": "Combati, até ao fim, o bom combate…", "ref": "2 Tm 4:7" }
+        {
+          "text": "Tudo posso naquele que me conforta.",
+          "ref": "Fl 4:13"
+        },
+        {
+          "text": "Se Deus é por nós, quem será contra nós?",
+          "ref": "Rm 8:31"
+        },
+        {
+          "text": "Vigiai, permanecei firmes na fé!",
+          "ref": "1 Co 16:13"
+        },
+        {
+          "text": "…para mim o viver é Cristo.",
+          "ref": "Fl 1:21"
+        },
+        {
+          "text": "Combati, até ao fim, o bom combate…",
+          "ref": "2 Tm 4:7"
+        }
       ],
       "barnabas": [
-        { "text": "…é por muitas tribulações que devemos entrar no reino de Deus.", "ref": "At 14:22" },
-        { "text": "Nós também somos homens de natureza igual à vossa!", "ref": "At 14:15" },
-        { "text": "Coragem, irmão! Perseverai fiéis ao Senhor!" }
+        {
+          "text": "…é por muitas tribulações que devemos entrar no reino de Deus.",
+          "ref": "At 14:22"
+        },
+        {
+          "text": "Nós também somos homens de natureza igual à vossa!",
+          "ref": "At 14:15"
+        },
+        {
+          "text": "Coragem, irmão! Perseverai fiéis ao Senhor!"
+        }
       ],
       "timothy": [
-        { "text": "Combate o bom combate da fé!", "ref": "1 Tm 6:12" },
-        { "text": "Suporta os trabalhos como um bom soldado de Jesus Cristo!", "ref": "2 Tm 2:3" },
-        { "text": "Paulo me ensinou a não ter medo!" }
+        {
+          "text": "Combate o bom combate da fé!",
+          "ref": "1 Tm 6:12"
+        },
+        {
+          "text": "Suporta os trabalhos como um bom soldado de Jesus Cristo!",
+          "ref": "2 Tm 2:3"
+        },
+        {
+          "text": "Paulo me ensinou a não ter medo!"
+        }
       ],
       "priscilla": [
-        { "text": "Examinai tudo e abraçai o que for bom!", "ref": "1 Ts 5:21" },
-        { "text": "Vem, te explico melhor o caminho do Senhor!" },
-        { "text": "Nossa casa está aberta para os irmãos!" }
+        {
+          "text": "Examinai tudo e abraçai o que for bom!",
+          "ref": "1 Ts 5:21"
+        },
+        {
+          "text": "Vem, te explico melhor o caminho do Senhor!"
+        },
+        {
+          "text": "Nossa casa está aberta para os irmãos!"
+        }
       ],
       "luke": [
-        { "text": "Estejam cingidos os vossos rins, e acesas as vossas lâmpadas.", "ref": "Lc 12:35" },
-        { "text": "Vigiai, pois, orando sem cessar!", "ref": "Lc 21:36" },
-        { "text": "Não temais, porque eis que vos anuncio uma boa nova!", "ref": "Lc 2:10" }
+        {
+          "text": "Estejam cingidos os vossos rins, e acesas as vossas lâmpadas.",
+          "ref": "Lc 12:35"
+        },
+        {
+          "text": "Vigiai, pois, orando sem cessar!",
+          "ref": "Lc 21:36"
+        },
+        {
+          "text": "Não temais, porque eis que vos anuncio uma boa nova!",
+          "ref": "Lc 2:10"
+        }
       ]
     }
   },

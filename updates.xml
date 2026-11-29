@@ -6,7 +6,14 @@
     <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates.xml" rel="self" type="application/rss+xml"/>
     <description>O que mudou em cada versão do ScriptQuest.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 28 Nov 2026 17:48:27 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:28:42 GMT</lastBuildDate>
+    <item>
+      <title>v0.6.4 — Ranking e novidades nas cidades</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.6.4</guid>
+      <pubDate>Sun, 29 Nov 2026 12:28:42 GMT</pubDate>
+      <description><![CDATA[<ul><li>Ranking: troféus, XP e XP da semana, no mundo e no seu país (menu → Ranking)</li><li>Tessalônica: às vezes vem tempestade com chuva, e o caminho muda entre floresta, cidade e estrada</li><li>Roma: novos tipos de fase depois da 7ª (contra o relógio, colheita, especiais e mais)</li><li>Configurações: versão do jogo e caixas do mesmo tamanho</li><li>Nomes com palavrões não são aceitos</li></ul><p>Versão 7eefe3b44a</p>]]></description>
+    </item>
     <item>
       <title>v0.6.3 — Ajustes em Corinto e Filipos</title>
       <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>

@@ -454,7 +454,7 @@ button.sq-pill { pointer-events: auto; color: inherit; font: inherit; }
 .sq-rung small { font-size: 11px; opacity: .8; }
 .sq-rung-next { box-shadow: 0 0 0 2px var(--sq-primary); }
 .sq-rung-bonus { font-size: 11px; color: #b9a2ff; font-weight: 700; }
-.sq-settings { display: grid; gap: 10px; max-width: 640px; }
+.sq-settings { display: grid; gap: 10px; }   /* caixas de Configurações: todas com a largura toda */
 .sq-setting { display: flex; align-items: center; justify-content: space-between; gap: 12px; background: rgba(0,0,0,.25); padding: 10px 14px; border-radius: 12px; flex-wrap: wrap; }
 .sq-toggle { pointer-events: auto; padding: 6px 16px; border-radius: 999px; background: rgba(255,255,255,.15); font-weight: 800; }
 .sq-toggle.sq-on { background: #3aa76d; }
@@ -462,7 +462,8 @@ button.sq-pill { pointer-events: auto; color: inherit; font: inherit; }
 .sq-seg { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
 .sq-seg-btn { pointer-events: auto; padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,.12); font-weight: 700; font-size: 14px; }
 .sq-seg-btn.sq-on { background: var(--sq-primary); color: #222; }
-.sq-credits { background: rgba(0,0,0,.25); padding: 6px 16px; border-radius: 12px; max-width: 640px; font-size: 14px; }
+.sq-credits { background: rgba(0,0,0,.25); padding: 6px 16px; border-radius: 12px; font-size: 14px; }
+.sq-version { font-family: var(--sq-font-title); font-weight: 400; color: #ffd84d; }
 .sq-btn-danger { background: #c0392b; }
 
 .sq-bar-big { height: 16px; max-width: none; margin: 12px 0; }

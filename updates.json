@@ -6,8 +6,40 @@
       "pl": "https://poloik007.github.io/scriptquest-pwa/updates-pl.xml"
     }
   },
-  "updated": "2026-11-28T17:48:27Z",
+  "updated": "2026-11-29T12:28:42Z",
   "releases": [
+    {
+      "version": "0.6.4",
+      "build": "7eefe3b44a",
+      "date": "2026-11-29T12:28:42Z",
+      "source": "https://playcanv.as/apps/b64cf4c9",
+      "title": {
+        "pt": "Ranking e novidades nas cidades",
+        "pl": "Ranking i nowości w miastach"
+      },
+      "items": [
+        {
+          "pt": "Ranking: troféus, XP e XP da semana, no mundo e no seu país (menu → Ranking)",
+          "pl": "Ranking: trofea, XP i XP tygodnia, na świecie i w Twoim kraju (menu → Ranking)"
+        },
+        {
+          "pt": "Tessalônica: às vezes vem tempestade com chuva, e o caminho muda entre floresta, cidade e estrada",
+          "pl": "Tesalonika: czasem nadchodzi burza z deszczem, a droga zmienia się między lasem, miastem i traktem"
+        },
+        {
+          "pt": "Roma: novos tipos de fase depois da 7ª (contra o relógio, colheita, especiais e mais)",
+          "pl": "Rzym: nowe rodzaje etapów po 7. (na czas, żniwo, specjalne i więcej)"
+        },
+        {
+          "pt": "Configurações: versão do jogo e caixas do mesmo tamanho",
+          "pl": "Ustawienia: wersja gry i pola tej samej wielkości"
+        },
+        {
+          "pt": "Nomes com palavrões não são aceitos",
+          "pl": "Imiona z przekleństwami nie są przyjmowane"
+        }
+      ]
+    },
     {
       "version": "0.6.3",
       "build": "6169c0969f",

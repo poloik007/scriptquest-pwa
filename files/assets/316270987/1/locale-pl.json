@@ -1163,7 +1163,35 @@
     "☁️ O servidor não confirmou: progresso atualizado": "☁️ Serwer nie potwierdził: postępy zaktualizowane",
     "Treino contra o computador não conta na conta online": "Trening z komputerem nie liczy się na koncie online",
     "Não deu para abrir": "Nie udało się otworzyć",
-    "Agora: vença as ": "Teraz: wygraj "
+    "Agora: vença as ": "Teraz: wygraj ",
+    "Sobre": "O grze",
+    "🗑️ Apagar todo o progresso": "🗑️ Usuń wszystkie postępy",
+    "ℹ️ Versão do jogo": "ℹ️ Wersja gry",
+    "teste (Launch)": "test (Launch)",
+    "A grande colheita": "Wielkie żniwo",
+    "Junte três tipos de peças.": "Zbierz trzy rodzaje elementów.",
+    "A noite vai adiantada": "Noc przeminęła",
+    "Contra o relógio: faça pontos antes que o tempo acabe.": "Na czas: zdobądź punkty, zanim skończy się czas.",
+    "Dons diferentes": "Różne dary",
+    "Faça muitos especiais: ramos, pães e pombas.": "Zrób dużo specjalnych: gałązki, chleby i gołębie.",
+    "Vence o mal com o bem": "Zło dobrem zwyciężaj",
+    "Quebre as pedras e faça pontos.": "Rozbij kamienie i zdobądź punkty.",
+    "Um só corpo": "Jedno ciało",
+    "Menos tipos de peça: junte muitas e faça especiais.": "Mniej rodzajów elementów: zbierz dużo i zrób specjalne.",
+    "🏆 Troféus": "🏆 Trofea",
+    "⭐ XP": "⭐ XP",
+    "📅 Semana": "📅 Tydzień",
+    "🌍 Mundo": "🌍 Świat",
+    "Troféus ganhos no modo sozinho.": "Trofea zdobyte w trybie solo.",
+    "XP ganho nos duelos.": "XP zdobyte w pojedynkach.",
+    "XP ganho nos duelos desta semana (recomeça na segunda-feira).": "XP zdobyte w pojedynkach w tym tygodniu (od nowa w poniedziałek).",
+    "O ranking precisa da internet.": "Ranking wymaga internetu.",
+    "Não deu para carregar o ranking. Tente de novo em instantes.": "Nie udało się wczytać rankingu. Spróbuj ponownie za chwilę.",
+    "Ninguém aqui ainda. Seja o primeiro!": "Jeszcze nikogo tu nie ma. Bądź pierwszy!",
+    "☁️ Entre com o Google para aparecer no ranking.": "☁️ Zaloguj się przez Google, aby pojawić się w rankingu.",
+    "Vença partidas para ganhar troféus e entrar no ranking.": "Wygrywaj gry, aby zdobyć trofea i wejść do rankingu.",
+    "Jogue duelos para ganhar XP e entrar no ranking.": "Graj w pojedynki, aby zdobyć XP i wejść do rankingu.",
+    " (você)": " (ty)"
   },
   "fragments": {
     "Antigo Testamento": "Stary Testament",
@@ -1398,6 +1426,7 @@
     "Gl ": "Ga ",
     "Ir para ": "Idź do ",
     "☁️ O servidor não contou esta partida": "☁️ Serwer nie zaliczył tej gry",
-    "☁️ O servidor não confirmou: progresso atualizado": "☁️ Serwer nie potwierdził: postępy zaktualizowane"
+    "☁️ O servidor não confirmou: progresso atualizado": "☁️ Serwer nie potwierdził: postępy zaktualizowane",
+    " País": " Kraj"
   }
 }

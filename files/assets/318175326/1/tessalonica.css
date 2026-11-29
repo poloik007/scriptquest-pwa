@@ -127,3 +127,18 @@
   .sq-ts-count { font-size: 60px; }
   .sq-ts-banner span { font-size: 28px; }
 }
+
+/* Chuva da tempestade (a partida sorteia: às vezes vem, às vezes não; a jornada 6 sempre) */
+.sq-ts-rain { position: absolute; inset: 0; pointer-events: none; display: none; opacity: .5; transition: opacity 1.5s;
+  background-image:
+    repeating-linear-gradient(104deg, transparent 0 17px, rgba(196, 214, 255, .55) 17px 18px, transparent 18px 43px),
+    repeating-linear-gradient(98deg, transparent 0 29px, rgba(210, 225, 255, .35) 29px 30px, transparent 30px 71px);
+  background-size: 100% 160px, 100% 230px;
+  -webkit-mask-image: repeating-linear-gradient(180deg, #000 0 26px, transparent 26px 44px);
+  mask-image: repeating-linear-gradient(180deg, #000 0 26px, transparent 26px 44px);
+  animation: tsRain .32s linear infinite; }
+.sq-ts.storm .sq-ts-rain { display: block; }
+.sq-ts.won .sq-ts-rain { opacity: 0; }   /* amanheceu: a chuva passa */
+@keyframes tsRain { to { background-position: -46px 160px, -38px 230px; } }
+@media (prefers-reduced-motion: reduce) { .sq-ts-rain { animation: none; } }
+

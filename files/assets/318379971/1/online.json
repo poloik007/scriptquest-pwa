@@ -3,5 +3,9 @@
   "supabaseUrl": "https://ppeyvfavhvbtilcmxllf.supabase.co",
   "supabaseKey": "sb_publishable_Z2OUi7DhmKYMzsEg9Uvhfw_beCqTAW9",
   "server": "https://scriptquest-server.onrender.com",
-  "_serverComment": "URL do serviço no Render (https://….onrender.com); vazio = contas desligadas no jogo. O WebSocket do duelo usa a mesma URL com wss:// e /ws."
+  "_serverComment": "URL do serviço no Render (https://….onrender.com); vazio = contas desligadas no jogo. O WebSocket do duelo usa a mesma URL com wss:// e /ws.",
+  "posthog": {
+    "key": "phc_mh9QerKtSpvEjtTbTGyvec7PyazKrjUhzKunexksKFPt",
+    "host": "https://eu.i.posthog.com"
+  }
 }

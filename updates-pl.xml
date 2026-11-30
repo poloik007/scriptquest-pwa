@@ -6,7 +6,14 @@
     <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates-pl.xml" rel="self" type="application/rss+xml"/>
     <description>Co się zmieniło w każdej wersji ScriptQuest.</description>
     <language>pl</language>
-    <lastBuildDate>Mon, 30 Nov 2026 10:53:43 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:21:15 GMT</lastBuildDate>
+    <item>
+      <title>v0.6.6 — Nowości w grze</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.6.6</guid>
+      <pubDate>Mon, 30 Nov 2026 14:21:15 GMT</pubDate>
+      <description><![CDATA[<ul><li>Nowości: zobacz, co się zmieniło w każdej wersji w Ustawienia → Nowości; czerwona kropka informuje o nowej wersji</li><li>Anonimowe statystyki, aby ulepszać grę, bez imienia i e-maila; można je wyłączyć w Ustawieniach</li><li>Polityka prywatności w Ustawienia → O grze</li><li>Konto można też usunąć na stronie, bez otwierania gry</li></ul><p>Wersja 7323d32573</p>]]></description>
+    </item>
     <item>
       <title>v0.6.5 — Ranking: właściwa flaga</title>
       <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>

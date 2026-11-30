@@ -6,8 +6,36 @@
       "pl": "https://poloik007.github.io/scriptquest-pwa/updates-pl.xml"
     }
   },
-  "updated": "2026-11-30T10:53:43Z",
+  "updated": "2026-11-30T14:21:15Z",
   "releases": [
+    {
+      "version": "0.6.6",
+      "build": "7323d32573",
+      "date": "2026-11-30T14:21:15Z",
+      "source": "scriptquest-0.6.6.zip",
+      "title": {
+        "pt": "Novidades no jogo",
+        "pl": "Nowości w grze"
+      },
+      "items": [
+        {
+          "pt": "Novidades: veja o que mudou em cada versão em Configurações → Novidades; uma bolinha vermelha avisa quando sai versão nova",
+          "pl": "Nowości: zobacz, co się zmieniło w każdej wersji w Ustawienia → Nowości; czerwona kropka informuje o nowej wersji"
+        },
+        {
+          "pt": "Estatísticas anônimas para melhorar o jogo, sem nome nem e-mail; dá para desligar em Configurações",
+          "pl": "Anonimowe statystyki, aby ulepszać grę, bez imienia i e-maila; można je wyłączyć w Ustawieniach"
+        },
+        {
+          "pt": "Política de privacidade em Configurações → Sobre",
+          "pl": "Polityka prywatności w Ustawienia → O grze"
+        },
+        {
+          "pt": "A conta pode ser excluída também pelo site, sem abrir o jogo",
+          "pl": "Konto można też usunąć na stronie, bez otwierania gry"
+        }
+      ]
+    },
     {
       "version": "0.6.5",
       "build": "e2175259ae",

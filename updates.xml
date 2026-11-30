@@ -6,7 +6,14 @@
     <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates.xml" rel="self" type="application/rss+xml"/>
     <description>O que mudou em cada versão do ScriptQuest.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:28:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 10:53:43 GMT</lastBuildDate>
+    <item>
+      <title>v0.6.5 — Ranking: bandeira certa</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.6.5</guid>
+      <pubDate>Mon, 30 Nov 2026 10:53:43 GMT</pubDate>
+      <description><![CDATA[<ul><li>O país do ranking agora vem do fuso horário do celular (antes vinha do idioma e podia sair errado)</li><li>Quem ficou com a bandeira errada é corrigido sozinho ao abrir o jogo</li><li>Avatares aparecem no ranking</li></ul><p>Versão e2175259ae</p>]]></description>
+    </item>
     <item>
       <title>v0.6.4 — Ranking e novidades nas cidades</title>
       <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>

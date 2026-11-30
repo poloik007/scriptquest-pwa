@@ -6,7 +6,14 @@
     <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates-pl.xml" rel="self" type="application/rss+xml"/>
     <description>Co się zmieniło w każdej wersji ScriptQuest.</description>
     <language>pl</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:28:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 10:53:43 GMT</lastBuildDate>
+    <item>
+      <title>v0.6.5 — Ranking: właściwa flaga</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.6.5</guid>
+      <pubDate>Mon, 30 Nov 2026 10:53:43 GMT</pubDate>
+      <description><![CDATA[<ul><li>Kraj w rankingu pochodzi teraz ze strefy czasowej telefonu (wcześniej z języka i mógł być błędny)</li><li>Kto miał złą flagę, zostanie poprawiony sam po otwarciu gry</li><li>Awatary pojawiają się w rankingu</li></ul><p>Wersja e2175259ae</p>]]></description>
+    </item>
     <item>
       <title>v0.6.4 — Ranking i nowości w miastach</title>
       <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>

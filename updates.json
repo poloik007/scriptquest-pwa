@@ -6,8 +6,32 @@
       "pl": "https://poloik007.github.io/scriptquest-pwa/updates-pl.xml"
     }
   },
-  "updated": "2026-11-29T12:28:42Z",
+  "updated": "2026-11-30T10:53:43Z",
   "releases": [
+    {
+      "version": "0.6.5",
+      "build": "e2175259ae",
+      "date": "2026-11-30T10:53:43Z",
+      "source": "https://playcanv.as/apps/76b7c8ba",
+      "title": {
+        "pt": "Ranking: bandeira certa",
+        "pl": "Ranking: właściwa flaga"
+      },
+      "items": [
+        {
+          "pt": "O país do ranking agora vem do fuso horário do celular (antes vinha do idioma e podia sair errado)",
+          "pl": "Kraj w rankingu pochodzi teraz ze strefy czasowej telefonu (wcześniej z języka i mógł być błędny)"
+        },
+        {
+          "pt": "Quem ficou com a bandeira errada é corrigido sozinho ao abrir o jogo",
+          "pl": "Kto miał złą flagę, zostanie poprawiony sam po otwarciu gry"
+        },
+        {
+          "pt": "Avatares aparecem no ranking",
+          "pl": "Awatary pojawiają się w rankingu"
+        }
+      ]
+    },
     {
       "version": "0.6.4",
       "build": "7eefe3b44a",

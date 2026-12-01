@@ -11,46 +11,6 @@
       "tint": null
     },
     {
-      "id": "skin_blue",
-      "slot": "skin",
-      "name": "Peregrino Azul",
-      "rarity": "common",
-      "price": 100,
-      "giftable": true,
-      "color": "#4f8fd9",
-      "tint": "#4f8fd9"
-    },
-    {
-      "id": "skin_green",
-      "slot": "skin",
-      "name": "Peregrino Verde",
-      "rarity": "common",
-      "price": 100,
-      "giftable": true,
-      "color": "#5cb85c",
-      "tint": "#5cb85c"
-    },
-    {
-      "id": "skin_gold",
-      "slot": "skin",
-      "name": "Peregrino Dourado",
-      "rarity": "rare",
-      "price": 400,
-      "giftable": true,
-      "color": "#f5c542",
-      "tint": "#f5c542"
-    },
-    {
-      "id": "skin_snow",
-      "slot": "skin",
-      "name": "Peregrino da Neve",
-      "rarity": "rare",
-      "price": 400,
-      "giftable": true,
-      "color": "#e8f1fa",
-      "tint": "#e8f1fa"
-    },
-    {
       "id": "av_ovelha",
       "slot": "avatar",
       "name": "Ovelhinha",

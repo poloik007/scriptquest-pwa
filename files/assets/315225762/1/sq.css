@@ -403,6 +403,7 @@ button.sq-pill { pointer-events: auto; color: inherit; font: inherit; }
 .sq-profile .sq-profile-card > .sq-char-portrait { flex: none; width: 76px; height: 76px; border: 3px solid var(--gold2);
   box-shadow: 0 4px 0 rgba(0,0,0,.35), inset 0 0 0 3px rgba(255,255,255,.16); }
 .sq-profile .sq-profile-main { min-width: 0; color: #fff; line-height: 1.5; }
+.sq-profile .sq-profile-nm { min-width: 0; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .sq-profile .sq-profile-name { flex-wrap: wrap; align-items: center; gap: 8px; color: var(--gold1); font-size: clamp(20px, 3vw, 28px);
   line-height: 1.15; text-shadow: 0 3px 0 rgba(0,0,0,.4); }
 .sq-profile .sq-profile-main > div:last-child { margin-top: 6px; color: rgba(255,255,255,.82); font-size: clamp(12px, 1.8vw, 15px); }
@@ -701,8 +702,39 @@ button.sq-pill { pointer-events: auto; color: inherit; font: inherit; }
 .sq-avatar:hover { filter: brightness(1.12); transform: translateY(-2px); }
 .sq-screen-home .sq-level { display: flex; align-items: center; gap: 6px; padding: 0; background: none; border: 0; font-size: 12px; font-weight: 800; }
 .sq-rank-ico { font-size: 16px; line-height: 1; }
-.sq-screen-home .sq-xpbar { width: 46px; height: 7px; border-radius: 5px; background: rgba(0,0,0,.55); box-shadow: inset 0 1px 2px rgba(0,0,0,.6); }
-.sq-screen-home .sq-xpbar div { border-radius: 6px; background: linear-gradient(180deg, var(--amber1), var(--amber2)); }
+/* Barras de XP e da trilha de troféus no estilo da barra da tela de carregamento: inclinadas, fundo escuro com aro
+   dourado, enchimento dourado com listras andando (loading-screen.js → #sqls .bar/.fill) */
+.sq-screen-home .sq-xpbar, .sq-screen-home .sq-road-bar { position: relative; display: block; overflow: hidden; transform: skewX(-12deg);
+  border-radius: 4px; background: rgba(14,10,38,.8); border: 2px solid #22174f;
+  box-shadow: 0 0 0 1.5px rgba(255,212,87,.55), 0 3px 8px rgba(0,0,0,.4); }
+.sq-screen-home .sq-xpbar { width: 84px; height: 14px; }
+.sq-screen-home .sq-xpbar > div, .sq-screen-home .sq-road-bar > span { display: block; height: 100%; width: 0; border-radius: 2px;
+  transition: width .6s ease;
+  background: repeating-linear-gradient(-45deg, rgba(255,255,255,.2) 0 6px, rgba(255,255,255,0) 6px 12px), linear-gradient(#ffe58a, #ffc23a 55%, #f2961f);
+  background-size: 17px 17px, 100% 100%; box-shadow: inset 0 -2px 0 rgba(160,70,0,.35), inset 0 1px 0 rgba(255,255,255,.5);
+  animation: sq-bar-stripes 1.2s linear infinite; }
+@keyframes sq-bar-stripes { to { background-position: 17px 0, 0 0; } }
+.sq-screen-home .sq-bar-txt { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; transform: skewX(12deg);
+  font-style: normal; font-size: 9px; font-weight: 900; line-height: 1; color: #fff; letter-spacing: .2px;
+  text-shadow: 0 1px 0 #22174f, 0 0 2px #22174f, 0 0 2px #22174f; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) { .sq-screen-home .sq-xpbar > div, .sq-screen-home .sq-road-bar > span { animation: none; } }
+/* Mesmo formato nas telas de Desafios, Nível (XP) e Trilha de troféus, mantendo a cor de cada barra: a moldura fica
+   igual à da Home e as listras andando entram por cima do enchimento (::after) */
+.sq-screen-missions .sq-bar, .sq-screen-level .sq-bar, .sq-road-screen .sq-mini-bar { position: relative; overflow: hidden;
+  transform: skewX(-12deg); border-radius: 4px; background: rgba(14,10,38,.8); border: 2px solid #22174f;
+  box-shadow: 0 0 0 1.5px rgba(255,212,87,.55), 0 3px 8px rgba(0,0,0,.4); }
+.sq-screen-missions .sq-bar, .sq-screen-level .sq-bar { height: 13px; }
+.sq-screen-level .sq-level-now .sq-bar { height: 11px; margin-top: 4px; }
+.sq-screen-level .sq-bar-big { height: 18px; }
+.sq-road-screen .sq-mini-bar { height: 11px; }
+.sq-screen-missions .sq-bar > div, .sq-screen-level .sq-bar > div, .sq-road-screen .sq-mini-bar > i { position: relative; border-radius: 2px;
+  box-shadow: inset 0 -2px 0 rgba(0,0,0,.25), inset 0 1px 0 rgba(255,255,255,.45); transition: width .6s ease; }
+.sq-screen-missions .sq-bar > div::after, .sq-screen-level .sq-bar > div::after, .sq-road-screen .sq-mini-bar > i::after { content: '';
+  position: absolute; inset: 0; border-radius: inherit;
+  background: repeating-linear-gradient(-45deg, rgba(255,255,255,.22) 0 6px, rgba(255,255,255,0) 6px 12px);
+  background-size: 17px 17px; animation: sq-bar-stripes 1.2s linear infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .sq-screen-missions .sq-bar > div::after, .sq-screen-level .sq-bar > div::after, .sq-road-screen .sq-mini-bar > i::after { animation: none; } }
 .sq-screen-home .sq-burger { position: absolute; isolation: isolate; top: 12px; width: 42px; height: 42px; font-size: 20px;
   background: none; border: 0; box-shadow: none; border-radius: 0; }
 .sq-screen-home .sq-burger::before { content: ''; position: absolute; inset: 0; z-index: -1; transform: skewX(-10deg); border-radius: 11px;
@@ -721,9 +753,7 @@ button.sq-pill { pointer-events: auto; color: inherit; font: inherit; }
 .sq-road-label { display: block; font-weight: 800; font-size: 10px; text-transform: uppercase; letter-spacing: .3px;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .sq-road-label b { color: var(--gold1); margin-left: 4px; }
-.sq-screen-home .sq-road-bar { display: block; height: 9px; border-radius: 6px; background: rgba(0,0,0,.55); box-shadow: inset 0 2px 3px rgba(0,0,0,.55); overflow: hidden; margin-top: 3px; }
-.sq-screen-home .sq-road-bar > span { display: block; height: 100%; width: 0; border-radius: 8px; transition: width .3s;
-  background: linear-gradient(180deg, var(--amber1), var(--amber2)); box-shadow: inset 0 2px 0 rgba(255,255,255,.45); }
+.sq-screen-home .sq-road-bar { height: 13px; margin: 4px 4px 0 2px; }
 .sq-screen-home .sq-road.sq-road-ready { animation: none; background: none; }
 .sq-screen-home .sq-road.sq-road-ready::before { background: linear-gradient(180deg, #7a4a0c, #4a2a04); border-color: var(--gold1);
   animation: sq-glow 1.4s ease-in-out infinite; }
@@ -798,7 +828,7 @@ button.sq-pill { pointer-events: auto; color: inherit; font: inherit; }
   .sq-avatar { width: 27px; height: 27px; }
   .sq-avatar .sq-ico { font-size: 23px; }
   .sq-screen-home .sq-level { font-size: 11px; }
-  .sq-screen-home .sq-xpbar { width: 40px; }
+  .sq-screen-home .sq-xpbar { width: 70px; height: 13px; }
   .sq-screen-home .sq-pill { height: 23px; font-size: 12px; }
   .sq-screen-home .sq-pill-ico .sq-ico { font-size: 25px; }
   .sq-screen-home .sq-road { bottom: 10px; padding-top: 3px; padding-bottom: 5px; }
@@ -864,6 +894,11 @@ button.sq-pill { pointer-events: auto; color: inherit; font: inherit; }
 @media (orientation: portrait) {
   .sq-panel.sq-profile { padding: 14px 14px 20px; }
   .sq-profile .sq-profile-card { min-height: 88px; margin: 14px auto 18px; padding: 12px 14px; gap: 12px; }
+  .sq-profile .sq-profile-name { font-size: 17px; gap: 6px; flex-wrap: nowrap; }
+  .sq-profile .sq-profile-nm { flex: 0 1 auto; }
+  .sq-profile .sq-profile-name > button { flex: none; }
+  .sq-profile .sq-profile-name .sq-acc-chip { margin-left: auto; font-size: 13px; padding: 4px 9px; }
+  .sq-profile .sq-profile-main > div:last-child { font-size: 12px; margin-top: 4px; }
   .sq-profile .sq-profile-card > .sq-char-portrait { width: 62px; height: 62px; font-size: 34px; }
   .sq-profile .sq-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .sq-profile .sq-stat { min-height: 90px; padding: 10px 6px; }
@@ -1514,11 +1549,16 @@ html.sq-band-r .sq-screen-roma { --rm-r: 12px; }
 .sq-city-pop .sq-letters-stats { margin: 8px 0 4px; }
 .sq-city-pop .sq-modal-actions { flex: none; flex-wrap: nowrap; justify-content: flex-start; padding: 10px 18px 16px;
   border-top: 1px solid rgba(255, 216, 77, .18); }
-.sq-city-pop .sq-modal-actions .sq-btn { white-space: nowrap; }
+/* botões encolhem e o texto quebra se não couber (com "nowrap", "Jogar em Tessalônica" saía do pop-up até em 1920×1080) */
+.sq-city-pop .sq-modal-actions .sq-btn { flex: 0 1 auto; min-width: 0; white-space: normal; line-height: 1.15; }
+/* tela grande (PC): pop-up mais largo, os botões cabem numa linha */
+@media (min-width: 1100px) and (min-height: 600px) and (orientation: landscape) { .sq-city-pop { width: min(980px, 88vw); } }
 @media (orientation: portrait) {
   .sq-city-pop-grid { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
   .sq-city-pop-media { margin: 12px 12px 0; aspect-ratio: 16 / 9; }
   .sq-city-pop .sq-modal-actions { justify-content: center; }
+  /* em pé os dois botões dividem a largura (as regras do pop-up largo, abaixo, não valem em pé) */
+  .sq-city-pop .sq-modal-actions .sq-btn { flex: 1 1 0; padding-left: 10px; padding-right: 10px; }
 }
 @media (max-height: 430px) {
   .sq-city-pop h2 { font-size: 18px; padding-top: 8px; padding-bottom: 7px; }

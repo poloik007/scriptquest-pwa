@@ -7,5 +7,7 @@
   "posthog": {
     "key": "phc_mh9QerKtSpvEjtTbTGyvec7PyazKrjUhzKunexksKFPt",
     "host": "https://eu.i.posthog.com"
-  }
+  },
+  "duelUrl": "https://poloik007.github.io/scriptquest-pwa/",
+  "_duelUrlComment": "Endereço dos links de desafio de amigo (?duel=<id>); no Launch do PlayCanvas o link usa o próprio endereço."
 }

@@ -6,8 +6,52 @@
       "pl": "https://poloik007.github.io/scriptquest-pwa/updates-pl.xml"
     }
   },
-  "updated": "2026-11-30T14:21:15Z",
+  "updated": "2026-12-01T13:50:06Z",
   "releases": [
+    {
+      "version": "0.7.0",
+      "build": "a55fb198f2",
+      "date": "2026-12-01T13:50:06Z",
+      "source": "scriptquest-0.7.0.zip",
+      "title": {
+        "pt": "Duelo em todas as cidades",
+        "pl": "Pojedynek we wszystkich miastach"
+      },
+      "items": [
+        {
+          "pt": "Roma, Galácia, Filipos e Tessalônica entram no MULTIPLAYER: você joga contra a partida gravada de outra pessoa, vê os pontos e os objetivos dela ao vivo, e o resultado sai na hora",
+          "pl": "Rzym, Galacja, Filippi i Tesalonika wchodzą do MULTIPLAYERA: grasz przeciwko nagranej grze innej osoby, widzisz na żywo jej punkty i cele, a wynik jest od razu"
+        },
+        {
+          "pt": "O rival atrapalha: pedras no tabuleiro em Roma, jugo na Galácia, lama na estrada em Tessalônica (e lá ele corre junto)",
+          "pl": "Rywal przeszkadza: kamienie na planszy w Rzymie, jarzmo w Galacji, błoto na drodze w Tesalonice (tam biegnie obok)"
+        },
+        {
+          "pt": "Desafie um amigo por link para jogar contra a sua partida, e peça revanche",
+          "pl": "Wyzwij znajomego linkiem, aby zagrał przeciwko twojej grze, i poproś o rewanż"
+        },
+        {
+          "pt": "O multiplayer agora pede a conta do Google",
+          "pl": "Multiplayer wymaga teraz konta Google"
+        },
+        {
+          "pt": "Músicas de fundo na Home, em Corinto, Roma e Galácia",
+          "pl": "Muzyka w tle na ekranie głównym, w Koryncie, Rzymie i Galacji"
+        },
+        {
+          "pt": "Chuva nova na Tessalônica, com gotas na tela",
+          "pl": "Nowy deszcz w Tesalonice, z kroplami na ekranie"
+        },
+        {
+          "pt": "Cada jogador novo ganha um nome bíblico",
+          "pl": "Każdy nowy gracz dostaje biblijne imię"
+        },
+        {
+          "pt": "Barras de XP e troféus novas; Novidades agora fica em Configurações → Sobre",
+          "pl": "Nowe paski XP i trofeów; Nowości są teraz w Ustawienia → O grze"
+        }
+      ]
+    },
     {
       "version": "0.6.6",
       "build": "7323d32573",

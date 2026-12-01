@@ -6,7 +6,14 @@
     <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates-pl.xml" rel="self" type="application/rss+xml"/>
     <description>Co się zmieniło w każdej wersji ScriptQuest.</description>
     <language>pl</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:21:15 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:50:06 GMT</lastBuildDate>
+    <item>
+      <title>v0.7.0 — Pojedynek we wszystkich miastach</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.7.0</guid>
+      <pubDate>Tue, 01 Dec 2026 13:50:06 GMT</pubDate>
+      <description><![CDATA[<ul><li>Rzym, Galacja, Filippi i Tesalonika wchodzą do MULTIPLAYERA: grasz przeciwko nagranej grze innej osoby, widzisz na żywo jej punkty i cele, a wynik jest od razu</li><li>Rywal przeszkadza: kamienie na planszy w Rzymie, jarzmo w Galacji, błoto na drodze w Tesalonice (tam biegnie obok)</li><li>Wyzwij znajomego linkiem, aby zagrał przeciwko twojej grze, i poproś o rewanż</li><li>Multiplayer wymaga teraz konta Google</li><li>Muzyka w tle na ekranie głównym, w Koryncie, Rzymie i Galacji</li><li>Nowy deszcz w Tesalonice, z kroplami na ekranie</li><li>Każdy nowy gracz dostaje biblijne imię</li><li>Nowe paski XP i trofeów; Nowości są teraz w Ustawienia → O grze</li></ul><p>Wersja a55fb198f2</p>]]></description>
+    </item>
     <item>
       <title>v0.6.6 — Nowości w grze</title>
       <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>

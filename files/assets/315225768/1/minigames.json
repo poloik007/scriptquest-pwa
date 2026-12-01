@@ -2389,6 +2389,22 @@
       "wonBanner": "Uma só oliveira!",
       "lostBanner": "Acabaram as jogadas!",
       "timeBanner": "Tempo esgotado!"
+    },
+    "ghost": {
+      "_comment": "Duelo contra partida gravada (SQ.ghostDuel): mesma semente e jornada para os dois (jornada sorteada desta lista pela semente, sem relógio). Cada enxerto do rival vira pedra no seu tabuleiro (hit.stones por enxerto, no máximo hit.max por jogada). by move = o servidor refaz a partida. bot = robô guloso quando ainda não há partida gravada (err = chance de jogada qualquer).",
+      "by": "move",
+      "journeys": [
+        2,
+        3
+      ],
+      "xpMul": 1,
+      "hit": {
+        "stones": 1,
+        "max": 2
+      },
+      "bot": {
+        "err": 0.45
+      }
     }
   },
   "filipos-rhythm": {
@@ -8529,7 +8545,23 @@
           "noitefeliz"
         ]
       }
-    ]
+    ],
+    "ghost": {
+      "_comment": "Duelo: só placar (a barra do rival sobe junto). by time = o servidor só confere plausibilidade, por isso xpMul menor.",
+      "by": "time",
+      "journeys": [
+        2,
+        3,
+        4
+      ],
+      "xpMul": 0.6,
+      "bot": {
+        "sigma": 0.07,
+        "miss": 0.1,
+        "murmur": 0.18,
+        "early": 0.12
+      }
+    }
   },
   "tessalonica-run": {
     "name": "Tessalônica: Vigiai!",
@@ -8960,6 +8992,25 @@
           "ref": "Lc 2:10"
         }
       ]
+    },
+    "ghost": {
+      "_comment": "Duelo: corrida com a barra do rival; a cada hit.oilEvery jarros de óleo do rival, cai lama na sua faixa (hit.ahead s à frente). by time = plausibilidade, xpMul menor.",
+      "by": "time",
+      "journeys": [
+        3,
+        4
+      ],
+      "xpMul": 0.6,
+      "hit": {
+        "oilEvery": 3,
+        "ahead": 2.4
+      },
+      "bot": {
+        "react": 0.75,
+        "slip": 0.08,
+        "greed": 0.7,
+        "moveGap": 0.22
+      }
     }
   },
   "galacia-slide": {
@@ -9531,6 +9582,22 @@
         "..DDbKL..#bKLAA#bICfMGGICfM.JJCHHEE.|25",
         "CCC..IxDD.BIAA.HB.J.lHB.Jel.KKJeFFGG|25"
       ]
+    },
+    "ghost": {
+      "_comment": "Duelo: cada cela que o rival liberta prende um jugo em você (hit.steps passos a menos na cela atual, sobra pelo menos 1). by move = o servidor refaz a partida.",
+      "by": "move",
+      "journeys": [
+        2,
+        3,
+        4
+      ],
+      "xpMul": 1,
+      "hit": {
+        "steps": 2
+      },
+      "bot": {
+        "err": 0.3
+      }
     }
   }
 }

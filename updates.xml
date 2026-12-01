@@ -6,7 +6,14 @@
     <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates.xml" rel="self" type="application/rss+xml"/>
     <description>O que mudou em cada versão do ScriptQuest.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:21:15 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:50:06 GMT</lastBuildDate>
+    <item>
+      <title>v0.7.0 — Duelo em todas as cidades</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.7.0</guid>
+      <pubDate>Tue, 01 Dec 2026 13:50:06 GMT</pubDate>
+      <description><![CDATA[<ul><li>Roma, Galácia, Filipos e Tessalônica entram no MULTIPLAYER: você joga contra a partida gravada de outra pessoa, vê os pontos e os objetivos dela ao vivo, e o resultado sai na hora</li><li>O rival atrapalha: pedras no tabuleiro em Roma, jugo na Galácia, lama na estrada em Tessalônica (e lá ele corre junto)</li><li>Desafie um amigo por link para jogar contra a sua partida, e peça revanche</li><li>O multiplayer agora pede a conta do Google</li><li>Músicas de fundo na Home, em Corinto, Roma e Galácia</li><li>Chuva nova na Tessalônica, com gotas na tela</li><li>Cada jogador novo ganha um nome bíblico</li><li>Barras de XP e troféus novas; Novidades agora fica em Configurações → Sobre</li></ul><p>Versão a55fb198f2</p>]]></description>
+    </item>
     <item>
       <title>v0.6.6 — Novidades no jogo</title>
       <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>

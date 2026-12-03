@@ -6,7 +6,14 @@
     <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates.xml" rel="self" type="application/rss+xml"/>
     <description>O que mudou em cada versão do ScriptQuest.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 20:17:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 20:47:19 GMT</lastBuildDate>
+    <item>
+      <title>v0.8.2 — Objetivos variados no duelo</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.8.2</guid>
+      <pubDate>Thu, 03 Dec 2026 20:47:19 GMT</pubDate>
+      <description><![CDATA[<ul><li>Roma no MULTIPLAYER: cada duelo sorteia um de 12 objetivos (Dois povos, A grande colheita, Dons, Pontos, Pomba e ramo, Um corpo…), não é mais sempre enxerto e pedra</li><li>Tessalônica no duelo: a corrida pode ter qualquer perigo das jornadas 2 a 6 (turba, dorminhocos, boatos, ociosos e tempestade)</li><li>Galácia no duelo: quebra-cabeças de todos os tipos, inclusive espiões e 4 celas</li><li>O robô da Galácia joga melhor nos quebra-cabeças difíceis</li></ul><p>Versão 135db2702d</p>]]></description>
+    </item>
     <item>
       <title>v0.8.1 — Duelos variados e Natal no duelo</title>
       <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>

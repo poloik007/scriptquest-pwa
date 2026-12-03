@@ -6,7 +6,14 @@
     <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates-pl.xml" rel="self" type="application/rss+xml"/>
     <description>Co się zmieniło w każdej wersji ScriptQuest.</description>
     <language>pl</language>
-    <lastBuildDate>Thu, 03 Dec 2026 20:17:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 20:47:19 GMT</lastBuildDate>
+    <item>
+      <title>v0.8.2 — Różne cele w pojedynku</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.8.2</guid>
+      <pubDate>Thu, 03 Dec 2026 20:47:19 GMT</pubDate>
+      <description><![CDATA[<ul><li>Rzym w MULTIPLAYERZE: każdy pojedynek losuje jeden z 12 celów (Dwa ludy, Wielkie żniwo, Dary, Punkty, Gołębica i gałązka, Jedno ciało…), już nie zawsze szczepienie i kamienie</li><li>Tesalonika w pojedynku: bieg może mieć każde zagrożenie z etapów 2–6 (tłum, śpiący, plotki, próżniacy i burza)</li><li>Galacja w pojedynku: łamigłówki wszystkich rodzajów, także szpiedzy i 4 cele</li><li>Robot w Galacji gra lepiej w trudnych łamigłówkach</li></ul><p>Wersja 135db2702d</p>]]></description>
+    </item>
     <item>
       <title>v0.8.1 — Różnorodne pojedynki i kolędy w pojedynku</title>
       <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>

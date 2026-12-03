@@ -2391,11 +2391,25 @@
       "timeBanner": "Tempo esgotado!"
     },
     "ghost": {
-      "_comment": "Duelo contra partida gravada (SQ.ghostDuel): mesma semente e jornada para os dois (jornada sorteada desta lista pela semente, sem relógio). Cada enxerto do rival vira pedra no seu tabuleiro (hit.stones por enxerto, no máximo hit.max por jogada). by move = o servidor refaz a partida. bot = robô guloso quando ainda não há partida gravada (err = chance de jogada qualquer).",
+      "_comment": "Duelo contra partida gravada (SQ.ghostDuel): mesma semente e jornada para os dois (jornada sorteada desta lista pela semente, sem relógio). Cada enxerto do rival vira pedra no seu tabuleiro (hit.stones por enxerto, no máximo hit.max por jogada). by move = o servidor refaz a partida. bot = robô guloso quando ainda não há partida gravada (err = chance de jogada qualquer). templates = objetivos do duelo: um destes modelos (beyond.templates) sorteado pela semente, sem relógio e sem o aumento de \"jornada além\".",
       "by": "move",
       "journeys": [
         2,
         3
+      ],
+      "templates": [
+        "pedras-enxertos",
+        "dois-povos",
+        "pomba-ramo",
+        "uma-oliveira",
+        "muitos-enxertos",
+        "pedras-duras",
+        "pontos",
+        "colheita",
+        "relogio",
+        "dons",
+        "mal-com-bem",
+        "um-corpo"
       ],
       "xpMul": 1,
       "hit": {
@@ -11750,11 +11764,14 @@
       ]
     },
     "ghost": {
-      "_comment": "Duelo: corrida com a barra do rival; a cada hit.oilEvery jarros de óleo do rival, cai lama na sua faixa (hit.ahead s à frente). by time = plausibilidade, xpMul menor.",
+      "_comment": "Duelo: corrida com a barra do rival; a cada hit.oilEvery jarros de óleo do rival, cai lama na sua faixa (hit.ahead s à frente). by time = plausibilidade, xpMul menor. journeys 2-6: o duelo sorteia pela semente os perigos de cada jornada (turba, dorminhocos, boatos, ociosos, tempestade).",
       "by": "time",
       "journeys": [
+        2,
         3,
-        4
+        4,
+        5,
+        6
       ],
       "xpMul": 0.6,
       "hit": {
@@ -12340,19 +12357,32 @@
       ]
     },
     "ghost": {
-      "_comment": "Duelo: cada cela que o rival liberta prende um jugo em você (hit.steps passos a menos na cela atual, sobra pelo menos 1). by move = o servidor refaz a partida.",
+      "_comment": "Duelo: cada cela que o rival liberta prende um jugo em você (hit.steps passos a menos na cela atual, sobra pelo menos 1). by move = o servidor refaz a partida. journeys 2-6: o duelo sorteia pela semente o tipo de quebra-cabeça (longos, correntes, fardos, espiões, 4 celas). bot.byJourney: o robô erra menos nas jornadas difíceis (senão perde quase sempre com 0 pontos).",
       "by": "move",
       "journeys": [
         2,
         3,
-        4
+        4,
+        5,
+        6
       ],
       "xpMul": 1,
       "hit": {
         "steps": 2
       },
       "bot": {
-        "err": 0.3
+        "err": 0.3,
+        "byJourney": {
+          "4": {
+            "err": 0.15
+          },
+          "5": {
+            "err": 0.15
+          },
+          "6": {
+            "err": 0.15
+          }
+        }
       }
     }
   }

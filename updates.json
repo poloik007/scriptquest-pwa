@@ -6,8 +6,36 @@
       "pl": "https://poloik007.github.io/scriptquest-pwa/updates-pl.xml"
     }
   },
-  "updated": "2026-12-03T20:17:04Z",
+  "updated": "2026-12-03T20:47:19Z",
   "releases": [
+    {
+      "version": "0.8.2",
+      "build": "135db2702d",
+      "date": "2026-12-03T20:47:19Z",
+      "source": "sq-082.zip",
+      "title": {
+        "pt": "Objetivos variados no duelo",
+        "pl": "Różne cele w pojedynku"
+      },
+      "items": [
+        {
+          "pt": "Roma no MULTIPLAYER: cada duelo sorteia um de 12 objetivos (Dois povos, A grande colheita, Dons, Pontos, Pomba e ramo, Um corpo…), não é mais sempre enxerto e pedra",
+          "pl": "Rzym w MULTIPLAYERZE: każdy pojedynek losuje jeden z 12 celów (Dwa ludy, Wielkie żniwo, Dary, Punkty, Gołębica i gałązka, Jedno ciało…), już nie zawsze szczepienie i kamienie"
+        },
+        {
+          "pt": "Tessalônica no duelo: a corrida pode ter qualquer perigo das jornadas 2 a 6 (turba, dorminhocos, boatos, ociosos e tempestade)",
+          "pl": "Tesalonika w pojedynku: bieg może mieć każde zagrożenie z etapów 2–6 (tłum, śpiący, plotki, próżniacy i burza)"
+        },
+        {
+          "pt": "Galácia no duelo: quebra-cabeças de todos os tipos, inclusive espiões e 4 celas",
+          "pl": "Galacja w pojedynku: łamigłówki wszystkich rodzajów, także szpiedzy i 4 cele"
+        },
+        {
+          "pt": "O robô da Galácia joga melhor nos quebra-cabeças difíceis",
+          "pl": "Robot w Galacji gra lepiej w trudnych łamigłówkach"
+        }
+      ]
+    },
     {
       "version": "0.8.1",
       "build": "554ae9a01e",

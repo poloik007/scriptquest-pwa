@@ -6,7 +6,14 @@
     <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates-pl.xml" rel="self" type="application/rss+xml"/>
     <description>Co się zmieniło w każdej wersji ScriptQuest.</description>
     <language>pl</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:21:35 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 20:17:04 GMT</lastBuildDate>
+    <item>
+      <title>v0.8.1 — Różnorodne pojedynki i kolędy w pojedynku</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.8.1</guid>
+      <pubDate>Thu, 03 Dec 2026 20:17:04 GMT</pubDate>
+      <description><![CDATA[<ul><li>Przeciwko robotowi gry już się nie powtarzają: każdy robot, z którym grasz, jest nowy (Rzym, Galacja, Filippi i Tesalonika)</li><li>Filippi w pojedynku: utwór jest losowany spośród 16 z repertuaru, a w okresie Bożego Narodzenia dochodzą też kolędy</li><li>Kto gra przeciwko nagranej grze, gra ten sam utwór co rywal</li><li>Pasek XP na ekranie głównym liczy XP do następnej cnoty, tak jak w Rankingu</li><li>W Rankingu zdobyte cnoty pokazują pełny pasek</li><li>Ekran główny na stojąco: ścieżka trofeów nie przykleja się już do zasobów</li></ul><p>Wersja 554ae9a01e</p>]]></description>
+    </item>
     <item>
       <title>v0.8.0 — Bohaterowie w sklepie, Ranking i kolędy</title>
       <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>

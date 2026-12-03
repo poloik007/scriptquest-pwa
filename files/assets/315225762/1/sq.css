@@ -861,7 +861,7 @@ button.sq-pill { pointer-events: auto; color: inherit; font: inherit; }
   .sq-screen-home .sq-burger { top: 14px; right: 12px; width: 42px; height: 42px; font-size: 20px; }   /* do tamanho das pílulas */
   .sq-drawer-panel { top: 70px; }
   /* trilha de troféus no topo, logo abaixo dos recursos */
-  .sq-screen-home .sq-road { top: 108px; bottom: auto; width: calc(100% - 24px); max-width: 460px; }
+  .sq-screen-home .sq-road { top: 124px; bottom: auto; width: calc(100% - 24px); max-width: 460px; }
   .sq-screen-home .sq-bottom { display: grid !important; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     grid-template-areas: "map bible" "play play"; gap: 10px; }
   .sq-screen-home .sq-bottom > .sq-book-btn { grid-area: map; width: 100%; min-width: 0; align-self: stretch; }

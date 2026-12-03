@@ -6,8 +6,44 @@
       "pl": "https://poloik007.github.io/scriptquest-pwa/updates-pl.xml"
     }
   },
-  "updated": "2026-12-03T11:21:35Z",
+  "updated": "2026-12-03T20:17:04Z",
   "releases": [
+    {
+      "version": "0.8.1",
+      "build": "554ae9a01e",
+      "date": "2026-12-03T20:17:04Z",
+      "source": "sq-081.zip",
+      "title": {
+        "pt": "Duelos variados e Natal no duelo",
+        "pl": "Różnorodne pojedynki i kolędy w pojedynku"
+      },
+      "items": [
+        {
+          "pt": "Contra o robô, as partidas não se repetem mais: cada robô que você enfrenta é novo (Roma, Galácia, Filipos e Tessalônica)",
+          "pl": "Przeciwko robotowi gry już się nie powtarzają: każdy robot, z którym grasz, jest nowy (Rzym, Galacja, Filippi i Tesalonika)"
+        },
+        {
+          "pt": "Filipos no duelo: a música é sorteada entre 16 do repertório, e no Natal as músicas natalinas também entram",
+          "pl": "Filippi w pojedynku: utwór jest losowany spośród 16 z repertuaru, a w okresie Bożego Narodzenia dochodzą też kolędy"
+        },
+        {
+          "pt": "Quem enfrenta uma partida gravada toca a mesma música que o rival tocou",
+          "pl": "Kto gra przeciwko nagranej grze, gra ten sam utwór co rywal"
+        },
+        {
+          "pt": "A barra de XP da Home conta o XP até a próxima virtude, igual ao Ranking",
+          "pl": "Pasek XP na ekranie głównym liczy XP do następnej cnoty, tak jak w Rankingu"
+        },
+        {
+          "pt": "No Ranking, as virtudes conquistadas mostram a barra cheia",
+          "pl": "W Rankingu zdobyte cnoty pokazują pełny pasek"
+        },
+        {
+          "pt": "Home em pé: a trilha de troféus não fica mais colada nos recursos",
+          "pl": "Ekran główny na stojąco: ścieżka trofeów nie przykleja się już do zasobów"
+        }
+      ]
+    },
     {
       "version": "0.8.0",
       "build": "baacc36dbf",

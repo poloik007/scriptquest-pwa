@@ -11284,9 +11284,27 @@
       }
     ],
     "ghost": {
-      "_comment": "Duelo: só placar (a barra do rival sobe junto). by time = o servidor só confere plausibilidade, por isso xpMul menor. lanes = pistas no duelo (sempre 4, qualquer jornada).",
+      "_comment": "Duelo: só placar (a barra do rival sobe junto). by time = o servidor só confere plausibilidade, por isso xpMul menor. lanes = pistas no duelo (sempre 4, qualquer jornada). songs = repertório do duelo (a música sai da semente; sem as de época).",
       "by": "time",
       "lanes": 4,
+      "songs": [
+        "salmo100",
+        "kyrie8",
+        "sanctus8",
+        "agnus8",
+        "gaudete",
+        "jubilate",
+        "cantate",
+        "avemaria",
+        "salve",
+        "reginacaeli",
+        "venicreator",
+        "tantumergo",
+        "adorote",
+        "vlaudate",
+        "vbeatus",
+        "vlaetatus"
+      ],
       "journeys": [
         2,
         3,

@@ -6,7 +6,14 @@
     <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates.xml" rel="self" type="application/rss+xml"/>
     <description>O que mudou em cada versão do ScriptQuest.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:21:35 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 20:17:04 GMT</lastBuildDate>
+    <item>
+      <title>v0.8.1 — Duelos variados e Natal no duelo</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.8.1</guid>
+      <pubDate>Thu, 03 Dec 2026 20:17:04 GMT</pubDate>
+      <description><![CDATA[<ul><li>Contra o robô, as partidas não se repetem mais: cada robô que você enfrenta é novo (Roma, Galácia, Filipos e Tessalônica)</li><li>Filipos no duelo: a música é sorteada entre 16 do repertório, e no Natal as músicas natalinas também entram</li><li>Quem enfrenta uma partida gravada toca a mesma música que o rival tocou</li><li>A barra de XP da Home conta o XP até a próxima virtude, igual ao Ranking</li><li>No Ranking, as virtudes conquistadas mostram a barra cheia</li><li>Home em pé: a trilha de troféus não fica mais colada nos recursos</li></ul><p>Versão 554ae9a01e</p>]]></description>
+    </item>
     <item>
       <title>v0.8.0 — Heróis na loja, Ranking e músicas de Natal</title>
       <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>

@@ -6,7 +6,14 @@
     <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates-pl.xml" rel="self" type="application/rss+xml"/>
     <description>Co się zmieniło w każdej wersji ScriptQuest.</description>
     <language>pl</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:50:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:21:35 GMT</lastBuildDate>
+    <item>
+      <title>v0.8.0 — Bohaterowie w sklepie, Ranking i kolędy</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.8.0</guid>
+      <pubDate>Thu, 03 Dec 2026 11:21:35 GMT</pubDate>
+      <description><![CDATA[<ul><li>Nowi bohaterowie w Sklepie: Barnaba, Tymoteusz, Pryscylla i Łukasz kosztują po 500 monet (Święty Paweł nadal za darmo; kto już grał bohaterem, zachowuje go)</li><li>Filippi: 11 nowych utworów. W grudniu pierwsze etapy grają kolędy; doszły też Ave Maria Schuberta i chorały gregoriańskie, jak Salve Regina i Tantum Ergo</li><li>MULTIPLAYER: Korynt na żywo trafia do losowania tylko wtedy, gdy więcej osób szuka gry; gdy ktoś czeka, spotkacie się</li><li>„Nowy pojedynek” na końcu gry znowu kręci ruletką i zachowuje twoją rolę</li><li>Ekran oczekiwania pokazuje cnotę z rankingu każdego gracza</li><li>W pojedynku w Filippi są zawsze 4 przyciski</li><li>Korynt: grupa z 0% odchodzi po 3 sekundach; misja znika od razu na starcie</li><li>„Poziomy” to teraz Ranking, z paskiem liczącym XP do następnej cnoty</li><li>Ekran główny z większymi licznikami i paskiem XP w kolorze twojej cnoty</li><li>Poprawki ekranów: Sklep i Ranking mieszczą się na leżącym telefonie; na stojąco rywal w pojedynku jest obok tytułu; wygrane Wyzwanie Dnia nie pokazuje już GRAJ</li></ul><p>Wersja baacc36dbf</p>]]></description>
+    </item>
     <item>
       <title>v0.7.0 — Pojedynek we wszystkich miastach</title>
       <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>

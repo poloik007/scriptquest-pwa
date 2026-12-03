@@ -6,8 +6,60 @@
       "pl": "https://poloik007.github.io/scriptquest-pwa/updates-pl.xml"
     }
   },
-  "updated": "2026-12-01T13:50:06Z",
+  "updated": "2026-12-03T11:21:35Z",
   "releases": [
+    {
+      "version": "0.8.0",
+      "build": "baacc36dbf",
+      "date": "2026-12-03T11:21:35Z",
+      "source": "sq-080.zip",
+      "title": {
+        "pt": "Heróis na loja, Ranking e músicas de Natal",
+        "pl": "Bohaterowie w sklepie, Ranking i kolędy"
+      },
+      "items": [
+        {
+          "pt": "Novos heróis na Loja: Barnabé, Timóteo, Priscila e Lucas custam 500 moedas cada (São Paulo continua grátis; quem já jogou com um herói continua com ele)",
+          "pl": "Nowi bohaterowie w Sklepie: Barnaba, Tymoteusz, Pryscylla i Łukasz kosztują po 500 monet (Święty Paweł nadal za darmo; kto już grał bohaterem, zachowuje go)"
+        },
+        {
+          "pt": "Filipos: 11 músicas novas. Em dezembro, as primeiras jornadas tocam músicas de Natal; também chegaram a Ave Maria de Schubert e cantos gregorianos como a Salve Rainha e o Tantum Ergo",
+          "pl": "Filippi: 11 nowych utworów. W grudniu pierwsze etapy grają kolędy; doszły też Ave Maria Schuberta i chorały gregoriańskie, jak Salve Regina i Tantum Ergo"
+        },
+        {
+          "pt": "MULTIPLAYER: Corinto ao vivo só entra no sorteio quando tem mais gente procurando partida; quando alguém está esperando, vocês se encontram",
+          "pl": "MULTIPLAYER: Korynt na żywo trafia do losowania tylko wtedy, gdy więcej osób szuka gry; gdy ktoś czeka, spotkacie się"
+        },
+        {
+          "pt": "\"Novo duelo\" no fim da partida gira a roleta de novo e mantém o seu papel",
+          "pl": "„Nowy pojedynek” na końcu gry znowu kręci ruletką i zachowuje twoją rolę"
+        },
+        {
+          "pt": "A tela de espera mostra a virtude do ranking de cada jogador",
+          "pl": "Ekran oczekiwania pokazuje cnotę z rankingu każdego gracza"
+        },
+        {
+          "pt": "No duelo de Filipos são sempre 4 botões",
+          "pl": "W pojedynku w Filippi są zawsze 4 przyciski"
+        },
+        {
+          "pt": "Corinto: um grupo em 0% vai embora em 3 segundos; a missão some assim que a partida começa",
+          "pl": "Korynt: grupa z 0% odchodzi po 3 sekundach; misja znika od razu na starcie"
+        },
+        {
+          "pt": "\"Níveis\" agora é Ranking, com a barra contando o XP até a próxima virtude",
+          "pl": "„Poziomy” to teraz Ranking, z paskiem liczącym XP do następnej cnoty"
+        },
+        {
+          "pt": "Home com contadores maiores e a barra de XP na cor da sua virtude",
+          "pl": "Ekran główny z większymi licznikami i paskiem XP w kolorze twojej cnoty"
+        },
+        {
+          "pt": "Ajustes de tela: Loja e Ranking cabem no celular deitado; com o celular em pé, o rival aparece ao lado do título no duelo; Desafio do Dia vencido não mostra mais o JOGAR",
+          "pl": "Poprawki ekranów: Sklep i Ranking mieszczą się na leżącym telefonie; na stojąco rywal w pojedynku jest obok tytułu; wygrane Wyzwanie Dnia nie pokazuje już GRAJ"
+        }
+      ]
+    },
     {
       "version": "0.7.0",
       "build": "a55fb198f2",

@@ -6,7 +6,14 @@
     <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates.xml" rel="self" type="application/rss+xml"/>
     <description>O que mudou em cada versão do ScriptQuest.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:50:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:21:35 GMT</lastBuildDate>
+    <item>
+      <title>v0.8.0 — Heróis na loja, Ranking e músicas de Natal</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.8.0</guid>
+      <pubDate>Thu, 03 Dec 2026 11:21:35 GMT</pubDate>
+      <description><![CDATA[<ul><li>Novos heróis na Loja: Barnabé, Timóteo, Priscila e Lucas custam 500 moedas cada (São Paulo continua grátis; quem já jogou com um herói continua com ele)</li><li>Filipos: 11 músicas novas. Em dezembro, as primeiras jornadas tocam músicas de Natal; também chegaram a Ave Maria de Schubert e cantos gregorianos como a Salve Rainha e o Tantum Ergo</li><li>MULTIPLAYER: Corinto ao vivo só entra no sorteio quando tem mais gente procurando partida; quando alguém está esperando, vocês se encontram</li><li>&quot;Novo duelo&quot; no fim da partida gira a roleta de novo e mantém o seu papel</li><li>A tela de espera mostra a virtude do ranking de cada jogador</li><li>No duelo de Filipos são sempre 4 botões</li><li>Corinto: um grupo em 0% vai embora em 3 segundos; a missão some assim que a partida começa</li><li>&quot;Níveis&quot; agora é Ranking, com a barra contando o XP até a próxima virtude</li><li>Home com contadores maiores e a barra de XP na cor da sua virtude</li><li>Ajustes de tela: Loja e Ranking cabem no celular deitado; com o celular em pé, o rival aparece ao lado do título no duelo; Desafio do Dia vencido não mostra mais o JOGAR</li></ul><p>Versão baacc36dbf</p>]]></description>
+    </item>
     <item>
       <title>v0.7.0 — Duelo em todas as cidades</title>
       <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>

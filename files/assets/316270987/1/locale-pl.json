@@ -329,7 +329,6 @@
     "Envergonhado": "Zawstydzony",
     "Rápido": "Szybki",
     "Fofoqueiro escondido": "Plotkarz ukryty",
-    "Jogar de novo (trocar papel)": "Zagraj ponownie (zmień rolę)",
     "😈 Você venceu!": "😈 Wygrana!",
     "🤝 A igreja se uniu": "🤝 Kościół się zjednoczył",
     "A igreja se dividiu!": "Kościół się podzielił!",
@@ -1224,7 +1223,18 @@
     "Duvido você fazer mais que {n} pontos em {city} no ScriptQuest! ⚔️": "Założę się, że nie zdobędziesz więcej niż {n} punktów w {city} w ScriptQuest! ⚔️",
     "👥 Multiplayer": "👥 Multiplayer",
     "O multiplayer não está disponível nesta versão.": "Multiplayer nie jest dostępny w tej wersji.",
-    "Entre com o Google para jogar contra outras pessoas e ganhar XP no ranking.": "Zaloguj się przez Google, aby grać z innymi i zdobywać XP w rankingu."
+    "Entre com o Google para jogar contra outras pessoas e ganhar XP no ranking.": "Zaloguj się przez Google, aby grać z innymi i zdobywać XP w rankingu.",
+    "Ó vinde, Emanuel (Veni Emmanuel)": "O przyjdź, Emmanuelu (Veni Emmanuel)",
+    "O primeiro Natal (The First Noel)": "Pierwsze Boże Narodzenie (The First Noel)",
+    "Brotou uma rosa (Es ist ein Ros entsprungen)": "Wyrosła róża (Es ist ein Ros entsprungen)",
+    "O bom rei Venceslau (Tempus adest floridum)": "Dobry król Wacław (Tempus adest floridum)",
+    "Nuż my dziś krześcijani (canção de Natal polonesa)": "Nuż my dziś krześcijani (polska kolęda)",
+    "Ave Maria (Schubert)": "Ave Maria (Schubert)",
+    "Salve Rainha (Salve Regina)": "Witaj, Królowo (Salve Regina)",
+    "Rainha do Céu (Regina Caeli)": "Królowo nieba (Regina Caeli)",
+    "Vinde, Espírito Criador (Veni Creator)": "O Stworzycielu Duchu, przyjdź (Veni Creator)",
+    "Tão sublime sacramento (Tantum Ergo)": "Przed tak wielkim Sakramentem (Tantum Ergo)",
+    "Adoro-te devotamente (Adoro te devote)": "Zbliżam się w pokorze (Adoro te devote)"
   },
   "fragments": {
     "Antigo Testamento": "Stary Testament",

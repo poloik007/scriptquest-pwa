@@ -55,7 +55,8 @@
       "icon": "🤝",
       "color": "#a8743a",
       "unlock": {
-        "type": "free"
+        "type": "coins",
+        "value": 500
       },
       "special": {
         "type": "shield",
@@ -82,7 +83,8 @@
       "icon": "📖",
       "color": "#3f6fb0",
       "unlock": {
-        "type": "free"
+        "type": "coins",
+        "value": 500
       },
       "special": {
         "type": "dash",
@@ -109,7 +111,8 @@
       "icon": "⛺",
       "color": "#a8423a",
       "unlock": {
-        "type": "free"
+        "type": "coins",
+        "value": 500
       },
       "special": {
         "type": "magnet",
@@ -136,7 +139,8 @@
       "avatar": "avatar-luke.webp",
       "color": "#2e7d4f",
       "unlock": {
-        "type": "free"
+        "type": "coins",
+        "value": 500
       },
       "special": {
         "type": "shield",

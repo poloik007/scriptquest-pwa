@@ -6,8 +6,44 @@
       "pl": "https://poloik007.github.io/scriptquest-pwa/updates-pl.xml"
     }
   },
-  "updated": "2026-12-03T20:47:19Z",
+  "updated": "2026-12-04T10:45:17Z",
   "releases": [
+    {
+      "version": "0.9.0",
+      "build": "3fc8dd060a",
+      "date": "2026-12-04T10:45:17Z",
+      "source": "sq-090.zip",
+      "title": {
+        "pt": "Multiplayer por virtude",
+        "pl": "Multiplayer według cnoty"
+      },
+      "items": [
+        {
+          "pt": "O MULTIPLAYER abre para quem liberou todas as cidades",
+          "pl": "MULTIPLAYER otwiera się dla tych, którzy odblokowali wszystkie miasta"
+        },
+        {
+          "pt": "Quanto mais XP, mais difíceis os duelos: as fases vão da jornada 8 até a 100, conforme a sua virtude",
+          "pl": "Im więcej XP, tym trudniejsze pojedynki: etapy od 8 do 100, zależnie od twojej cnoty"
+        },
+        {
+          "pt": "Você enfrenta jogadores com XP parecido com o seu",
+          "pl": "Grasz z graczami o podobnym XP"
+        },
+        {
+          "pt": "Quem perde o duelo perde XP (metade do que ganharia; o XP não fica abaixo de 0) e pode cair de nível",
+          "pl": "Kto przegra pojedynek, traci XP (połowę tego, co by zyskał; XP nie spada poniżej 0) i może spaść o poziom"
+        },
+        {
+          "pt": "Sair no meio do duelo conta como derrota",
+          "pl": "Wyjście w trakcie pojedynku liczy się jako porażka"
+        },
+        {
+          "pt": "A tela de espera mostra o XP e a virtude de cada jogador",
+          "pl": "Ekran oczekiwania pokazuje XP i cnotę każdego gracza"
+        }
+      ]
+    },
     {
       "version": "0.8.2",
       "build": "135db2702d",

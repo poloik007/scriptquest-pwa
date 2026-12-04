@@ -5,7 +5,7 @@
     "coinsBase": 5, "coinsBonus": 10
   },
   "versus": {
-    "xpBase": 30, "xpBonus": 30, "xpOnLoss": 10, "botXpMul": 0.2,
+    "xpBase": 30, "xpBonus": 30, "lossMul": 0.5, "botXpMul": 0.2,
     "coinsBase": 5, "coinsBonus": 10
   },
   "streak": {

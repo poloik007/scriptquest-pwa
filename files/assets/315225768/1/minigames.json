@@ -12357,7 +12357,7 @@
       ]
     },
     "ghost": {
-      "_comment": "Duelo: cada cela que o rival liberta prende um jugo em você (hit.steps passos a menos na cela atual, sobra pelo menos 1). by move = o servidor refaz a partida. journeys 2-6: o duelo sorteia pela semente o tipo de quebra-cabeça (longos, correntes, fardos, espiões, 4 celas). bot.byJourney: o robô erra menos nas jornadas difíceis (senão perde quase sempre com 0 pontos).",
+      "_comment": "Duelo: cada cela que o rival liberta prende um jugo em você (hit.steps passos a menos na cela atual, sobra pelo menos 1). by move = o servidor refaz a partida. journeys 2-6: o duelo sorteia pela semente o tipo de quebra-cabeça (longos, correntes, fardos, espiões, 4 celas). bot.byJourney: o robô erra menos nas jornadas difíceis (senão perde quase sempre com 0 pontos). bot.fromJourney: nas faixas do multiplayer (jornadas 8–100) o robô erra menos quanto mais alta a jornada.",
       "by": "move",
       "journeys": [
         2,
@@ -12382,7 +12382,21 @@
           "6": {
             "err": 0.15
           }
-        }
+        },
+        "fromJourney": [
+          {
+            "from": 7,
+            "err": 0.1
+          },
+          {
+            "from": 30,
+            "err": 0.06
+          },
+          {
+            "from": 60,
+            "err": 0.03
+          }
+        ]
       }
     }
   }

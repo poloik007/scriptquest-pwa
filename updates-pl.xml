@@ -6,7 +6,14 @@
     <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates-pl.xml" rel="self" type="application/rss+xml"/>
     <description>Co się zmieniło w każdej wersji ScriptQuest.</description>
     <language>pl</language>
-    <lastBuildDate>Thu, 03 Dec 2026 20:47:19 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:45:17 GMT</lastBuildDate>
+    <item>
+      <title>v0.9.0 — Multiplayer według cnoty</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.9.0</guid>
+      <pubDate>Fri, 04 Dec 2026 10:45:17 GMT</pubDate>
+      <description><![CDATA[<ul><li>MULTIPLAYER otwiera się dla tych, którzy odblokowali wszystkie miasta</li><li>Im więcej XP, tym trudniejsze pojedynki: etapy od 8 do 100, zależnie od twojej cnoty</li><li>Grasz z graczami o podobnym XP</li><li>Kto przegra pojedynek, traci XP (połowę tego, co by zyskał; XP nie spada poniżej 0) i może spaść o poziom</li><li>Wyjście w trakcie pojedynku liczy się jako porażka</li><li>Ekran oczekiwania pokazuje XP i cnotę każdego gracza</li></ul><p>Wersja 3fc8dd060a</p>]]></description>
+    </item>
     <item>
       <title>v0.8.2 — Różne cele w pojedynku</title>
       <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>

@@ -1626,6 +1626,7 @@ html.sq-band-r .sq-screen-roma { --rm-r: 12px; }
   padding: 8px 22px; border: 0; background: none; color: #fff; font: inherit; font-weight: 900; font-size: 15px; letter-spacing: 1px;
   text-shadow: 0 2px 0 rgba(0,0,0,.5); cursor: pointer; }
 .sq-screen-home .sq-mp-btn i { font-style: normal; font-size: 20px; }
+.sq-screen-home .sq-mp-btn.sq-locked { filter: grayscale(.75) brightness(.85); }
 .sq-screen-home .sq-mp-btn::before { content: ''; position: absolute; inset: 0; z-index: -1; transform: skewX(-10deg); border-radius: 12px;
   background: linear-gradient(180deg, #4f8fe0, #2c5fb0); border: 2px solid #1d3f78;
   box-shadow: 0 4px 0 #1d3f78, 0 8px 12px rgba(0,0,0,.4), inset 0 2px 0 rgba(255,255,255,.35); }
@@ -1760,3 +1761,6 @@ html.sq-band-r .sq-screen-roma { --rm-r: 12px; }
 .sq-news-item summary small { opacity: .7; font-weight: 700; }
 .sq-news-item ul { margin: 6px 0 0; padding-left: 18px; }
 .sq-news-item li { margin: 3px 0; line-height: 1.35; }
+/* Derrota no multiplayer: XP perdido e nível que caiu */
+.sq-result-rewards li.sq-xp-loss { color: #ff8a8a; }
+.sq-leveldown { color: #ff8a8a; font-weight: 800; }

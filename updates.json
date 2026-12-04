@@ -49,16 +49,22 @@
       "source": "sq-091.zip",
       "title": {
         "pt": "Novo nome: Carta Viva",
-        "pl": "Nowa nazwa: Żywy List"
+        "pl": "Nowa nazwa: Żywy List",
+        "en": "New name: Living Letter",
+        "es": "Nuevo nombre: Carta Viva"
       },
       "items": [
         {
           "pt": "O jogo agora se chama Carta Viva, como a \"carta de Cristo\" de 2 Coríntios 3,3",
-          "pl": "Gra nazywa się teraz Żywy List, jak „list Chrystusowy” z 2 Listu do Koryntian 3,3"
+          "pl": "Gra nazywa się teraz Żywy List, jak „list Chrystusowy” z 2 Listu do Koryntian 3,3",
+          "en": "The game is now called Living Letter, like the \"letter of Christ\" in 2 Corinthians 3:3",
+          "es": "El juego ahora se llama Carta Viva, como la \"carta de Cristo\" de 2 Corintios 3,3"
         },
         {
           "pt": "Tela de carregamento e convite de desafio com o nome novo",
-          "pl": "Ekran ładowania i zaproszenie do pojedynku z nową nazwą"
+          "pl": "Ekran ładowania i zaproszenie do pojedynku z nową nazwą",
+          "en": "Loading screen and challenge invite with the new name",
+          "es": "Pantalla de carga e invitación de desafío con el nombre nuevo"
         }
       ]
     },
@@ -69,32 +75,46 @@
       "source": "sq-090.zip",
       "title": {
         "pt": "Multiplayer por virtude",
-        "pl": "Multiplayer według cnoty"
+        "pl": "Multiplayer według cnoty",
+        "en": "Multiplayer by virtue",
+        "es": "Multijugador por virtud"
       },
       "items": [
         {
           "pt": "O MULTIPLAYER abre para quem liberou todas as cidades",
-          "pl": "MULTIPLAYER otwiera się dla tych, którzy odblokowali wszystkie miasta"
+          "pl": "MULTIPLAYER otwiera się dla tych, którzy odblokowali wszystkie miasta",
+          "en": "MULTIPLAYER opens for those who have unlocked every city",
+          "es": "El MULTIJUGADOR se abre para quien desbloqueó todas las ciudades"
         },
         {
           "pt": "Quanto mais XP, mais difíceis os duelos: as fases vão da jornada 8 até a 100, conforme a sua virtude",
-          "pl": "Im więcej XP, tym trudniejsze pojedynki: etapy od 8 do 100, zależnie od twojej cnoty"
+          "pl": "Im więcej XP, tym trudniejsze pojedynki: etapy od 8 do 100, zależnie od twojej cnoty",
+          "en": "The more XP, the harder the duels: stages go from journey 8 to 100, depending on your virtue",
+          "es": "Cuanto más XP, más difíciles los duelos: las fases van de la jornada 8 a la 100, según tu virtud"
         },
         {
           "pt": "Você enfrenta jogadores com XP parecido com o seu",
-          "pl": "Grasz z graczami o podobnym XP"
+          "pl": "Grasz z graczami o podobnym XP",
+          "en": "You face players with XP similar to yours",
+          "es": "Te enfrentas a jugadores con XP parecido al tuyo"
         },
         {
           "pt": "Quem perde o duelo perde XP (metade do que ganharia; o XP não fica abaixo de 0) e pode cair de nível",
-          "pl": "Kto przegra pojedynek, traci XP (połowę tego, co by zyskał; XP nie spada poniżej 0) i może spaść o poziom"
+          "pl": "Kto przegra pojedynek, traci XP (połowę tego, co by zyskał; XP nie spada poniżej 0) i może spaść o poziom",
+          "en": "Losing a duel costs XP (half of what you would have won; XP never goes below 0) and can drop your level",
+          "es": "Quien pierde el duelo pierde XP (la mitad de lo que ganaría; el XP no baja de 0) y puede bajar de nivel"
         },
         {
           "pt": "Sair no meio do duelo conta como derrota",
-          "pl": "Wyjście w trakcie pojedynku liczy się jako porażka"
+          "pl": "Wyjście w trakcie pojedynku liczy się jako porażka",
+          "en": "Leaving mid-duel counts as a loss",
+          "es": "Salir a mitad del duelo cuenta como derrota"
         },
         {
           "pt": "A tela de espera mostra o XP e a virtude de cada jogador",
-          "pl": "Ekran oczekiwania pokazuje XP i cnotę każdego gracza"
+          "pl": "Ekran oczekiwania pokazuje XP i cnotę każdego gracza",
+          "en": "The waiting screen shows each player's XP and virtue",
+          "es": "La pantalla de espera muestra el XP y la virtud de cada jugador"
         }
       ]
     },
@@ -105,24 +125,34 @@
       "source": "sq-082.zip",
       "title": {
         "pt": "Objetivos variados no duelo",
-        "pl": "Różne cele w pojedynku"
+        "pl": "Różne cele w pojedynku",
+        "en": "Varied duel goals",
+        "es": "Objetivos variados en el duelo"
       },
       "items": [
         {
           "pt": "Roma no MULTIPLAYER: cada duelo sorteia um de 12 objetivos (Dois povos, A grande colheita, Dons, Pontos, Pomba e ramo, Um corpo…), não é mais sempre enxerto e pedra",
-          "pl": "Rzym w MULTIPLAYERZE: każdy pojedynek losuje jeden z 12 celów (Dwa ludy, Wielkie żniwo, Dary, Punkty, Gołębica i gałązka, Jedno ciało…), już nie zawsze szczepienie i kamienie"
+          "pl": "Rzym w MULTIPLAYERZE: każdy pojedynek losuje jeden z 12 celów (Dwa ludy, Wielkie żniwo, Dary, Punkty, Gołębica i gałązka, Jedno ciało…), już nie zawsze szczepienie i kamienie",
+          "en": "Rome in MULTIPLAYER: each duel draws one of 12 goals (Two peoples, The great harvest, Gifts, Points, Dove and branch, One body…), no longer always grafts and stones",
+          "es": "Roma en el MULTIJUGADOR: cada duelo sortea uno de 12 objetivos (Dos pueblos, La gran cosecha, Dones, Puntos, Paloma y rama, Un cuerpo…), ya no siempre injerto y piedra"
         },
         {
           "pt": "Tessalônica no duelo: a corrida pode ter qualquer perigo das jornadas 2 a 6 (turba, dorminhocos, boatos, ociosos e tempestade)",
-          "pl": "Tesalonika w pojedynku: bieg może mieć każde zagrożenie z etapów 2–6 (tłum, śpiący, plotki, próżniacy i burza)"
+          "pl": "Tesalonika w pojedynku: bieg może mieć każde zagrożenie z etapów 2–6 (tłum, śpiący, plotki, próżniacy i burza)",
+          "en": "Thessalonica duels: the run can have any hazard from journeys 2 to 6 (mob, sleepers, rumors, idlers and storm)",
+          "es": "Tesalónica en el duelo: la carrera puede tener cualquier peligro de las jornadas 2 a 6 (turba, dormilones, rumores, ociosos y tormenta)"
         },
         {
           "pt": "Galácia no duelo: quebra-cabeças de todos os tipos, inclusive espiões e 4 celas",
-          "pl": "Galacja w pojedynku: łamigłówki wszystkich rodzajów, także szpiedzy i 4 cele"
+          "pl": "Galacja w pojedynku: łamigłówki wszystkich rodzajów, także szpiedzy i 4 cele",
+          "en": "Galatia duels: puzzles of every kind, including spies and 4 cells",
+          "es": "Galacia en el duelo: rompecabezas de todo tipo, incluso espías y 4 celdas"
         },
         {
           "pt": "O robô da Galácia joga melhor nos quebra-cabeças difíceis",
-          "pl": "Robot w Galacji gra lepiej w trudnych łamigłówkach"
+          "pl": "Robot w Galacji gra lepiej w trudnych łamigłówkach",
+          "en": "The Galatia robot plays better on hard puzzles",
+          "es": "El robot de Galacia juega mejor en los rompecabezas difíciles"
         }
       ]
     },
@@ -133,32 +163,46 @@
       "source": "sq-081.zip",
       "title": {
         "pt": "Duelos variados e Natal no duelo",
-        "pl": "Różnorodne pojedynki i kolędy w pojedynku"
+        "pl": "Różnorodne pojedynki i kolędy w pojedynku",
+        "en": "Varied duels and Christmas in the duel",
+        "es": "Duelos variados y Navidad en el duelo"
       },
       "items": [
         {
           "pt": "Contra o robô, as partidas não se repetem mais: cada robô que você enfrenta é novo (Roma, Galácia, Filipos e Tessalônica)",
-          "pl": "Przeciwko robotowi gry już się nie powtarzają: każdy robot, z którym grasz, jest nowy (Rzym, Galacja, Filippi i Tesalonika)"
+          "pl": "Przeciwko robotowi gry już się nie powtarzają: każdy robot, z którym grasz, jest nowy (Rzym, Galacja, Filippi i Tesalonika)",
+          "en": "Against the robot, matches no longer repeat: every robot you face is new (Rome, Galatia, Philippi and Thessalonica)",
+          "es": "Contra el robot, las partidas ya no se repiten: cada robot que enfrentas es nuevo (Roma, Galacia, Filipos y Tesalónica)"
         },
         {
           "pt": "Filipos no duelo: a música é sorteada entre 16 do repertório, e no Natal as músicas natalinas também entram",
-          "pl": "Filippi w pojedynku: utwór jest losowany spośród 16 z repertuaru, a w okresie Bożego Narodzenia dochodzą też kolędy"
+          "pl": "Filippi w pojedynku: utwór jest losowany spośród 16 z repertuaru, a w okresie Bożego Narodzenia dochodzą też kolędy",
+          "en": "Philippi duels: the song is drawn from 16 in the repertoire, and at Christmas the Christmas songs join in",
+          "es": "Filipos en el duelo: la canción se sortea entre 16 del repertorio, y en Navidad entran también los villancicos"
         },
         {
           "pt": "Quem enfrenta uma partida gravada toca a mesma música que o rival tocou",
-          "pl": "Kto gra przeciwko nagranej grze, gra ten sam utwór co rywal"
+          "pl": "Kto gra przeciwko nagranej grze, gra ten sam utwór co rywal",
+          "en": "Whoever faces a recorded match plays the same song the rival played",
+          "es": "Quien enfrenta una partida grabada toca la misma canción que tocó el rival"
         },
         {
           "pt": "A barra de XP da Home conta o XP até a próxima virtude, igual ao Ranking",
-          "pl": "Pasek XP na ekranie głównym liczy XP do następnej cnoty, tak jak w Rankingu"
+          "pl": "Pasek XP na ekranie głównym liczy XP do następnej cnoty, tak jak w Rankingu",
+          "en": "The Home XP bar counts XP to the next virtue, just like the Ranking",
+          "es": "La barra de XP del Inicio cuenta el XP hasta la próxima virtud, igual que el Ranking"
         },
         {
           "pt": "No Ranking, as virtudes conquistadas mostram a barra cheia",
-          "pl": "W Rankingu zdobyte cnoty pokazują pełny pasek"
+          "pl": "W Rankingu zdobyte cnoty pokazują pełny pasek",
+          "en": "In the Ranking, achieved virtues show a full bar",
+          "es": "En el Ranking, las virtudes conseguidas muestran la barra llena"
         },
         {
           "pt": "Home em pé: a trilha de troféus não fica mais colada nos recursos",
-          "pl": "Ekran główny na stojąco: ścieżka trofeów nie przykleja się już do zasobów"
+          "pl": "Ekran główny na stojąco: ścieżka trofeów nie przykleja się już do zasobów",
+          "en": "Home in portrait: the trophy road no longer sticks to the resources",
+          "es": "Inicio en vertical: el camino de trofeos ya no queda pegado a los recursos"
         }
       ]
     },
@@ -169,48 +213,70 @@
       "source": "sq-080.zip",
       "title": {
         "pt": "Heróis na loja, Ranking e músicas de Natal",
-        "pl": "Bohaterowie w sklepie, Ranking i kolędy"
+        "pl": "Bohaterowie w sklepie, Ranking i kolędy",
+        "en": "Heroes in the shop, Ranking and Christmas music",
+        "es": "Héroes en la tienda, Ranking y villancicos"
       },
       "items": [
         {
           "pt": "Novos heróis na Loja: Barnabé, Timóteo, Priscila e Lucas custam 500 moedas cada (São Paulo continua grátis; quem já jogou com um herói continua com ele)",
-          "pl": "Nowi bohaterowie w Sklepie: Barnaba, Tymoteusz, Pryscylla i Łukasz kosztują po 500 monet (Święty Paweł nadal za darmo; kto już grał bohaterem, zachowuje go)"
+          "pl": "Nowi bohaterowie w Sklepie: Barnaba, Tymoteusz, Pryscylla i Łukasz kosztują po 500 monet (Święty Paweł nadal za darmo; kto już grał bohaterem, zachowuje go)",
+          "en": "New heroes in the Shop: Barnabas, Timothy, Priscilla and Luke cost 500 coins each (Saint Paul stays free; if you already played with a hero, you keep it)",
+          "es": "Nuevos héroes en la Tienda: Bernabé, Timoteo, Priscila y Lucas cuestan 500 monedas cada uno (San Pablo sigue gratis; si ya jugaste con un héroe, sigues con él)"
         },
         {
           "pt": "Filipos: 11 músicas novas. Em dezembro, as primeiras jornadas tocam músicas de Natal; também chegaram a Ave Maria de Schubert e cantos gregorianos como a Salve Rainha e o Tantum Ergo",
-          "pl": "Filippi: 11 nowych utworów. W grudniu pierwsze etapy grają kolędy; doszły też Ave Maria Schuberta i chorały gregoriańskie, jak Salve Regina i Tantum Ergo"
+          "pl": "Filippi: 11 nowych utworów. W grudniu pierwsze etapy grają kolędy; doszły też Ave Maria Schuberta i chorały gregoriańskie, jak Salve Regina i Tantum Ergo",
+          "en": "Philippi: 11 new songs. In December the first journeys play Christmas music; Schubert's Ave Maria and Gregorian chants like the Salve Regina and Tantum Ergo also arrived",
+          "es": "Filipos: 11 canciones nuevas. En diciembre las primeras jornadas tocan villancicos; también llegaron el Ave María de Schubert y cantos gregorianos como la Salve Regina y el Tantum Ergo"
         },
         {
           "pt": "MULTIPLAYER: Corinto ao vivo só entra no sorteio quando tem mais gente procurando partida; quando alguém está esperando, vocês se encontram",
-          "pl": "MULTIPLAYER: Korynt na żywo trafia do losowania tylko wtedy, gdy więcej osób szuka gry; gdy ktoś czeka, spotkacie się"
+          "pl": "MULTIPLAYER: Korynt na żywo trafia do losowania tylko wtedy, gdy więcej osób szuka gry; gdy ktoś czeka, spotkacie się",
+          "en": "MULTIPLAYER: live Corinth only enters the draw when more people are looking for a match; when someone is waiting, you meet",
+          "es": "MULTIJUGADOR: Corinto en vivo solo entra en el sorteo cuando hay más gente buscando partida; cuando alguien está esperando, os encontráis"
         },
         {
           "pt": "\"Novo duelo\" no fim da partida gira a roleta de novo e mantém o seu papel",
-          "pl": "„Nowy pojedynek” na końcu gry znowu kręci ruletką i zachowuje twoją rolę"
+          "pl": "„Nowy pojedynek” na końcu gry znowu kręci ruletką i zachowuje twoją rolę",
+          "en": "\"New duel\" at the end of a match spins the wheel again and keeps your role",
+          "es": "\"Nuevo duelo\" al final de la partida vuelve a girar la ruleta y mantiene tu papel"
         },
         {
           "pt": "A tela de espera mostra a virtude do ranking de cada jogador",
-          "pl": "Ekran oczekiwania pokazuje cnotę z rankingu każdego gracza"
+          "pl": "Ekran oczekiwania pokazuje cnotę z rankingu każdego gracza",
+          "en": "The waiting screen shows each player's ranking virtue",
+          "es": "La pantalla de espera muestra la virtud del ranking de cada jugador"
         },
         {
           "pt": "No duelo de Filipos são sempre 4 botões",
-          "pl": "W pojedynku w Filippi są zawsze 4 przyciski"
+          "pl": "W pojedynku w Filippi są zawsze 4 przyciski",
+          "en": "The Philippi duel always has 4 buttons",
+          "es": "En el duelo de Filipos siempre hay 4 botones"
         },
         {
           "pt": "Corinto: um grupo em 0% vai embora em 3 segundos; a missão some assim que a partida começa",
-          "pl": "Korynt: grupa z 0% odchodzi po 3 sekundach; misja znika od razu na starcie"
+          "pl": "Korynt: grupa z 0% odchodzi po 3 sekundach; misja znika od razu na starcie",
+          "en": "Corinth: a group at 0% leaves in 3 seconds; the mission disappears as soon as the match starts",
+          "es": "Corinto: un grupo en 0% se va en 3 segundos; la misión desaparece en cuanto empieza la partida"
         },
         {
           "pt": "\"Níveis\" agora é Ranking, com a barra contando o XP até a próxima virtude",
-          "pl": "„Poziomy” to teraz Ranking, z paskiem liczącym XP do następnej cnoty"
+          "pl": "„Poziomy” to teraz Ranking, z paskiem liczącym XP do następnej cnoty",
+          "en": "\"Levels\" is now Ranking, with the bar counting XP to the next virtue",
+          "es": "\"Niveles\" ahora es Ranking, con la barra contando el XP hasta la próxima virtud"
         },
         {
           "pt": "Home com contadores maiores e a barra de XP na cor da sua virtude",
-          "pl": "Ekran główny z większymi licznikami i paskiem XP w kolorze twojej cnoty"
+          "pl": "Ekran główny z większymi licznikami i paskiem XP w kolorze twojej cnoty",
+          "en": "Home with bigger counters and the XP bar in your virtue's color",
+          "es": "Inicio con contadores más grandes y la barra de XP del color de tu virtud"
         },
         {
           "pt": "Ajustes de tela: Loja e Ranking cabem no celular deitado; com o celular em pé, o rival aparece ao lado do título no duelo; Desafio do Dia vencido não mostra mais o JOGAR",
-          "pl": "Poprawki ekranów: Sklep i Ranking mieszczą się na leżącym telefonie; na stojąco rywal w pojedynku jest obok tytułu; wygrane Wyzwanie Dnia nie pokazuje już GRAJ"
+          "pl": "Poprawki ekranów: Sklep i Ranking mieszczą się na leżącym telefonie; na stojąco rywal w pojedynku jest obok tytułu; wygrane Wyzwanie Dnia nie pokazuje już GRAJ",
+          "en": "Screen fixes: Shop and Ranking fit on a sideways phone; with the phone upright, the rival shows next to the title in duels; a won Daily Challenge no longer shows PLAY",
+          "es": "Ajustes de pantalla: Tienda y Ranking caben con el móvil en horizontal; con el móvil en vertical, el rival aparece junto al título en el duelo; el Desafío del Día ganado ya no muestra JUGAR"
         }
       ]
     },
@@ -221,40 +287,58 @@
       "source": "scriptquest-0.7.0.zip",
       "title": {
         "pt": "Duelo em todas as cidades",
-        "pl": "Pojedynek we wszystkich miastach"
+        "pl": "Pojedynek we wszystkich miastach",
+        "en": "Duels in every city",
+        "es": "Duelo en todas las ciudades"
       },
       "items": [
         {
           "pt": "Roma, Galácia, Filipos e Tessalônica entram no MULTIPLAYER: você joga contra a partida gravada de outra pessoa, vê os pontos e os objetivos dela ao vivo, e o resultado sai na hora",
-          "pl": "Rzym, Galacja, Filippi i Tesalonika wchodzą do MULTIPLAYERA: grasz przeciwko nagranej grze innej osoby, widzisz na żywo jej punkty i cele, a wynik jest od razu"
+          "pl": "Rzym, Galacja, Filippi i Tesalonika wchodzą do MULTIPLAYERA: grasz przeciwko nagranej grze innej osoby, widzisz na żywo jej punkty i cele, a wynik jest od razu",
+          "en": "Rome, Galatia, Philippi and Thessalonica join MULTIPLAYER: you play against someone else's recorded match, see their points and goals live, and the result comes right away",
+          "es": "Roma, Galacia, Filipos y Tesalónica entran en el MULTIJUGADOR: juegas contra la partida grabada de otra persona, ves sus puntos y objetivos en vivo y el resultado sale al momento"
         },
         {
           "pt": "O rival atrapalha: pedras no tabuleiro em Roma, jugo na Galácia, lama na estrada em Tessalônica (e lá ele corre junto)",
-          "pl": "Rywal przeszkadza: kamienie na planszy w Rzymie, jarzmo w Galacji, błoto na drodze w Tesalonice (tam biegnie obok)"
+          "pl": "Rywal przeszkadza: kamienie na planszy w Rzymie, jarzmo w Galacji, błoto na drodze w Tesalonice (tam biegnie obok)",
+          "en": "The rival gets in your way: stones on the board in Rome, a yoke in Galatia, mud on the road in Thessalonica (where they run alongside you)",
+          "es": "El rival estorba: piedras en el tablero en Roma, yugo en Galacia, barro en el camino en Tesalónica (y allí corre a tu lado)"
         },
         {
           "pt": "Desafie um amigo por link para jogar contra a sua partida, e peça revanche",
-          "pl": "Wyzwij znajomego linkiem, aby zagrał przeciwko twojej grze, i poproś o rewanż"
+          "pl": "Wyzwij znajomego linkiem, aby zagrał przeciwko twojej grze, i poproś o rewanż",
+          "en": "Challenge a friend by link to play against your match, and ask for a rematch",
+          "es": "Desafía a un amigo por enlace para jugar contra tu partida, y pide revancha"
         },
         {
           "pt": "O multiplayer agora pede a conta do Google",
-          "pl": "Multiplayer wymaga teraz konta Google"
+          "pl": "Multiplayer wymaga teraz konta Google",
+          "en": "Multiplayer now requires a Google account",
+          "es": "El multijugador ahora pide la cuenta de Google"
         },
         {
           "pt": "Músicas de fundo na Home, em Corinto, Roma e Galácia",
-          "pl": "Muzyka w tle na ekranie głównym, w Koryncie, Rzymie i Galacji"
+          "pl": "Muzyka w tle na ekranie głównym, w Koryncie, Rzymie i Galacji",
+          "en": "Background music on Home, in Corinth, Rome and Galatia",
+          "es": "Música de fondo en el Inicio, en Corinto, Roma y Galacia"
         },
         {
           "pt": "Chuva nova na Tessalônica, com gotas na tela",
-          "pl": "Nowy deszcz w Tesalonice, z kroplami na ekranie"
+          "pl": "Nowy deszcz w Tesalonice, z kroplami na ekranie",
+          "en": "New rain in Thessalonica, with drops on the screen",
+          "es": "Lluvia nueva en Tesalónica, con gotas en la pantalla"
         },
         {
           "pt": "Cada jogador novo ganha um nome bíblico",
-          "pl": "Każdy nowy gracz dostaje biblijne imię"
+          "pl": "Każdy nowy gracz dostaje biblijne imię",
+          "en": "Every new player gets a biblical name",
+          "es": "Cada jugador nuevo recibe un nombre bíblico"
         },
         {
           "pt": "Barras de XP e troféus novas; Novidades agora fica em Configurações → Sobre",
-          "pl": "Nowe paski XP i trofeów; Nowości są teraz w Ustawienia → O grze"
+          "pl": "Nowe paski XP i trofeów; Nowości są teraz w Ustawienia → O grze",
+          "en": "New XP and trophy bars; What's new now lives in Settings → About",
+          "es": "Barras de XP y trofeos nuevas; Novedades ahora está en Ajustes → Acerca de"
         }
       ]
     },
@@ -265,24 +349,34 @@
       "source": "scriptquest-0.6.6.zip",
       "title": {
         "pt": "Novidades no jogo",
-        "pl": "Nowości w grze"
+        "pl": "Nowości w grze",
+        "en": "What's new in the game",
+        "es": "Novedades en el juego"
       },
       "items": [
         {
           "pt": "Novidades: veja o que mudou em cada versão em Configurações → Novidades; uma bolinha vermelha avisa quando sai versão nova",
-          "pl": "Nowości: zobacz, co się zmieniło w każdej wersji w Ustawienia → Nowości; czerwona kropka informuje o nowej wersji"
+          "pl": "Nowości: zobacz, co się zmieniło w każdej wersji w Ustawienia → Nowości; czerwona kropka informuje o nowej wersji",
+          "en": "What's new: see what changed in each version in Settings → What's new; a red dot tells you when a new version is out",
+          "es": "Novedades: mira qué cambió en cada versión en Ajustes → Novedades; un punto rojo avisa cuando sale una versión nueva"
         },
         {
           "pt": "Estatísticas anônimas para melhorar o jogo, sem nome nem e-mail; dá para desligar em Configurações",
-          "pl": "Anonimowe statystyki, aby ulepszać grę, bez imienia i e-maila; można je wyłączyć w Ustawieniach"
+          "pl": "Anonimowe statystyki, aby ulepszać grę, bez imienia i e-maila; można je wyłączyć w Ustawieniach",
+          "en": "Anonymous statistics to improve the game, with no name or email; you can turn them off in Settings",
+          "es": "Estadísticas anónimas para mejorar el juego, sin nombre ni correo; se pueden desactivar en Ajustes"
         },
         {
           "pt": "Política de privacidade em Configurações → Sobre",
-          "pl": "Polityka prywatności w Ustawienia → O grze"
+          "pl": "Polityka prywatności w Ustawienia → O grze",
+          "en": "Privacy policy in Settings → About",
+          "es": "Política de privacidad en Ajustes → Acerca de"
         },
         {
           "pt": "A conta pode ser excluída também pelo site, sem abrir o jogo",
-          "pl": "Konto można też usunąć na stronie, bez otwierania gry"
+          "pl": "Konto można też usunąć na stronie, bez otwierania gry",
+          "en": "Your account can also be deleted on the website, without opening the game",
+          "es": "La cuenta también se puede eliminar en el sitio web, sin abrir el juego"
         }
       ]
     },
@@ -293,20 +387,28 @@
       "source": "https://playcanv.as/apps/76b7c8ba",
       "title": {
         "pt": "Ranking: bandeira certa",
-        "pl": "Ranking: właściwa flaga"
+        "pl": "Ranking: właściwa flaga",
+        "en": "Ranking: the right flag",
+        "es": "Ranking: la bandera correcta"
       },
       "items": [
         {
           "pt": "O país do ranking agora vem do fuso horário do celular (antes vinha do idioma e podia sair errado)",
-          "pl": "Kraj w rankingu pochodzi teraz ze strefy czasowej telefonu (wcześniej z języka i mógł być błędny)"
+          "pl": "Kraj w rankingu pochodzi teraz ze strefy czasowej telefonu (wcześniej z języka i mógł być błędny)",
+          "en": "The ranking country now comes from the phone's time zone (it used to come from the language and could be wrong)",
+          "es": "El país del ranking ahora viene de la zona horaria del móvil (antes venía del idioma y podía salir mal)"
         },
         {
           "pt": "Quem ficou com a bandeira errada é corrigido sozinho ao abrir o jogo",
-          "pl": "Kto miał złą flagę, zostanie poprawiony sam po otwarciu gry"
+          "pl": "Kto miał złą flagę, zostanie poprawiony sam po otwarciu gry",
+          "en": "Anyone who got the wrong flag is fixed automatically when they open the game",
+          "es": "A quien le tocó la bandera equivocada se le corrige solo al abrir el juego"
         },
         {
           "pt": "Avatares aparecem no ranking",
-          "pl": "Awatary pojawiają się w rankingu"
+          "pl": "Awatary pojawiają się w rankingu",
+          "en": "Avatars show up in the ranking",
+          "es": "Los avatares aparecen en el ranking"
         }
       ]
     },
@@ -317,28 +419,40 @@
       "source": "https://playcanv.as/apps/b64cf4c9",
       "title": {
         "pt": "Ranking e novidades nas cidades",
-        "pl": "Ranking i nowości w miastach"
+        "pl": "Ranking i nowości w miastach",
+        "en": "Ranking and city news",
+        "es": "Ranking y novedades en las ciudades"
       },
       "items": [
         {
           "pt": "Ranking: troféus, XP e XP da semana, no mundo e no seu país (menu → Ranking)",
-          "pl": "Ranking: trofea, XP i XP tygodnia, na świecie i w Twoim kraju (menu → Ranking)"
+          "pl": "Ranking: trofea, XP i XP tygodnia, na świecie i w Twoim kraju (menu → Ranking)",
+          "en": "Ranking: trophies, XP and weekly XP, worldwide and in your country (menu → Ranking)",
+          "es": "Ranking: trofeos, XP y XP de la semana, en el mundo y en tu país (menú → Ranking)"
         },
         {
           "pt": "Tessalônica: às vezes vem tempestade com chuva, e o caminho muda entre floresta, cidade e estrada",
-          "pl": "Tesalonika: czasem nadchodzi burza z deszczem, a droga zmienia się między lasem, miastem i traktem"
+          "pl": "Tesalonika: czasem nadchodzi burza z deszczem, a droga zmienia się między lasem, miastem i traktem",
+          "en": "Thessalonica: sometimes a storm comes with rain, and the path changes between forest, city and road",
+          "es": "Tesalónica: a veces llega una tormenta con lluvia, y el camino cambia entre bosque, ciudad y carretera"
         },
         {
           "pt": "Roma: novos tipos de fase depois da 7ª (contra o relógio, colheita, especiais e mais)",
-          "pl": "Rzym: nowe rodzaje etapów po 7. (na czas, żniwo, specjalne i więcej)"
+          "pl": "Rzym: nowe rodzaje etapów po 7. (na czas, żniwo, specjalne i więcej)",
+          "en": "Rome: new kinds of stages after the 7th (against the clock, harvest, specials and more)",
+          "es": "Roma: nuevos tipos de fase después de la 7.ª (contra reloj, cosecha, especiales y más)"
         },
         {
           "pt": "Configurações: versão do jogo e caixas do mesmo tamanho",
-          "pl": "Ustawienia: wersja gry i pola tej samej wielkości"
+          "pl": "Ustawienia: wersja gry i pola tej samej wielkości",
+          "en": "Settings: game version and boxes of the same size",
+          "es": "Ajustes: versión del juego y cajas del mismo tamaño"
         },
         {
           "pt": "Nomes com palavrões não são aceitos",
-          "pl": "Imiona z przekleństwami nie są przyjmowane"
+          "pl": "Imiona z przekleństwami nie są przyjmowane",
+          "en": "Names with swear words are not accepted",
+          "es": "No se aceptan nombres con palabrotas"
         }
       ]
     },
@@ -349,28 +463,40 @@
       "source": "https://playcanv.as/apps/a316ab8d",
       "title": {
         "pt": "Ajustes em Corinto e Filipos",
-        "pl": "Poprawki w Koryncie i Filippi"
+        "pl": "Poprawki w Koryncie i Filippi",
+        "en": "Corinth and Philippi tweaks",
+        "es": "Ajustes en Corinto y Filipos"
       },
       "items": [
         {
           "pt": "Corinto: a partida só começa depois que o cartão do bônus do herói some",
-          "pl": "Korynt: gra zaczyna się dopiero, gdy zniknie karta bonusu bohatera"
+          "pl": "Korynt: gra zaczyna się dopiero, gdy zniknie karta bonusu bohatera",
+          "en": "Corinth: the match only starts after the hero bonus card disappears",
+          "es": "Corinto: la partida solo empieza después de que desaparece la tarjeta de bonificación del héroe"
         },
         {
           "pt": "Corinto: o alerta do Fofoqueiro e do Inchado não cobre mais as porcentagens dos grupos",
-          "pl": "Korynt: alarm Plotkarza i Nadętego nie zasłania już procentów grup"
+          "pl": "Korynt: alarm Plotkarza i Nadętego nie zasłania już procentów grup",
+          "en": "Corinth: the Gossiper and Puffed-up alert no longer covers the groups' percentages",
+          "es": "Corinto: la alerta del Chismoso y del Engreído ya no tapa los porcentajes de los grupos"
         },
         {
           "pt": "Filipos com o celular em pé: sem a linha preta perto dos pés de São Paulo",
-          "pl": "Filippi z telefonem w pionie: bez czarnej linii przy stopach św. Pawła"
+          "pl": "Filippi z telefonem w pionie: bez czarnej linii przy stopach św. Pawła",
+          "en": "Philippi with the phone upright: no more black line near Saint Paul's feet",
+          "es": "Filipos con el móvil en vertical: sin la línea negra cerca de los pies de San Pablo"
         },
         {
           "pt": "Filipos: na vitória, o terremoto e a chuva de ouro ocupam a tela toda",
-          "pl": "Filippi: przy zwycięstwie trzęsienie ziemi i deszcz złota zajmują cały ekran"
+          "pl": "Filippi: przy zwycięstwie trzęsienie ziemi i deszcz złota zajmują cały ekran",
+          "en": "Philippi: on a win, the earthquake and the golden rain fill the whole screen",
+          "es": "Filipos: al ganar, el terremoto y la lluvia de oro ocupan toda la pantalla"
         },
         {
           "pt": "Contas online: dá para jogar mais partidas seguidas sem o servidor recusar",
-          "pl": "Konta online: można rozegrać więcej gier z rzędu, a serwer ich nie odrzuca"
+          "pl": "Konta online: można rozegrać więcej gier z rzędu, a serwer ich nie odrzuca",
+          "en": "Online accounts: you can play more matches in a row without the server refusing",
+          "es": "Cuentas en línea: se pueden jugar más partidas seguidas sin que el servidor las rechace"
         }
       ]
     },
@@ -381,16 +507,22 @@
       "source": "https://playcanv.as/apps/4abd76bc",
       "title": {
         "pt": "Correção das contas online",
-        "pl": "Poprawka kont online"
+        "pl": "Poprawka kont online",
+        "en": "Online accounts fix",
+        "es": "Corrección de las cuentas en línea"
       },
       "items": [
         {
           "pt": "Vitórias rápidas agora contam na conta online (antes o servidor recusava)",
-          "pl": "Szybkie zwycięstwa liczą się teraz na koncie online (wcześniej serwer je odrzucał)"
+          "pl": "Szybkie zwycięstwa liczą się teraz na koncie online (wcześniej serwer je odrzucał)",
+          "en": "Quick wins now count on your online account (the server used to refuse them)",
+          "es": "Las victorias rápidas ahora cuentan en la cuenta en línea (antes el servidor las rechazaba)"
         },
         {
           "pt": "Quando o servidor não aceita algo, o aviso mostra o motivo",
-          "pl": "Gdy serwer czegoś nie przyjmie, komunikat pokazuje powód"
+          "pl": "Gdy serwer czegoś nie przyjmie, komunikat pokazuje powód",
+          "en": "When the server doesn't accept something, the message shows why",
+          "es": "Cuando el servidor no acepta algo, el aviso muestra el motivo"
         }
       ]
     },
@@ -401,32 +533,46 @@
       "source": "https://playcanv.as/apps/4267c5a6",
       "title": {
         "pt": "Novas cidades por progresso",
-        "pl": "Nowe miasta za postępy"
+        "pl": "Nowe miasta za postępy",
+        "en": "New cities by progress",
+        "es": "Nuevas ciudades por progreso"
       },
       "items": [
         {
           "pt": "Vença as 7 primeiras fases de uma cidade para liberar a próxima",
-          "pl": "Wygraj 7 pierwszych etapów w mieście, aby odblokować następne"
+          "pl": "Wygraj 7 pierwszych etapów w mieście, aby odblokować następne",
+          "en": "Win a city's first 7 stages to unlock the next one",
+          "es": "Gana las 7 primeras fases de una ciudad para desbloquear la siguiente"
         },
         {
           "pt": "No mapa: cadeado nas cidades trancadas e ❓ nas que ainda estão sendo preparadas",
-          "pl": "Na mapie: kłódka przy zablokowanych miastach i ❓ przy tych, które są jeszcze przygotowywane"
+          "pl": "Na mapie: kłódka przy zablokowanych miastach i ❓ przy tych, które są jeszcze przygotowywane",
+          "en": "On the map: a padlock on locked cities and ❓ on those still being prepared",
+          "es": "En el mapa: candado en las ciudades bloqueadas y ❓ en las que aún se están preparando"
         },
         {
           "pt": "A cidade trancada mostra o caminho e leva você para onde dá para jogar agora",
-          "pl": "Zablokowane miasto pokazuje drogę i prowadzi tam, gdzie możesz grać teraz"
+          "pl": "Zablokowane miasto pokazuje drogę i prowadzi tam, gdzie możesz grać teraz",
+          "en": "A locked city shows the way and takes you where you can play now",
+          "es": "La ciudad bloqueada muestra el camino y te lleva adonde puedes jugar ahora"
         },
         {
           "pt": "Correção: logado, o jogo não troca mais de cidade sozinho depois da partida",
-          "pl": "Poprawka: po zalogowaniu gra nie zmienia już sama miasta po meczu"
+          "pl": "Poprawka: po zalogowaniu gra nie zmienia już sama miasta po meczu",
+          "en": "Fix: when signed in, the game no longer switches city by itself after a match",
+          "es": "Corrección: con sesión iniciada, el juego ya no cambia de ciudad solo después de la partida"
         },
         {
           "pt": "Correção: a música não some mais depois de sair de uma partida em Corinto",
-          "pl": "Poprawka: muzyka nie znika już po wyjściu z gry w Koryncie"
+          "pl": "Poprawka: muzyka nie znika już po wyjściu z gry w Koryncie",
+          "en": "Fix: the music no longer disappears after leaving a match in Corinth",
+          "es": "Corrección: la música ya no desaparece al salir de una partida en Corinto"
         },
         {
           "pt": "O cartão do bônus do herói agora some em 3 segundos",
-          "pl": "Karta bonusu bohatera znika teraz po 3 sekundach"
+          "pl": "Karta bonusu bohatera znika teraz po 3 sekundach",
+          "en": "The hero bonus card now disappears after 3 seconds",
+          "es": "La tarjeta de bonificación del héroe ahora desaparece en 3 segundos"
         }
       ]
     },
@@ -437,28 +583,40 @@
       "source": "https://playcanv.as/apps/eebe5b30",
       "title": {
         "pt": "Contas online",
-        "pl": "Konta online"
+        "pl": "Konta online",
+        "en": "Online accounts",
+        "es": "Cuentas en línea"
       },
       "items": [
         {
           "pt": "Entre com o Google em Configurações → Conta e guarde seu progresso na nuvem",
-          "pl": "Zaloguj się przez Google w Ustawienia → Konto i zapisz postępy w chmurze"
+          "pl": "Zaloguj się przez Google w Ustawienia → Konto i zapisz postępy w chmurze",
+          "en": "Sign in with Google in Settings → Account and save your progress in the cloud",
+          "es": "Entra con Google en Ajustes → Cuenta y guarda tu progreso en la nube"
         },
         {
           "pt": "Seu progresso deste aparelho vai para a conta na primeira entrada",
-          "pl": "Postępy z tego urządzenia trafią na konto przy pierwszym logowaniu"
+          "pl": "Postępy z tego urządzenia trafią na konto przy pierwszym logowaniu",
+          "en": "This device's progress moves to the account the first time you sign in",
+          "es": "El progreso de este dispositivo pasa a la cuenta la primera vez que entras"
         },
         {
           "pt": "Logado, partidas, loja, presentes e desafios são conferidos pelo servidor",
-          "pl": "Po zalogowaniu mecze, sklep, prezenty i wyzwania sprawdza serwer"
+          "pl": "Po zalogowaniu mecze, sklep, prezenty i wyzwania sprawdza serwer",
+          "en": "When signed in, matches, shop, gifts and challenges are checked by the server",
+          "es": "Con sesión iniciada, las partidas, la tienda, los regalos y los desafíos los verifica el servidor"
         },
         {
           "pt": "Duelo online vale para a sua conta",
-          "pl": "Pojedynek online liczy się na Twoje konto"
+          "pl": "Pojedynek online liczy się na Twoje konto",
+          "en": "The online duel counts for your account",
+          "es": "El duelo en línea cuenta para tu cuenta"
         },
         {
           "pt": "Atalho ☁️ no Perfil mostra se você está conectado",
-          "pl": "Skrót ☁️ w Profilu pokazuje, czy jesteś połączony"
+          "pl": "Skrót ☁️ w Profilu pokazuje, czy jesteś połączony",
+          "en": "A ☁️ shortcut on the Profile shows whether you're connected",
+          "es": "Un atajo ☁️ en el Perfil muestra si estás conectado"
         }
       ]
     },
@@ -469,28 +627,40 @@
       "source": "https://playcanv.as/apps/2921f793",
       "title": {
         "pt": "Tessalônica e Galácia",
-        "pl": "Tesalonika i Galacja"
+        "pl": "Tesalonika i Galacja",
+        "en": "Thessalonica and Galatia",
+        "es": "Tesalónica y Galacia"
       },
       "items": [
         {
           "pt": "Tessalônica \"Vigiai!\": corrida noturna até o amanhecer, com a lamparina acesa, a turba atrás, lama, ociosos, placas de boato e casas que acendem quando os irmãos acordam. A corrida acelera e os heróis falam frases da Bíblia.",
-          "pl": "Tesalonika „Czuwajcie!”: nocny bieg aż do świtu, z zapaloną lampą, tłumem z tyłu, błotem, próżniakami, tablicami z plotkami i domami, które się rozświetlają, gdy bracia się budzą. Bieg przyspiesza, a bohaterowie mówią zdania z Biblii."
+          "pl": "Tesalonika „Czuwajcie!”: nocny bieg aż do świtu, z zapaloną lampą, tłumem z tyłu, błotem, próżniakami, tablicami z plotkami i domami, które się rozświetlają, gdy bracia się budzą. Bieg przyspiesza, a bohaterowie mówią zdania z Biblii.",
+          "en": "Thessalonica \"Watch!\": a night run until dawn, with your lamp lit, the mob behind you, mud, idlers, rumor signs and houses that light up when the brothers wake. The run speeds up and the heroes say Bible phrases.",
+          "es": "Tesalónica \"¡Velad!\": carrera nocturna hasta el amanecer, con la lámpara encendida, la turba detrás, barro, ociosos, carteles de rumores y casas que se encienden cuando los hermanos despiertan. La carrera acelera y los héroes dicen frases de la Biblia."
         },
         {
           "pt": "Galácia \"Livres!\": quebra-cabeça de deslizar em subníveis (6.1, 6.2…). Perdeu? Volta na mesma cela, com o mesmo mapa.",
-          "pl": "Galacja „Wolni!”: łamigłówka z przesuwaniem w podpoziomach (6.1, 6.2…). Przegrana? Wracasz do tej samej celi z tą samą mapą."
+          "pl": "Galacja „Wolni!”: łamigłówka z przesuwaniem w podpoziomach (6.1, 6.2…). Przegrana? Wracasz do tej samej celi z tą samą mapą.",
+          "en": "Galatia \"Free!\": a sliding puzzle in sublevels (6.1, 6.2…). Lost? You go back to the same cell, with the same layout.",
+          "es": "Galacia \"¡Libres!\": rompecabezas deslizante en subniveles (6.1, 6.2…). ¿Perdiste? Vuelves a la misma celda, con el mismo mapa."
         },
         {
           "pt": "Cartão com o bônus do herói no começo de cada partida.",
-          "pl": "Karta z bonusem bohatera na początku każdej gry."
+          "pl": "Karta z bonusem bohatera na początku każdej gry.",
+          "en": "A card with the hero's bonus at the start of each match.",
+          "es": "Tarjeta con la bonificación del héroe al comienzo de cada partida."
         },
         {
           "pt": "O som para quando o jogo pausa, em todos os minigames.",
-          "pl": "Dźwięk milknie podczas pauzy we wszystkich minigrach."
+          "pl": "Dźwięk milknie podczas pauzy we wszystkich minigrach.",
+          "en": "Sound stops when the game pauses, in every minigame.",
+          "es": "El sonido se detiene cuando el juego se pausa, en todos los minijuegos."
         },
         {
           "pt": "Os heróis carregam mais rápido (o jogo ficou com metade do tamanho).",
-          "pl": "Bohaterowie wczytują się szybciej (gra jest o połowę mniejsza)."
+          "pl": "Bohaterowie wczytują się szybciej (gra jest o połowę mniejsza).",
+          "en": "Heroes load faster (the game is now half the size).",
+          "es": "Los héroes cargan más rápido (el juego ocupa la mitad)."
         }
       ]
     },
@@ -501,44 +671,64 @@
       "source": "https://playcanv.as/apps/e70fc316",
       "title": {
         "pt": "Filipos, Natal e as 7 virtudes",
-        "pl": "Filippi, Boże Narodzenie i 7 cnót"
+        "pl": "Filippi, Boże Narodzenie i 7 cnót",
+        "en": "Philippi, Christmas and the 7 virtues",
+        "es": "Filipos, Navidad y las 7 virtudes"
       },
       "items": [
         {
           "pt": "Filipos: Cântico da meia-noite, um jogo de ritmo com Paulo e Silas na prisão, até o terremoto abrir as portas.",
-          "pl": "Filippi: Pieśń o północy, gra rytmiczna z Pawłem i Sylasem w więzieniu, aż trzęsienie ziemi otworzy drzwi."
+          "pl": "Filippi: Pieśń o północy, gra rytmiczna z Pawłem i Sylasem w więzieniu, aż trzęsienie ziemi otworzy drzwi.",
+          "en": "Philippi: Midnight Hymn, a rhythm game with Paul and Silas in prison, until the earthquake opens the doors.",
+          "es": "Filipos: Cántico de medianoche, un juego de ritmo con Pablo y Silas en la cárcel, hasta que el terremoto abre las puertas."
         },
         {
           "pt": "Músicas de salmos, da Missa gregoriana e de Vivaldi; no Natal, Adeste Fideles e Noite Feliz.",
-          "pl": "Psalmy, chorałowa Msza i Vivaldi; na Boże Narodzenie Adeste Fideles i Cicha noc."
+          "pl": "Psalmy, chorałowa Msza i Vivaldi; na Boże Narodzenie Adeste Fideles i Cicha noc.",
+          "en": "Music from the psalms, the Gregorian Mass and Vivaldi; at Christmas, Adeste Fideles and Silent Night.",
+          "es": "Música de salmos, de la Misa gregoriana y de Vivaldi; en Navidad, Adeste Fideles y Noche de paz."
         },
         {
           "pt": "Skins de Natal dos heróis na Loja, com o avatar do perfil de presente.",
-          "pl": "Świąteczne skórki bohaterów w Sklepie, z awatarem profilu w prezencie."
+          "pl": "Świąteczne skórki bohaterów w Sklepie, z awatarem profilu w prezencie.",
+          "en": "Christmas hero skins in the Shop, with the profile avatar as a gift.",
+          "es": "Aspectos navideños de los héroes en la Tienda, con el avatar del perfil de regalo."
         },
         {
           "pt": "Os níveis viram as 7 virtudes, da Temperança à Caridade.",
-          "pl": "Poziomy stają się 7 cnotami, od Umiarkowania do Miłości."
+          "pl": "Poziomy stają się 7 cnotami, od Umiarkowania do Miłości.",
+          "en": "Levels become the 7 virtues, from Temperance to Charity.",
+          "es": "Los niveles pasan a ser las 7 virtudes, de la Templanza a la Caridad."
         },
         {
           "pt": "Loja nova, com categorias, cards grandes e um item em destaque.",
-          "pl": "Nowy sklep z kategoriami, dużymi kartami i wyróżnionym przedmiotem."
+          "pl": "Nowy sklep z kategoriami, dużymi kartami i wyróżnionym przedmiotem.",
+          "en": "A new Shop, with categories, big cards and a featured item.",
+          "es": "Tienda nueva, con categorías, tarjetas grandes y un artículo destacado."
         },
         {
           "pt": "Heróis com moldura pela classe, avatares desenhados para todos e São Lucas renovado.",
-          "pl": "Bohaterowie z ramką według klasy, rysowane awatary dla wszystkich i odnowiony święty Łukasz."
+          "pl": "Bohaterowie z ramką według klasy, rysowane awatary dla wszystkich i odnowiony święty Łukasz.",
+          "en": "Heroes framed by class, drawn avatars for everyone and a refreshed Saint Luke.",
+          "es": "Héroes con marco según la clase, avatares dibujados para todos y San Lucas renovado."
         },
         {
           "pt": "O mapa das cartas agora fica sobre uma mesa da época, com lamparinas acesas.",
-          "pl": "Mapa listów leży teraz na stole z epoki, z zapalonymi lampkami."
+          "pl": "Mapa listów leży teraz na stole z epoki, z zapalonymi lampkami.",
+          "en": "The letters map now sits on a period table, with lit oil lamps.",
+          "es": "El mapa de las cartas ahora está sobre una mesa de la época, con lamparillas encendidas."
         },
         {
           "pt": "Multiplayer entra direto com o herói que você está usando.",
-          "pl": "Multiplayer startuje od razu z bohaterem, którym grasz."
+          "pl": "Multiplayer startuje od razu z bohaterem, którym grasz.",
+          "en": "Multiplayer starts right away with the hero you're using.",
+          "es": "El multijugador entra directo con el héroe que estás usando."
         },
         {
           "pt": "Bíblia em português do Pe. Matos Soares e mais folga no tempo do toque.",
-          "pl": "Portugalska Biblia w przekładzie ks. Matosa Soaresa i więcej luzu w czasie dotknięcia."
+          "pl": "Portugalska Biblia w przekładzie ks. Matosa Soaresa i więcej luzu w czasie dotknięcia.",
+          "en": "Portuguese Bible by Fr. Matos Soares and more leeway in tap timing.",
+          "es": "Biblia en portugués del P. Matos Soares y más margen en el tiempo del toque."
         }
       ]
     },
@@ -549,44 +739,64 @@
       "source": "https://playcanv.as/apps/8674a4e2",
       "title": {
         "pt": "Heróis com troféus próprios e Desafios",
-        "pl": "Bohaterowie z własnymi trofeami i Wyzwania"
+        "pl": "Bohaterowie z własnymi trofeami i Wyzwania",
+        "en": "Heroes with their own trophies, and Challenges",
+        "es": "Héroes con trofeos propios y Desafíos"
       },
       "items": [
         {
           "pt": "Os troféus agora são de cada herói (os que você já tinha foram para o herói que você usava)",
-          "pl": "Trofea należą teraz do każdego bohatera (dotychczasowe trafiły do bohatera, którym grałeś)"
+          "pl": "Trofea należą teraz do każdego bohatera (dotychczasowe trafiły do bohatera, którym grałeś)",
+          "en": "Trophies now belong to each hero (the ones you had went to the hero you were using)",
+          "es": "Los trofeos ahora son de cada héroe (los que ya tenías pasaron al héroe que usabas)"
         },
         {
           "pt": "A classe do herói (Bronze, Prata, Ouro, Platina, Diamante e Lendário) vira a moldura do avatar",
-          "pl": "Klasa bohatera (Brąz, Srebro, Złoto, Platyna, Diament i Legenda) staje się ramką awatara"
+          "pl": "Klasa bohatera (Brąz, Srebro, Złoto, Platyna, Diament i Legenda) staje się ramką awatara",
+          "en": "The hero's class (Bronze, Silver, Gold, Platinum, Diamond and Legendary) becomes the avatar frame",
+          "es": "La clase del héroe (Bronce, Plata, Oro, Platino, Diamante y Legendario) se convierte en el marco del avatar"
         },
         {
           "pt": "Novos avatares de cada herói e de Corinto e Roma, liberados pelos troféus e pelas jornadas vencidas",
-          "pl": "Nowe awatary każdego bohatera oraz Koryntu i Rzymu, odblokowywane trofeami i wygranymi wyprawami"
+          "pl": "Nowe awatary każdego bohatera oraz Koryntu i Rzymu, odblokowywane trofeami i wygranymi wyprawami",
+          "en": "New avatars for each hero and for Corinth and Rome, unlocked by trophies and journeys won",
+          "es": "Nuevos avatares de cada héroe y de Corinto y Roma, desbloqueados por los trofeos y las jornadas ganadas"
         },
         {
           "pt": "Cada herói tem um bônus no modo sozinho: Paulo ganha uma segunda chance, Barnabé ignora o primeiro erro, Timóteo tem mais tempo, Priscila tem mais folga e Lucas, uma vida a mais",
-          "pl": "Każdy bohater ma bonus w trybie solo: Paweł dostaje drugą szansę, Barnaba pomija pierwszy błąd, Tymoteusz ma więcej czasu, Pryscylla więcej luzu, a Łukasz dodatkowe życie"
+          "pl": "Każdy bohater ma bonus w trybie solo: Paweł dostaje drugą szansę, Barnaba pomija pierwszy błąd, Tymoteusz ma więcej czasu, Pryscylla więcej luzu, a Łukasz dodatkowe życie",
+          "en": "Each hero has a solo-mode bonus: Paul gets a second chance, Barnabas ignores the first mistake, Timothy has more time, Priscilla has more leeway and Luke has an extra life",
+          "es": "Cada héroe tiene una bonificación en el modo individual: Pablo gana una segunda oportunidad, Bernabé ignora el primer error, Timoteo tiene más tiempo, Priscila tiene más margen y Lucas, una vida más"
         },
         {
           "pt": "Home com JOGAR e MULTIPLAYER: no multiplayer a cidade e o papel são sorteados",
-          "pl": "Ekran główny z GRAJ i MULTIPLAYER: w multiplayerze miasto i rola są losowane"
+          "pl": "Ekran główny z GRAJ i MULTIPLAYER: w multiplayerze miasto i rola są losowane",
+          "en": "Home with PLAY and MULTIPLAYER: in multiplayer the city and role are drawn at random",
+          "es": "Inicio con JUGAR y MULTIJUGADOR: en el multijugador la ciudad y el papel se sortean"
         },
         {
           "pt": "Desafios: 3 missões por dia (com uma troca grátis), missões da semana e o Desafio do Dia, igual para todos",
-          "pl": "Wyzwania: 3 misje dziennie (z jedną darmową zmianą), misje tygodnia i Wyzwanie dnia, takie samo dla wszystkich"
+          "pl": "Wyzwania: 3 misje dziennie (z jedną darmową zmianą), misje tygodnia i Wyzwanie dnia, takie samo dla wszystkich",
+          "en": "Challenges: 3 missions a day (with one free swap), weekly missions and the Daily Challenge, the same for everyone",
+          "es": "Desafíos: 3 misiones al día (con un cambio gratis), misiones de la semana y el Desafío del Día, igual para todos"
         },
         {
           "pt": "O XP agora vem só do multiplayer",
-          "pl": "Doświadczenie (XP) zdobywa się teraz tylko w multiplayerze"
+          "pl": "Doświadczenie (XP) zdobywa się teraz tylko w multiplayerze",
+          "en": "XP now comes only from multiplayer",
+          "es": "El XP ahora viene solo del multijugador"
         },
         {
           "pt": "Corinto e Roma podem ir até a jornada 100",
-          "pl": "Korynt i Rzym można przejść aż do wyprawy 100"
+          "pl": "Korynt i Rzym można przejść aż do wyprawy 100",
+          "en": "Corinth and Rome can go up to journey 100",
+          "es": "Corinto y Roma pueden llegar hasta la jornada 100"
         },
         {
           "pt": "Roma traduzida para o polonês",
-          "pl": "Rzym przetłumaczony na polski"
+          "pl": "Rzym przetłumaczony na polski",
+          "en": "Rome translated into Polish",
+          "es": "Roma traducida al polaco"
         }
       ]
     }

@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Living Letter — Release notes</title>
+    <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+    <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates-en.xml" rel="self" type="application/rss+xml"/>
+    <description>What changed in each version of Living Letter.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 04 Dec 2026 14:44:04 GMT</lastBuildDate>
+    <item>
+      <title>v0.10.0 — English and Spanish</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.10.0</guid>
+      <pubDate>Fri, 04 Dec 2026 14:44:04 GMT</pubDate>
+      <description><![CDATA[<ul><li>The game is now in 4 languages: Portuguese, Polish, English and Spanish (Settings → Language)</li><li>The Bible in English (Douay-Rheims) and Spanish (Santa Biblia libre para el mundo), with the game's verses taken from them</li><li>Numbers in each language's format and automatic biblical names in English and Spanish</li></ul><p>Version 266484fb02</p>]]></description>
+    </item>
+    <item>
+      <title>v0.9.1 — Novo nome: Carta Viva</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.9.1</guid>
+      <pubDate>Fri, 04 Dec 2026 12:30:48 GMT</pubDate>
+      <description><![CDATA[<ul><li>O jogo agora se chama Carta Viva, como a &quot;carta de Cristo&quot; de 2 Coríntios 3,3</li><li>Tela de carregamento e convite de desafio com o nome novo</li></ul><p>Version 889f4dbd52</p>]]></description>
+    </item>
+    <item>
+      <title>v0.9.0 — Multiplayer por virtude</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.9.0</guid>
+      <pubDate>Fri, 04 Dec 2026 10:45:17 GMT</pubDate>
+      <description><![CDATA[<ul><li>O MULTIPLAYER abre para quem liberou todas as cidades</li><li>Quanto mais XP, mais difíceis os duelos: as fases vão da jornada 8 até a 100, conforme a sua virtude</li><li>Você enfrenta jogadores com XP parecido com o seu</li><li>Quem perde o duelo perde XP (metade do que ganharia; o XP não fica abaixo de 0) e pode cair de nível</li><li>Sair no meio do duelo conta como derrota</li><li>A tela de espera mostra o XP e a virtude de cada jogador</li></ul><p>Version 3fc8dd060a</p>]]></description>
+    </item>
+    <item>
+      <title>v0.8.2 — Objetivos variados no duelo</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.8.2</guid>
+      <pubDate>Thu, 03 Dec 2026 20:47:19 GMT</pubDate>
+      <description><![CDATA[<ul><li>Roma no MULTIPLAYER: cada duelo sorteia um de 12 objetivos (Dois povos, A grande colheita, Dons, Pontos, Pomba e ramo, Um corpo…), não é mais sempre enxerto e pedra</li><li>Tessalônica no duelo: a corrida pode ter qualquer perigo das jornadas 2 a 6 (turba, dorminhocos, boatos, ociosos e tempestade)</li><li>Galácia no duelo: quebra-cabeças de todos os tipos, inclusive espiões e 4 celas</li><li>O robô da Galácia joga melhor nos quebra-cabeças difíceis</li></ul><p>Version 135db2702d</p>]]></description>
+    </item>
+    <item>
+      <title>v0.8.1 — Duelos variados e Natal no duelo</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.8.1</guid>
+      <pubDate>Thu, 03 Dec 2026 20:17:04 GMT</pubDate>
+      <description><![CDATA[<ul><li>Contra o robô, as partidas não se repetem mais: cada robô que você enfrenta é novo (Roma, Galácia, Filipos e Tessalônica)</li><li>Filipos no duelo: a música é sorteada entre 16 do repertório, e no Natal as músicas natalinas também entram</li><li>Quem enfrenta uma partida gravada toca a mesma música que o rival tocou</li><li>A barra de XP da Home conta o XP até a próxima virtude, igual ao Ranking</li><li>No Ranking, as virtudes conquistadas mostram a barra cheia</li><li>Home em pé: a trilha de troféus não fica mais colada nos recursos</li></ul><p>Version 554ae9a01e</p>]]></description>
+    </item>
+    <item>
+      <title>v0.8.0 — Heróis na loja, Ranking e músicas de Natal</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.8.0</guid>
+      <pubDate>Thu, 03 Dec 2026 11:21:35 GMT</pubDate>
+      <description><![CDATA[<ul><li>Novos heróis na Loja: Barnabé, Timóteo, Priscila e Lucas custam 500 moedas cada (São Paulo continua grátis; quem já jogou com um herói continua com ele)</li><li>Filipos: 11 músicas novas. Em dezembro, as primeiras jornadas tocam músicas de Natal; também chegaram a Ave Maria de Schubert e cantos gregorianos como a Salve Rainha e o Tantum Ergo</li><li>MULTIPLAYER: Corinto ao vivo só entra no sorteio quando tem mais gente procurando partida; quando alguém está esperando, vocês se encontram</li><li>&quot;Novo duelo&quot; no fim da partida gira a roleta de novo e mantém o seu papel</li><li>A tela de espera mostra a virtude do ranking de cada jogador</li><li>No duelo de Filipos são sempre 4 botões</li><li>Corinto: um grupo em 0% vai embora em 3 segundos; a missão some assim que a partida começa</li><li>&quot;Níveis&quot; agora é Ranking, com a barra contando o XP até a próxima virtude</li><li>Home com contadores maiores e a barra de XP na cor da sua virtude</li><li>Ajustes de tela: Loja e Ranking cabem no celular deitado; com o celular em pé, o rival aparece ao lado do título no duelo; Desafio do Dia vencido não mostra mais o JOGAR</li></ul><p>Version baacc36dbf</p>]]></description>
+    </item>
+    <item>
+      <title>v0.7.0 — Duelo em todas as cidades</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.7.0</guid>
+      <pubDate>Tue, 01 Dec 2026 13:50:06 GMT</pubDate>
+      <description><![CDATA[<ul><li>Roma, Galácia, Filipos e Tessalônica entram no MULTIPLAYER: você joga contra a partida gravada de outra pessoa, vê os pontos e os objetivos dela ao vivo, e o resultado sai na hora</li><li>O rival atrapalha: pedras no tabuleiro em Roma, jugo na Galácia, lama na estrada em Tessalônica (e lá ele corre junto)</li><li>Desafie um amigo por link para jogar contra a sua partida, e peça revanche</li><li>O multiplayer agora pede a conta do Google</li><li>Músicas de fundo na Home, em Corinto, Roma e Galácia</li><li>Chuva nova na Tessalônica, com gotas na tela</li><li>Cada jogador novo ganha um nome bíblico</li><li>Barras de XP e troféus novas; Novidades agora fica em Configurações → Sobre</li></ul><p>Version a55fb198f2</p>]]></description>
+    </item>
+    <item>
+      <title>v0.6.6 — Novidades no jogo</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.6.6</guid>
+      <pubDate>Mon, 30 Nov 2026 14:21:15 GMT</pubDate>
+      <description><![CDATA[<ul><li>Novidades: veja o que mudou em cada versão em Configurações → Novidades; uma bolinha vermelha avisa quando sai versão nova</li><li>Estatísticas anônimas para melhorar o jogo, sem nome nem e-mail; dá para desligar em Configurações</li><li>Política de privacidade em Configurações → Sobre</li><li>A conta pode ser excluída também pelo site, sem abrir o jogo</li></ul><p>Version 7323d32573</p>]]></description>
+    </item>
+    <item>
+      <title>v0.6.5 — Ranking: bandeira certa</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.6.5</guid>
+      <pubDate>Mon, 30 Nov 2026 10:53:43 GMT</pubDate>
+      <description><![CDATA[<ul><li>O país do ranking agora vem do fuso horário do celular (antes vinha do idioma e podia sair errado)</li><li>Quem ficou com a bandeira errada é corrigido sozinho ao abrir o jogo</li><li>Avatares aparecem no ranking</li></ul><p>Version e2175259ae</p>]]></description>
+    </item>
+    <item>
+      <title>v0.6.4 — Ranking e novidades nas cidades</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.6.4</guid>
+      <pubDate>Sun, 29 Nov 2026 12:28:42 GMT</pubDate>
+      <description><![CDATA[<ul><li>Ranking: troféus, XP e XP da semana, no mundo e no seu país (menu → Ranking)</li><li>Tessalônica: às vezes vem tempestade com chuva, e o caminho muda entre floresta, cidade e estrada</li><li>Roma: novos tipos de fase depois da 7ª (contra o relógio, colheita, especiais e mais)</li><li>Configurações: versão do jogo e caixas do mesmo tamanho</li><li>Nomes com palavrões não são aceitos</li></ul><p>Version 7eefe3b44a</p>]]></description>
+    </item>
+    <item>
+      <title>v0.6.3 — Ajustes em Corinto e Filipos</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.6.3</guid>
+      <pubDate>Sat, 28 Nov 2026 17:48:27 GMT</pubDate>
+      <description><![CDATA[<ul><li>Corinto: a partida só começa depois que o cartão do bônus do herói some</li><li>Corinto: o alerta do Fofoqueiro e do Inchado não cobre mais as porcentagens dos grupos</li><li>Filipos com o celular em pé: sem a linha preta perto dos pés de São Paulo</li><li>Filipos: na vitória, o terremoto e a chuva de ouro ocupam a tela toda</li><li>Contas online: dá para jogar mais partidas seguidas sem o servidor recusar</li></ul><p>Version 6169c0969f</p>]]></description>
+    </item>
+    <item>
+      <title>v0.6.2 — Correção das contas online</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.6.2</guid>
+      <pubDate>Sat, 28 Nov 2026 12:39:24 GMT</pubDate>
+      <description><![CDATA[<ul><li>Vitórias rápidas agora contam na conta online (antes o servidor recusava)</li><li>Quando o servidor não aceita algo, o aviso mostra o motivo</li></ul><p>Version 2feebd85cb</p>]]></description>
+    </item>
+    <item>
+      <title>v0.6.1 — Novas cidades por progresso</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.6.1</guid>
+      <pubDate>Sat, 28 Nov 2026 11:54:29 GMT</pubDate>
+      <description><![CDATA[<ul><li>Vença as 7 primeiras fases de uma cidade para liberar a próxima</li><li>No mapa: cadeado nas cidades trancadas e ❓ nas que ainda estão sendo preparadas</li><li>A cidade trancada mostra o caminho e leva você para onde dá para jogar agora</li><li>Correção: logado, o jogo não troca mais de cidade sozinho depois da partida</li><li>Correção: a música não some mais depois de sair de uma partida em Corinto</li><li>O cartão do bônus do herói agora some em 3 segundos</li></ul><p>Version d5907cdd30</p>]]></description>
+    </item>
+    <item>
+      <title>v0.6.0 — Contas online</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.6.0</guid>
+      <pubDate>Sat, 28 Nov 2026 08:28:23 GMT</pubDate>
+      <description><![CDATA[<ul><li>Entre com o Google em Configurações → Conta e guarde seu progresso na nuvem</li><li>Seu progresso deste aparelho vai para a conta na primeira entrada</li><li>Logado, partidas, loja, presentes e desafios são conferidos pelo servidor</li><li>Duelo online vale para a sua conta</li><li>Atalho ☁️ no Perfil mostra se você está conectado</li></ul><p>Version 94898e5269</p>]]></description>
+    </item>
+    <item>
+      <title>v0.5.0 — Tessalônica e Galácia</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.5.0</guid>
+      <pubDate>Fri, 27 Nov 2026 10:03:30 GMT</pubDate>
+      <description><![CDATA[<ul><li>Tessalônica &quot;Vigiai!&quot;: corrida noturna até o amanhecer, com a lamparina acesa, a turba atrás, lama, ociosos, placas de boato e casas que acendem quando os irmãos acordam. A corrida acelera e os heróis falam frases da Bíblia.</li><li>Galácia &quot;Livres!&quot;: quebra-cabeça de deslizar em subníveis (6.1, 6.2…). Perdeu? Volta na mesma cela, com o mesmo mapa.</li><li>Cartão com o bônus do herói no começo de cada partida.</li><li>O som para quando o jogo pausa, em todos os minigames.</li><li>Os heróis carregam mais rápido (o jogo ficou com metade do tamanho).</li></ul><p>Version e7673a2fa1</p>]]></description>
+    </item>
+    <item>
+      <title>v0.4.0 — Filipos, Natal e as 7 virtudes</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.4.0</guid>
+      <pubDate>Thu, 26 Nov 2026 09:38:55 GMT</pubDate>
+      <description><![CDATA[<ul><li>Filipos: Cântico da meia-noite, um jogo de ritmo com Paulo e Silas na prisão, até o terremoto abrir as portas.</li><li>Músicas de salmos, da Missa gregoriana e de Vivaldi; no Natal, Adeste Fideles e Noite Feliz.</li><li>Skins de Natal dos heróis na Loja, com o avatar do perfil de presente.</li><li>Os níveis viram as 7 virtudes, da Temperança à Caridade.</li><li>Loja nova, com categorias, cards grandes e um item em destaque.</li><li>Heróis com moldura pela classe, avatares desenhados para todos e São Lucas renovado.</li><li>O mapa das cartas agora fica sobre uma mesa da época, com lamparinas acesas.</li><li>Multiplayer entra direto com o herói que você está usando.</li><li>Bíblia em português do Pe. Matos Soares e mais folga no tempo do toque.</li></ul><p>Version 24e31fd945</p>]]></description>
+    </item>
+    <item>
+      <title>v0.3.0 — Heróis com troféus próprios e Desafios</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.3.0</guid>
+      <pubDate>Tue, 24 Nov 2026 17:15:20 GMT</pubDate>
+      <description><![CDATA[<ul><li>Os troféus agora são de cada herói (os que você já tinha foram para o herói que você usava)</li><li>A classe do herói (Bronze, Prata, Ouro, Platina, Diamante e Lendário) vira a moldura do avatar</li><li>Novos avatares de cada herói e de Corinto e Roma, liberados pelos troféus e pelas jornadas vencidas</li><li>Cada herói tem um bônus no modo sozinho: Paulo ganha uma segunda chance, Barnabé ignora o primeiro erro, Timóteo tem mais tempo, Priscila tem mais folga e Lucas, uma vida a mais</li><li>Home com JOGAR e MULTIPLAYER: no multiplayer a cidade e o papel são sorteados</li><li>Desafios: 3 missões por dia (com uma troca grátis), missões da semana e o Desafio do Dia, igual para todos</li><li>O XP agora vem só do multiplayer</li><li>Corinto e Roma podem ir até a jornada 100</li><li>Roma traduzida para o polonês</li></ul><p>Version 3a67b1dd18</p>]]></description>
+    </item>
+  </channel>
+</rss>

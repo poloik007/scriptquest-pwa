@@ -6,7 +6,14 @@
     <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates-pl.xml" rel="self" type="application/rss+xml"/>
     <description>Co się zmieniło w każdej wersji gry Żywy List.</description>
     <language>pl</language>
-    <lastBuildDate>Fri, 04 Dec 2026 12:30:48 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:44:04 GMT</lastBuildDate>
+    <item>
+      <title>v0.10.0 — Angielski i hiszpański</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.10.0</guid>
+      <pubDate>Fri, 04 Dec 2026 14:44:04 GMT</pubDate>
+      <description><![CDATA[<ul><li>Gra jest teraz w 4 językach: portugalskim, polskim, angielskim i hiszpańskim (Ustawienia → Język)</li><li>Biblia po angielsku (Douay-Rheims) i po hiszpańsku (Santa Biblia libre para el mundo), z wersetami w grze wziętymi z nich</li><li>Liczby w formacie każdego języka i automatyczne biblijne imiona po angielsku i hiszpańsku</li></ul><p>Wersja 266484fb02</p>]]></description>
+    </item>
     <item>
       <title>v0.9.1 — Nowa nazwa: Żywy List</title>
       <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>

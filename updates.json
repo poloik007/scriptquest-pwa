@@ -3,11 +3,45 @@
     "site": "https://poloik007.github.io/scriptquest-site/#/atualizacoes",
     "rss": {
       "pt": "https://poloik007.github.io/scriptquest-pwa/updates.xml",
-      "pl": "https://poloik007.github.io/scriptquest-pwa/updates-pl.xml"
+      "pl": "https://poloik007.github.io/scriptquest-pwa/updates-pl.xml",
+      "en": "https://poloik007.github.io/scriptquest-pwa/updates-en.xml",
+      "es": "https://poloik007.github.io/scriptquest-pwa/updates-es.xml"
     }
   },
-  "updated": "2026-12-04T12:30:48Z",
+  "updated": "2026-12-04T14:44:04Z",
   "releases": [
+    {
+      "version": "0.10.0",
+      "build": "266484fb02",
+      "date": "2026-12-04T14:44:04Z",
+      "source": "carta-viva-0.10.0.zip",
+      "title": {
+        "pt": "Inglês e espanhol",
+        "pl": "Angielski i hiszpański",
+        "en": "English and Spanish",
+        "es": "Inglés y español"
+      },
+      "items": [
+        {
+          "pt": "O jogo agora está em 4 idiomas: português, polonês, inglês e espanhol (Configurações → Idioma)",
+          "pl": "Gra jest teraz w 4 językach: portugalskim, polskim, angielskim i hiszpańskim (Ustawienia → Język)",
+          "en": "The game is now in 4 languages: Portuguese, Polish, English and Spanish (Settings → Language)",
+          "es": "El juego ya está en 4 idiomas: portugués, polaco, inglés y español (Ajustes → Idioma)"
+        },
+        {
+          "pt": "Bíblia em inglês (Douay-Rheims) e em espanhol (Santa Biblia libre para el mundo), com os versículos do jogo tirados delas",
+          "pl": "Biblia po angielsku (Douay-Rheims) i po hiszpańsku (Santa Biblia libre para el mundo), z wersetami w grze wziętymi z nich",
+          "en": "The Bible in English (Douay-Rheims) and Spanish (Santa Biblia libre para el mundo), with the game's verses taken from them",
+          "es": "La Biblia en inglés (Douay-Rheims) y en español (Santa Biblia libre para el mundo), con los versículos del juego sacados de ellas"
+        },
+        {
+          "pt": "Números no formato de cada idioma e nomes bíblicos automáticos em inglês e espanhol",
+          "pl": "Liczby w formacie każdego języka i automatyczne biblijne imiona po angielsku i hiszpańsku",
+          "en": "Numbers in each language's format and automatic biblical names in English and Spanish",
+          "es": "Números en el formato de cada idioma y nombres bíblicos automáticos en inglés y español"
+        }
+      ]
+    },
     {
       "version": "0.9.1",
       "build": "889f4dbd52",

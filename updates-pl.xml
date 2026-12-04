@@ -1,12 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>ScriptQuest — Informacje o aktualizacjach</title>
+    <title>Żywy List — Informacje o aktualizacjach</title>
     <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
     <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates-pl.xml" rel="self" type="application/rss+xml"/>
-    <description>Co się zmieniło w każdej wersji ScriptQuest.</description>
+    <description>Co się zmieniło w każdej wersji gry Żywy List.</description>
     <language>pl</language>
-    <lastBuildDate>Fri, 04 Dec 2026 10:45:17 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:30:48 GMT</lastBuildDate>
+    <item>
+      <title>v0.9.1 — Nowa nazwa: Żywy List</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.9.1</guid>
+      <pubDate>Fri, 04 Dec 2026 12:30:48 GMT</pubDate>
+      <description><![CDATA[<ul><li>Gra nazywa się teraz Żywy List, jak „list Chrystusowy” z 2 Listu do Koryntian 3,3</li><li>Ekran ładowania i zaproszenie do pojedynku z nową nazwą</li></ul><p>Wersja 889f4dbd52</p>]]></description>
+    </item>
     <item>
       <title>v0.9.0 — Multiplayer według cnoty</title>
       <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>

@@ -6,8 +6,28 @@
       "pl": "https://poloik007.github.io/scriptquest-pwa/updates-pl.xml"
     }
   },
-  "updated": "2026-12-04T10:45:17Z",
+  "updated": "2026-12-04T12:30:48Z",
   "releases": [
+    {
+      "version": "0.9.1",
+      "build": "889f4dbd52",
+      "date": "2026-12-04T12:30:48Z",
+      "source": "sq-091.zip",
+      "title": {
+        "pt": "Novo nome: Carta Viva",
+        "pl": "Nowa nazwa: Żywy List"
+      },
+      "items": [
+        {
+          "pt": "O jogo agora se chama Carta Viva, como a \"carta de Cristo\" de 2 Coríntios 3,3",
+          "pl": "Gra nazywa się teraz Żywy List, jak „list Chrystusowy” z 2 Listu do Koryntian 3,3"
+        },
+        {
+          "pt": "Tela de carregamento e convite de desafio com o nome novo",
+          "pl": "Ekran ładowania i zaproszenie do pojedynku z nową nazwą"
+        }
+      ]
+    },
     {
       "version": "0.9.0",
       "build": "3fc8dd060a",

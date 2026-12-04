@@ -1,4 +1,4 @@
-// Tela de carregamento do ScriptQuest (substitui o splash padrão do PlayCanvas).
+// Tela de carregamento do Carta Viva (pl: Żywy List) (substitui o splash padrão do PlayCanvas).
 // GERADO por tools/build-loading-screen.cjs a partir de tools/loading-screen.template.js — edite o template.
 //
 // No Editor: Settings → Loading Screen → Select existing → este script.
@@ -22,8 +22,8 @@ pc.script.createLoadingScreen(function (app) {
         if (save && save.settings && save.settings.locale === 'pl') locale = 'pl';
     } catch (e) { /* sem storage */ }
     var T = {
-        pt: { tag: 'Aventura bíblica com o apóstolo Paulo', load: 'Carregando…', prep: 'Preparando a cidade…' },
-        pl: { tag: 'Biblijna przygoda z apostołem Pawłem', load: 'Ładowanie…', prep: 'Przygotowywanie miasta…' }
+        pt: { name: ['Carta', 'Viva'], tag: 'Aventura bíblica com o apóstolo Paulo', load: 'Carregando…', prep: 'Preparando a cidade…' },
+        pl: { name: ['Żywy', 'List'], tag: 'Biblijna przygoda z apostołem Pawłem', load: 'Ładowanie…', prep: 'Przygotowywanie miasta…' }
     }[locale];
 
     // Luzes da ilustração (frações da imagem): lampiões e lua pulsam por cima da arte.
@@ -95,8 +95,8 @@ pc.script.createLoadingScreen(function (app) {
     root.innerHTML =
         '<div class="scene"><div class="bg"></div><div class="fx"></div></div><div class="shade"></div>' +
         '<div class="mid">' +
-        '  <div class="logo" aria-label="ScriptQuest"><span class="back">ScriptQuest</span>' +
-        '    <span class="front"><b>Script</b><i>Quest</i></span><span class="sheen">ScriptQuest</span></div>' +
+        '  <div class="logo" aria-label="' + T.name.join(' ') + '"><span class="back">' + T.name.join(' ') + '</span>' +
+        '    <span class="front"><b>' + T.name[0] + '</b> <i>' + T.name[1] + '</i></span><span class="sheen">' + T.name.join(' ') + '</span></div>' +
         '  <div class="tag"></div>' +
         '</div>' +
         '<div class="foot"><div class="row"><span class="hint"></span><span class="pct">0%</span></div>' +

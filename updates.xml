@@ -1,12 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>ScriptQuest — Notas de atualização</title>
+    <title>Carta Viva — Notas de atualização</title>
     <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
     <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates.xml" rel="self" type="application/rss+xml"/>
-    <description>O que mudou em cada versão do ScriptQuest.</description>
+    <description>O que mudou em cada versão do Carta Viva.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 04 Dec 2026 10:45:17 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:30:48 GMT</lastBuildDate>
+    <item>
+      <title>v0.9.1 — Novo nome: Carta Viva</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.9.1</guid>
+      <pubDate>Fri, 04 Dec 2026 12:30:48 GMT</pubDate>
+      <description><![CDATA[<ul><li>O jogo agora se chama Carta Viva, como a &quot;carta de Cristo&quot; de 2 Coríntios 3,3</li><li>Tela de carregamento e convite de desafio com o nome novo</li></ul><p>Versão 889f4dbd52</p>]]></description>
+    </item>
     <item>
       <title>v0.9.0 — Multiplayer por virtude</title>
       <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>

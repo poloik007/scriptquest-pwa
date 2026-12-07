@@ -8,8 +8,34 @@
       "es": "https://poloik007.github.io/scriptquest-pwa/updates-es.xml"
     }
   },
-  "updated": "2026-12-04T14:44:04Z",
+  "updated": "2026-12-07T09:15:05Z",
   "releases": [
+    {
+      "version": "0.10.1",
+      "build": "75c2a4cb70",
+      "date": "2026-12-07T09:15:05Z",
+      "source": "carta-viva-0.10.1.zip",
+      "title": {
+        "pt": "Correções",
+        "pl": "Poprawki",
+        "en": "Fixes",
+        "es": "Correcciones"
+      },
+      "items": [
+        {
+          "pt": "Com conta conectada, o idioma escolhido não volta mais para o português ao abrir o jogo",
+          "pl": "Po zalogowaniu wybrany język nie wraca już do portugalskiego przy otwieraniu gry",
+          "en": "With an account signed in, the chosen language no longer switches back to Portuguese when you open the game",
+          "es": "Con la cuenta conectada, el idioma elegido ya no vuelve al portugués al abrir el juego"
+        },
+        {
+          "pt": "Tessalônica: com a skin de Natal, o herói começava a correr depois do cenário; agora larga junto",
+          "pl": "Tesalonika: ze skórką bożonarodzeniową bohater zaczynał biec później niż ruszało tło; teraz startuje razem z nim",
+          "en": "Thessalonica: with the Christmas skin, the hero started running after the scenery moved; now they start together",
+          "es": "Tesalónica: con el aspecto de Navidad, el héroe empezaba a correr después del escenario; ahora salen juntos"
+        }
+      ]
+    },
     {
       "version": "0.10.0",
       "build": "266484fb02",

@@ -6,7 +6,14 @@
     <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates-pl.xml" rel="self" type="application/rss+xml"/>
     <description>Co się zmieniło w każdej wersji gry Żywy List.</description>
     <language>pl</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:15:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:51:06 GMT</lastBuildDate>
+    <item>
+      <title>v0.10.2 — Aktualizacja przy otwieraniu</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.10.2</guid>
+      <pubDate>Mon, 07 Dec 2026 09:51:06 GMT</pubDate>
+      <description><![CDATA[<ul><li>Przy otwieraniu gra sprawdza, czy jest nowa wersja, i od razu w niej startuje; po aktualizacji nie trzeba już zamykać i otwierać jej ponownie</li></ul><p>Wersja 1c6724ad84</p>]]></description>
+    </item>
     <item>
       <title>v0.10.1 — Poprawki</title>
       <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>

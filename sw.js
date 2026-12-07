@@ -1,9 +1,15 @@
 // Gerado por tools/build-pwa.cjs — não editar à mão.
-const VERSION = '75c2a4cb70';
+const VERSION = '1c6724ad84';
 const CACHE = 'sq-' + VERSION;
 const SHELL = ["./","2649099.json","__game-scripts.js","__loading__.js","__modules__.js","__settings__.js","__start__.js","config.json","manifest.webmanifest","playcanvas-stable.min.js","pwa/apple-touch-icon.png","pwa/icon-192.png","pwa/icon-512.png","pwa/maskable-192.png","pwa/maskable-512.png","styles.css"];
 self.addEventListener('install', (e) => {
-    e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
+    // cache: 'reload' — não deixa o cache HTTP do navegador pôr arquivo do build anterior no cache novo
+    e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: 'reload' }))))
+        .then(() => self.skipWaiting()));
+});
+// O portão do index.html pergunta a versão antes de carregar o jogo.
+self.addEventListener('message', (e) => {
+    if (e.data === 'sq-version' && e.ports[0]) e.ports[0].postMessage(VERSION);
 });
 self.addEventListener('activate', (e) => {
     e.waitUntil(caches.keys()
@@ -15,7 +21,8 @@ self.addEventListener('fetch', (e) => {
     if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
     // A página em si: rede primeiro, para pegar um build novo assim que ele sair.
     if (req.mode === 'navigate') {
-        e.respondWith(fetch(req).catch(() => caches.match('./')));
+        // no-cache: revalida com o servidor (o Pages manda max-age=600), senão o index.html velho viria do cache HTTP
+        e.respondWith(fetch(req.url, { cache: 'no-cache' }).catch(() => caches.match('./')));
         return;
     }
     // O resto: cache primeiro (cada build tem um cache só seu); rede para encher o cache.

@@ -6,7 +6,14 @@
     <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates.xml" rel="self" type="application/rss+xml"/>
     <description>O que mudou em cada versão do Carta Viva.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:15:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:51:06 GMT</lastBuildDate>
+    <item>
+      <title>v0.10.2 — Atualização ao abrir</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.10.2</guid>
+      <pubDate>Mon, 07 Dec 2026 09:51:06 GMT</pubDate>
+      <description><![CDATA[<ul><li>Ao abrir, o jogo confere se tem versão nova e já começa nela; não precisa mais fechar e abrir de novo depois de uma atualização</li></ul><p>Versão 1c6724ad84</p>]]></description>
+    </item>
     <item>
       <title>v0.10.1 — Correções</title>
       <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>

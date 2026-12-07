@@ -8,8 +8,28 @@
       "es": "https://poloik007.github.io/scriptquest-pwa/updates-es.xml"
     }
   },
-  "updated": "2026-12-07T09:15:05Z",
+  "updated": "2026-12-07T09:51:06Z",
   "releases": [
+    {
+      "version": "0.10.2",
+      "build": "1c6724ad84",
+      "date": "2026-12-07T09:51:06Z",
+      "source": "carta-viva-0.10.2.zip",
+      "title": {
+        "pt": "Atualização ao abrir",
+        "pl": "Aktualizacja przy otwieraniu",
+        "en": "Update on launch",
+        "es": "Actualización al abrir"
+      },
+      "items": [
+        {
+          "pt": "Ao abrir, o jogo confere se tem versão nova e já começa nela; não precisa mais fechar e abrir de novo depois de uma atualização",
+          "pl": "Przy otwieraniu gra sprawdza, czy jest nowa wersja, i od razu w niej startuje; po aktualizacji nie trzeba już zamykać i otwierać jej ponownie",
+          "en": "When you open the game, it checks for a new version and starts right in it; no need to close and reopen it after an update anymore",
+          "es": "Al abrir, el juego comprueba si hay una versión nueva y empieza directamente en ella; ya no hace falta cerrarlo y abrirlo de nuevo después de una actualización"
+        }
+      ]
+    },
     {
       "version": "0.10.1",
       "build": "75c2a4cb70",

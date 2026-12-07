@@ -7,8 +7,6 @@
     
     <style></style>
     <title>Carta Viva</title>
-    <script src="playcanvas-stable.min.js"></script>
-    <script src="__settings__.js"></script>
     <link rel="manifest" href="manifest.webmanifest">
     <meta name="theme-color" content="#1d2b53">
     <meta name="description" content="Aventura bíblica com o apóstolo Paulo.">
@@ -18,11 +16,62 @@
     <meta name="apple-mobile-web-app-title" content="Carta Viva">
     <link rel="apple-touch-icon" href="pwa/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="192x192" href="pwa/icon-192.png">
-    <script>window.SQ_RELEASE = "0.10.1";</script>
+    <script>window.SQ_RELEASE = "0.10.2";</script>
 </head>
 <body>
-    <script src="__start__.js"></script>
-    <script src="__loading__.js"></script>
-    <script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js'));</script>
+    <script>(function () {
+    var BUILD = '1c6724ad84', BOOT = ["playcanvas-stable.min.js","__settings__.js","__start__.js","__loading__.js"], sw = navigator.serviceWorker;
+    window.SQ_BUILD = BUILD;
+    function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+    function ask(w) {
+        return new Promise(function (res) {
+            var ch = new MessageChannel(), t = setTimeout(function () { res(null); }, 1500);
+            ch.port1.onmessage = function (e) { clearTimeout(t); res(e.data); };
+            try { w.postMessage('sq-version', [ch.port2]); } catch (e) { clearTimeout(t); res(null); }
+        });
+    }
+    function cover() {
+        var d = document.createElement('div');
+        d.id = 'sq-update';
+        d.style.cssText = 'position:fixed;inset:0;background:#140f33;display:flex;align-items:center;justify-content:center;z-index:9999';
+        d.innerHTML = '<div style="width:44px;height:44px;border:4px solid rgba(255,255,255,.25);border-top-color:#ffd66b;border-radius:50%;animation:sqspin 1s linear infinite"></div><style>@keyframes sqspin{to{transform:rotate(360deg)}}</style>';
+        document.body.appendChild(d);
+        return d;
+    }
+    async function gate() {
+        if (!sw || !sw.controller) return 'sem-sw';
+        var v = await ask(sw.controller);
+        if (v === BUILD) return 'ok';
+        var d = cover();
+        try {
+            var changed = new Promise(function (r) { sw.addEventListener('controllerchange', r, { once: true }); });
+            var reg = await sw.getRegistration();
+            if (!reg) return 'sem-registro';
+            await reg.update();
+            await Promise.race([changed, wait(7000)]);
+            return (sw.controller && await ask(sw.controller)) === BUILD ? 'atualizado' : 'falhou';
+        } catch (e) {
+            return 'erro';
+        } finally {
+            d.remove();
+        }
+    }
+    function load(src) {
+        return new Promise(function (res, rej) {
+            var s = document.createElement('script');
+            s.src = src; s.async = false; s.onload = res; s.onerror = rej;
+            document.body.appendChild(s);
+        });
+    }
+    async function boot() {
+        window.SQ_UPDATE = await gate().catch(function () { return 'erro'; });
+        var first = BOOT.slice(0, -1).map(load);
+        await first[first.length - 1];
+        for (var i = 0; i < 6000 && !pc.Application.getApplication(); i++) await wait(5);
+        if (pc.Application.getApplication()) load(BOOT[BOOT.length - 1]);
+    }
+    boot();
+    if (sw) addEventListener('load', function () { sw.register('sw.js'); });
+})();</script>
 </body>
 </html>

@@ -6,7 +6,14 @@
     <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates-en.xml" rel="self" type="application/rss+xml"/>
     <description>What changed in each version of Living Letter.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:15:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:51:06 GMT</lastBuildDate>
+    <item>
+      <title>v0.10.2 — Update on launch</title>
+      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.10.2</guid>
+      <pubDate>Mon, 07 Dec 2026 09:51:06 GMT</pubDate>
+      <description><![CDATA[<ul><li>When you open the game, it checks for a new version and starts right in it; no need to close and reopen it after an update anymore</li></ul><p>Version 1c6724ad84</p>]]></description>
+    </item>
     <item>
       <title>v0.10.1 — Fixes</title>
       <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
